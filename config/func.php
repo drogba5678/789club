@@ -1,0 +1,71 @@
+<?php
+
+function isAjax() {
+	return isset($_SERVER['HTTP_X_REQUESTED_WITH']) && $_SERVER['HTTP_X_REQUESTED_WITH'] === 'XMLHttpRequest';
+}
+
+function isMethod($method = 'POST') {
+	return $_SERVER['REQUEST_METHOD'] === $method;
+}
+
+function callAPI($url, $method = 'POST', Array $header = Array(), $param = null)
+{
+	$optHeader = [
+		"Content-Type: application/json",
+        "PLATFORM: Web"
+	];
+
+	$optHeader = array_merge($optHeader, $header);
+
+	$curl = curl_init();
+	curl_setopt($curl, CURLOPT_URL, $url);
+	curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
+	curl_setopt($curl, CURLOPT_TIMEOUT, 2000);
+	curl_setopt($curl, CURLOPT_CUSTOMREQUEST, $method);
+	curl_setopt($curl, CURLOPT_POSTFIELDS, json_encode($param));
+	curl_setopt($curl, CURLOPT_HTTPHEADER, $optHeader);
+
+	$data = json_decode(curl_exec($curl));
+    $status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
+    $err = curl_error($curl);
+    curl_close($curl);
+
+    $res = new \stdClass();
+    $res->status = $status;
+    $res->message = $data->data->message;
+    $res->code = $data->status;
+    $res->error = $err;
+
+    return $res;
+}
+
+function getIpAdress() {
+	$ipAddress = false;
+
+	if (getenv('CF-CONNECTING-IP')) {
+	  $ipAddress = getenv('CF-CONNECTING-IP');
+	} else if (getenv('HTTP_CLIENT_IP')) {
+	    $ipAddress = getenv('HTTP_CLIENT_IP');
+	} else if (getenv('HTTP_X_FORWARDED_FOR')) {
+	    $ipAddress = getenv('HTTP_X_FORWARDED_FOR');
+	} else if (getenv('HTTP_X_FORWARDED')) {
+	    $ipAddress = getenv('HTTP_X_FORWARDED');
+	} else if (getenv('HTTP_FORWARDED_FOR')) {
+	    $ipAddress = getenv('HTTP_FORWARDED_FOR');
+	} else if (getenv('HTTP_FORWARDED')) {
+	    $ipAddress = getenv('HTTP_FORWARDED');
+	} else if (getenv('REMOTE_ADDR')) {
+	    $ipAddress = getenv('REMOTE_ADDR');
+	}
+
+	return $ipAddress;
+}
+
+function encrypt($str) {
+	$iv = "1234567890123412";//16 bits
+	$key = 'URnHkG8qnGetwct9';//16 bits
+
+	$encrypted = mcrypt_encrypt(MCRYPT_RIJNDAEL_128, $key, $str, MCRYPT_MODE_CBC, $iv);
+
+    return base64_encode($encrypted);
+}
