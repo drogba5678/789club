@@ -135,6 +135,9 @@ var lazyLoading = function () {
 }
 
 var onPlayWeb = function(obj) {
+  if (typeof fbq !== "undefined")
+    fbq('track', 'ClickPlayWeb');
+  
   if (session == null) {
     $(obj).parent().hide();
     $('#main').addClass('mt-2rem');
@@ -177,6 +180,9 @@ var onLogin = function () {
           if (typeof _mgq !== "undefined")
             _mgq.push(["MgSensorInvoke", "DangNhap"]);
 
+          if (typeof fbq !== "undefined")
+            fbq('track', 'CompleteLogin');
+
           window.location.href = "https://" + conf.wg + "?token=" + setEncrypt($(".loginFrm [name='username']").val(), $(".loginFrm [name='password']").val(), 'login', data.key) + '&' + query_string;
         }
 
@@ -217,6 +223,9 @@ var onRegister = function () {
 
           if (typeof _mgq !== "undefined")
               _mgq.push(["MgSensorInvoke", "DangKy"]);
+
+          if (typeof fbq !== "undefined")
+            fbq('track', 'CompleteRegistration');
 
           if ((isCHPlay && /android/i.test(userAgent)) || (isAppStore && /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) || isIPadPro) {
             var str = password.substr(0, password.length - 3);
@@ -269,6 +278,9 @@ var setEncrypt = function (username, password, type, cryptSecrectKey) {
 }
 
 var onDownloadAndroid = function() {
+  if (typeof fbq !== "undefined")
+    fbq('track', 'ClickDownloadAndroid');
+
   window.location.href = "http://"+ conf.dl +"/android.html?t=" + Date.parse(new Date);
 
   if (isApk)
@@ -278,10 +290,13 @@ var onDownloadAndroid = function() {
 }
 
 var onDownloadIOS = function(){
-    window.location.href = "http://"+ conf.dl +"/caidat.php?t=" + Date.parse(new Date);
+  if (typeof fbq !== "undefined")
+    fbq('track', 'ClickDownloadIos');
 
-    if (isIpa)
-      setTimeout(function(){
-          jQuery("html, body").animate({scrollTop:jQuery("#huongdan").offset().top},500);
-      },1000);
+  window.location.href = "http://"+ conf.dl +"/caidat.php?t=" + Date.parse(new Date);
+
+  if (isIpa)
+    setTimeout(function(){
+        jQuery("html, body").animate({scrollTop:jQuery("#huongdan").offset().top},500);
+    },1000);
 }
