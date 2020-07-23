@@ -27,11 +27,10 @@
 	    case 'play789.fun':
 	    case 'play789.site':
 	    	$affId = "789_FB_CB";
-	    	$fbPixels[] = 219474025810952;
-	      	$fbPixels[] = 599777170726272;
-	      	$fbPixels[] = 609133626374886;
-	      	$fbPixels[] = 541660273170991;
-	      	$fbPixels[] = 244666790286815;
+	    	$fbPixels[] = 572640726737554;
+			$fbPixels[] = 609133626374886;
+			$fbPixels[] = 541660273170991;
+			$fbPixels[] = 2767509026813180;
 	    break;
     }
 	
