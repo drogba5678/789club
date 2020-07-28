@@ -1,4 +1,4 @@
-<?php include ("config/aff.php"); include ("partials/top.php"); ?>
+<?php include ("../config/aff.php"); include ("partials/top.php"); ?>
 <!-- DOWNLOAD -->
 <section id="main">
   <div class="container text-center">

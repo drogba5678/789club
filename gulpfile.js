@@ -12,8 +12,8 @@ const cssPath = [
 './css/style.css'
 ];
 const jsPath = [
-'./vendor/jquery/jquery.min.js',
-'./vendor/bootstrap/js/bootstrap.min.js',
+'./public/vendor/jquery/jquery.min.js',
+'./public/vendor/bootstrap/js/bootstrap.min.js',
 './js/cryptojs.min.js',
 './js/conf.js',
 './js/ua-parser.min.js',
@@ -29,7 +29,7 @@ function css() {
     .src(cssPath)
     .pipe(concat('style.min.css'))
     .pipe(cleanCSS())
-    .pipe(gulp.dest("./build"))
+    .pipe(gulp.dest("./public/build"))
 }
 
 // JS task
@@ -39,7 +39,7 @@ function js() {
     .pipe(babel())
     .pipe(uglify())
     .pipe(concat('app.min.js'))
-    .pipe(gulp.dest('./build'))
+    .pipe(gulp.dest('./public/build'))
 }
 // Watch files
 function watchFiles() {

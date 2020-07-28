@@ -1,6 +1,6 @@
 <?php
 
-  require_once "./config/func.php";
+  require_once "../config/func.php";
   $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
 
 ?>

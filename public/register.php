@@ -1,6 +1,6 @@
 <?php
 
-require_once "config/func.php";
+require_once "../config/func.php";
 
 $res = new \stdClass();
 
@@ -21,7 +21,7 @@ if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_P
 }
 
 
-$conf = include_once("config/config.php");
+$conf = include_once("../config/config.php");
 
 $params = [
 	"displayName" => "",
