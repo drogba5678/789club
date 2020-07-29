@@ -14,6 +14,13 @@
         <img src="images/btn-dl-lazy.png" data-src="images/btn-android.png" alt="Đã có phiên bản game bài đổi thẻ trực tuyến trên android và ios"  width="100%" />
       </a>
     </div>
+    <div id="playonweb" class="row btn1111">
+      <div class="vuottuonglua"><img src="images/vuottuonglua-lazy.png" data-src="images/vuottuonglua.png" border="0"></div>
+      <a id="taiios" href="https://1.1.1.1/" target="_blank" class="store playweb">
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-face1111.png" alt=""  width="100%" />
+      </a>
+      <small>Cài đặt 1.1.1.1, không lo bị chặn.</small>
+    </div>
   </div>
 </section>
 <section id="huongdan">

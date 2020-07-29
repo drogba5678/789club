@@ -15,7 +15,7 @@
       </a>
       <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
     </div>
-    <div id="btn1111" class="row playweb1111">
+    <div id="playonweb" class="row btn1111">
       <div class="vuottuonglua"><img src="images/vuottuonglua-lazy.png" data-src="images/vuottuonglua.png" border="0"></div>
       <a id="taiios" href="https://1.1.1.1/" target="_blank" class="store playweb">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-face1111.png" alt=""  width="100%" />

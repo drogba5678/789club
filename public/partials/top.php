@@ -13,8 +13,8 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta http-equiv="content-language" content="vi" />
     <meta name="google" content="notranslate" />
-    <meta name="title" content="Game đánh bài đổi thưởng tiền thật, thẻ cào online uy tín 2020" />
-    <meta name="description" content="789 là game đánh bài đổi thưởng ăn tiền thật uy tín 2020: Tài xỉu, Tiến lên, Phỏm, Mậu binh, Nổ hũ... +50K khi tham gia game đánh bài đổi thưởng trực tuyến">
+    <meta name="title" content="Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020" />
+    <meta name="description" content="Game 789 Club là game đánh bài đổi thưởng với nhiều thể loại như: Tài xỉu, Tiến lên, Phỏm... +50K khi tham gia game đánh bài đổi thưởng trực tuyến">
     <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
     <meta name="author" content="789 Club">
     <link rel="canonical" href="https://<?php echo $conf['cp']; ?>" />
@@ -28,7 +28,7 @@
     <!-- AFF ID -->
     <meta name="affId" content="<?php echo $affId; ?>">
 
-    <title>Game đánh bài đổi thưởng tiền thật, thẻ cào online uy tín 2020</title>
+    <title>Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020</title>
 
     <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
     <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
@@ -58,7 +58,7 @@
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
     <!-- Custom styles for this template -->
-    <link href="/build/style.min.css?v=3.0.0" rel="stylesheet">
+    <link href="/build/style.min.css?v=3.0.2" rel="stylesheet">
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -75,7 +75,7 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM;?>"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
-    <h1>789 - Top 1 về game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online </h1>
+    <h1>Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020</h1>
     <a href="tel:0369.789.789" class="icon-phone" title="789 - gọi điện cho chúng tôi"></a>
     <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
     <header>
@@ -173,17 +173,6 @@
               </form>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-    <section id="face1111">
-      <div class="container text-center">
-        <div class="vuottuonglua"><img src="images/vuottuonglua-lazy.png" data-src="images/vuottuonglua.png" border="0"></div>
-        <div id="btn1111" class="row">
-          <a id="taiios" href="https://1.1.1.1/" target="_blank" class="store playweb">
-            <img src="images/btn-dl-lazy.png" data-src="images/btn-face1111.png" alt=""  width="100%" />
-          </a>
-          <small>Cài đặt 1.1.1.1, không lo bị chặn.</small>
         </div>
       </div>
     </section>

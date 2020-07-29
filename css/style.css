@@ -667,10 +667,10 @@ button:hover, a#facebook:hover {
 .vuottuonglua img {
   max-width: 100%;
 }
-#btn1111 > a {
+.btn1111 > a {
   margin-bottom: 0;
 }
-#btn1111 > small {
+.btn1111 > small {
   display: block;
   width: 100%;
   font-weight: 700;
