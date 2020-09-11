@@ -81,12 +81,12 @@
     <header>
       <div class="container">
         <div class="row">
-          <a href="/" class="logo text-center">
+          <a class="logo text-center">
             <img class="img-responsive" src="images/logo-lazy.png" data-src="images/logo.png" alt="789 - tải game bài đổi thưởng nhiều người chơi nhất">
           </a>
         </div>
         <div class="row">
-          <a href="/" class="slogan text-center">
+          <a class="slogan text-center">
             <img class="img-responsive" src="images/slogan-lazy.png" data-src="images/slogan.png" alt="789 - tải game bài đổi thưởng nhiều người chơi nhất">
           </a>
         </div>
