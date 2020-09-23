@@ -20,6 +20,7 @@
 	    case 'ac.choi789.info':
 	    case 'av.choi789.info':
 	    case 'as.choi789.info':
+	    case 'ag.choi789.info':
 	      $GTM = 'WL34Q6T';
 	      $affId = "KUN";
 	    break;
