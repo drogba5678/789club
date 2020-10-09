@@ -33,6 +33,7 @@
 	      $fbPixels[] = 617349588990343;
 	      $fbPixels[] = 2595646404036634;
 	      $fbPixels[] = 698916927519505;
+	      $fbPixels[] = 342968576759052;
 	    break;
 
 	    case 'tai789.site':
