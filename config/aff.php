@@ -50,6 +50,10 @@
 			$fbPixels[] = 2767509026813180;
 			$fbPixels[] = 614156855969898;
 	    break;
+
+	    case 'qc.danh789.com':
+	    	$GTM = "PCPWZZ7";
+	    	break;
     }
 	
 	if (isset($_GET['a']))
