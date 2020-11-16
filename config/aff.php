@@ -29,6 +29,7 @@
 	    case 'tai789.online':
 	    case 'tai789.life':
 	    case 'play789.store':
+	    case 'code789.live':
 	    	$affId = "789_FB_MU";
 	      $fbPixels[] = 617349588990343;
 	      $fbPixels[] = 2595646404036634;
