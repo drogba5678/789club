@@ -10,7 +10,7 @@
     </div>
     <div id="ios" class="row">
       <p class="hoac"><img src="images/hoac-lazy.png" data-src="images/hoac.png" border="0"></p>
-      <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
+      <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-ios.png" alt="tải về game chơi bài ăn tiền thật cho ios"  width="100%" />
       </a>
     </div>

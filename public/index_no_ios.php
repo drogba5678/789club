@@ -9,7 +9,7 @@
       </a>
     </div>
     <div id="android" class="row">
-      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
+      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-android.png" alt="Đã có phiên bản game bài đổi thẻ trực tuyến trên android và ios"  width="100%" />
       </a>
       <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>

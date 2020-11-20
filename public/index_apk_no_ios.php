@@ -10,7 +10,7 @@
     </div>
     <div id="android" class="row">
       <p class="hoac"><img src="images/hoac-lazy.png" data-src="images/hoac.png" border="0"></p>
-      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store playweb">
+      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store playweb">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-android.png" alt="Đã có phiên bản game bài đổi thẻ trực tuyến trên android và ios"  width="100%" />
       </a>
     </div>
