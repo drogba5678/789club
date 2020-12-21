@@ -39,8 +39,7 @@
       </ul>
       <ul id="android" class="huongdan_content">
         <li>Bấm chọn tải bản cài đặt</li>
-        <li>Mở file vừa tải (nếu là file .zip, đổi tên bỏ .zip)</li>
-        <li>Vào thư mục Download tìm file .apk để Mở và Cài Đặt</li>
+        <li>Mở file vừa tải về, thông thường sẽ có dạng *.apk</li>
       </ul>
       <p class="huongdan_step">Bước 2</p>
       <ul id="ios" class="huongdan_content">
