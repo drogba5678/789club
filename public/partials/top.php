@@ -58,7 +58,7 @@
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
     <!-- Custom styles for this template -->
-    <link href="/build/style.min.css?v=3.0.2" rel="stylesheet">
+    <link href="/build/style.min.css?v=3.0.3" rel="stylesheet">
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

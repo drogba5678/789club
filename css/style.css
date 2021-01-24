@@ -1,8 +1,11 @@
-html, body {
+html,
+body {
   box-sizing: border-box;
 }
 
-*, *:before, *:after {
+*,
+*:before,
+*:after {
   box-sizing: inherit;
 }
 
@@ -26,11 +29,12 @@ body {
   z-index: -1;
 }
 
-header .container, 
+header .container,
 #form .container,
 #face1111 .container {
   max-width: 640px;
 }
+
 p {
   line-height: 1.2;
 }
@@ -47,7 +51,9 @@ a:hover {
   color: #fed136 !important;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-weight: 700;
   font-size: 22px;
   text-transform: uppercase;
@@ -69,7 +75,9 @@ h1 {
   z-index: 1;
 }
 
-.logo > img, .slogan > img, .logo-bai > img {
+.logo > img,
+.slogan > img,
+.logo-bai > img {
   width: 100%;
 }
 
@@ -146,13 +154,15 @@ h1 {
   justify-content: center;
 }
 
-.tabsweb, .tabs-active #choinhanhtab img {
+.tabsweb,
+.tabs-active #choinhanhtab img {
   display: none !important;
 }
 
 .tabs-active #choinhanhtab img.tabsweb {
   display: block !important;
 }
+
 #form .tab-content {
   background: url(../images/bg-form.png?v=12) top center / 100% 100% no-repeat;
   margin: -1% auto 0;
@@ -161,6 +171,7 @@ h1 {
   width: 84%;
   min-height: 246px;
 }
+
 form {
   width: 88%;
   margin: 0 auto;
@@ -203,23 +214,28 @@ form {
   color: #fff !important;
   border-radius: 0px;
 }
+
 .form-control:hover,
 .form-control:focus {
   background-image: url(../images/bg-input-hover.png?v=12) !important;
 }
+
 @-webkit-keyframes autofill {
-  0%, 100% {
+  0%,
+  100% {
     color: #fff;
     background: url(../images/bg-input.png) top left no-repeat !important;
     background-size: 100% 100% !important;
   }
 
 }
+
 input:-webkit-autofill {
   -webkit-animation-delay: 1s;
   -webkit-animation-name: autofill;
   -webkit-animation-fill-mode: both;
 }
+
 .btn-form {
   display: flex;
   flex-wrap: nowrap;
@@ -232,10 +248,12 @@ input:-webkit-autofill {
   width: 84%;
   margin: 0px auto;
 }
+
 .form-control:hover::-webkit-input-placeholder,
 .form-control:focus::-webkit-input-placeholder {
   color: #fff !important;
 }
+
 input::-webkit-input-placeholder {
   color: rgba(255, 255, 255, .4) !important;
 }
@@ -256,9 +274,27 @@ input:-ms-input-placeholder {
   color: rgba(255, 255, 255, .4) !important;
 }
 
-a, button, textarea:focus, textarea.form-control:focus, input.form-control:focus, input[type=text]:focus, input[type=password]:focus, input[type=email]:focus, input[type=number]:focus, [type=text].form-control:focus, [type=password].form-control:focus, [type=email].form-control:focus, [type=tel].form-control:focus, [contenteditable].form-control:focus {
-  box-shadow: inset 0 -1px 0 transparent !important;
-  outline: none !important;
+a,
+button,
+textarea:focus, 
+textarea.form-control:focus, 
+input.form-control:focus, 
+input[type=text]:focus, 
+input[type=password]:focus, 
+input[type=email]:focus, 
+input[type=number]:focus, 
+[type=text].form-control:focus, 
+[type=password].form-control:focus, 
+[type=email].form-control:focus, 
+[type=tel].form-control:focus, 
+[contenteditable].form-control:focus,
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  box-shadow: inset 0 -1px 0 transparent!important;
+  -webkit-box-shadow: 0 -1px 0 transparent!important;
+  outline: none!important;
 }
 
 .mb-0 {
@@ -311,7 +347,8 @@ a.store {
   width: 50%;
 }
 
-a.btn-store:active, a.playweb:hover {
+a.btn-store:active,
+a.playweb:hover {
   opacity: .8;
 }
 
@@ -319,7 +356,8 @@ a.btn-store:active, a.playweb:hover {
   width: 79%;
 }
 
-a.icon-phone, a.icon-livechat {
+a.icon-phone,
+a.icon-livechat {
   display: block;
   cursor: pointer;
   position: absolute;
@@ -361,21 +399,26 @@ a#facebook {
   margin: 0;
 }
 
-.error, .errors {
+.error,
+.errors {
   color: #f20000;
   margin-bottom: 0;
   display: block;
   text-align: center;
 }
 
-#ios, #android, #playonweb, .hoac {
+#ios,
+#android,
+#playonweb,
+.hoac {
   margin-bottom: .7em;
   display: none;
   position: relative;
   z-index: 1;
 }
 
-div#register  h3, div#login h3 {
+div#register  h3,
+div#login h3 {
   display: none;
   font-size: 18px;
   text-align: center;
@@ -419,6 +462,7 @@ small {
   font-size: 15px;
   text-shadow: #0035fc 0px 0px 2px, #0035fc 0px 0px 2px, #0035fc 0px 0px 2px, #0035fc 0px 0px 2px, #0035fc 0px 0px 2px, #0035fc 0px 0px 2px;
 }
+
 .modal .modal-content button {
   background: none;
   border: none;
@@ -431,6 +475,7 @@ small {
   width: 45px;
   margin: 0px auto;
 }
+
 .modal .modal-content button img {
   max-width: 100%;
 }
@@ -564,10 +609,13 @@ h5 {
   max-width: 72%;
   margin: 0px auto;
 }
+
 .dacotaikhoan img {
   max-width: 100%;
 }
-button:hover, a#facebook:hover {
+
+button:hover,
+a#facebook:hover {
   -webkit-filter: drop-shadow(2px 2px 8px #d61d77) brightness(1.3) !important;
   filter: drop-shadow(2px 2px 8px #d61d77) brightness(1.3) !important;
 }
@@ -597,6 +645,7 @@ button:hover, a#facebook:hover {
 .banner-taigame {
   display: none;
 }
+
 #huongdan {
   color: #fff;
   margin-top: 2rem;
@@ -628,6 +677,7 @@ button:hover, a#facebook:hover {
 .thankform {
   display: none;
 }
+
 .thankinfo {
   max-width: 290px;
   margin: 0px auto;
@@ -637,7 +687,8 @@ button:hover, a#facebook:hover {
   width: 100%;
 }
 
-.thankinfo_user, .thankinfo_pass {
+.thankinfo_user,
+.thankinfo_pass {
   color: #fefefe;
   font-size: 11px;
   margin-bottom: 0;
@@ -648,7 +699,6 @@ button:hover, a#facebook:hover {
   text-shadow: #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px;
 }
 
-
 .banner_install {
   margin: 0px auto;
   padding: .5rem 0;
@@ -658,18 +708,23 @@ button:hover, a#facebook:hover {
 .banner_install img {
   max-width: 100%;
 }
+
 #face1111 {
   margin-top: 5rem;
 }
+
 .vuottuonglua {
   margin: 0px auto;
 }
+
 .vuottuonglua img {
   max-width: 100%;
 }
+
 .btn1111 > a {
   margin-bottom: 0;
 }
+
 .btn1111 > small {
   display: block;
   width: 100%;
@@ -677,26 +732,33 @@ button:hover, a#facebook:hover {
   font-style: italic;
   text-shadow: #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px, #fc006b 0px 0px 2px;
 }
+
 .onlyregister #choinhanhtab {
   display: none !important;
 }
+
 .onlyregister #tabregister {
   display: block !important;
   width: 68% !important;
   margin: 0px auto !important;
 }
-.tabcontent_style .btnsubmit{
+
+.tabcontent_style .btnsubmit {
   width: 68%;
   margin: 0px auto;
 }
-@media (max-width:1200px) {
 
-  a.icon-phone, .sticky-qrcode, #banners {
+@media (max-width:1200px) {
+  a.icon-phone,
+  .sticky-qrcode,
+  #banners {
     max-width: 205px;
   }
+
   a.icon-phone {
     height: 102px;
   }
+
   .sticky-qrcode {
     top: 12%;
   }
@@ -704,7 +766,10 @@ button:hover, a#facebook:hover {
 }
 
 @media (max-width:1024px) {
-  a.icon-phone, .sticky-qrcode, #banners, #games {
+  a.icon-phone,
+  .sticky-qrcode,
+  #banners,
+  #games {
     display: none;
   }
 
@@ -729,64 +794,84 @@ button:hover, a#facebook:hover {
   }
 
 }
-@media only screen and (min-device-width: 320px) and (max-device-width: 1366px) and (orientation:landscape) {
+
+@media only screen and (min-device-width:320px) and (max-device-width:1366px) and (orientation:landscape) {
   body {
     background: #000 url("../images/bg-mobile.jpeg?v=12") top center no-repeat fixed;
     background-size: cover;
     padding-top: 0px;
     padding-bottom: 10px;
   }
+
   .adv {
     margin-bottom: -1%;
     width: 70%;
   }
+
   .adv_style.adv {
     width: 80%;
   }
+
 }
-@media only screen and (min-device-width: 768px) and (max-device-width: 1366px) and (orientation:portrait) {
+
+@media only screen and (min-device-width:768px) and (max-device-width:1366px) and (orientation:portrait) {
   .adv {
     width: 58%;
   }
+
   .adv_style.adv {
     width: 70%;
   }
+
   .btn-store {
     width: 59%;
   }
+
   .playweb {
     width: 39%;
   }
+
 }
-@media only screen and (min-device-width: 768px) and (max-device-width: 1366px) and (orientation:landscape) {
+
+@media only screen and (min-device-width:768px) and (max-device-width:1366px) and (orientation:landscape) {
   .logo {
     width: 30%;
   }
+
   .slogan {
     width: 80%;
   }
+
   .adv {
     width: 28%;
   }
+
   .adv_style.adv {
     width: 38%;
   }
+
   .btn-store {
     width: 35%;
   }
+
   .playweb {
     width: 25%;
   }
+
   #form .nav-tabs {
     width: 66%;
   }
+
   #form .tab-content {
     width: 76%;
   }
+
   .mt-2rem {
     margin-top: 8% !important;
   }
+
 }
+
 @media (max-width:640px) {
   body {
     background: #000 url("../images/bg-mobile.jpeg?v=12") top center no-repeat fixed;
@@ -810,6 +895,7 @@ button:hover, a#facebook:hover {
   .playweb {
     width: 69% !important;
   }
+
   .btn-store {
     width: 85% !important;
   }
@@ -827,7 +913,8 @@ button:hover, a#facebook:hover {
     margin-top: 10px;
   }
 
-  a.icon-phone, a.icon-livechat {
+  a.icon-phone,
+  a.icon-livechat {
     width: 69px;
     height: 69px;
   }
@@ -836,12 +923,16 @@ button:hover, a#facebook:hover {
   #main {
     margin-top: 15% !important;
   }
-  .error, .errors {
+
+  .error,
+  .errors {
     font-size: 13px;
   }
+
   .adv_style.adv {
     width: 90%;
   }
+
   .vuottuonglua {
     max-width: 85%;
   }
@@ -849,19 +940,23 @@ button:hover, a#facebook:hover {
   .modal-dialog {
     max-width: 300px;
   }
+
   .modal .modal-content {
     padding: 4rem 3rem 2.5rem;
     min-height: 142px;
   }
+
   .modal .modal-content .modal-body {
     font-size: 12px;
   }
+
 }
 
 @media (max-width:480px) {
   #form .tab-content {
     min-height: 178px;
   }
+
   .form-control {
     height: 45px;
     font-size: 13px;
@@ -878,50 +973,69 @@ button:hover, a#facebook:hover {
     left: 10px;
   }
 
-  a.icon-phone, a.icon-livechat {
+  a.icon-phone,
+  a.icon-livechat {
     width: 60px;
     height: 60px;
   }
+
   .adv {
     width: 70%;
   }
+
   .adv_style.adv {
     width: 90%;
   }
+
 }
 
 @media (max-width:360px) {
-  .form-control, .form-group > i {
+  .form-control,
+  .form-group > i {
     height: 38px;
   }
+
   .form-control {
     font-size: 12px;
   }
+
   #form .tab-content {
     padding: 1rem 0;
     min-height: 146px;
   }
-  a.icon-phone, a.icon-livechat {
+
+  a.icon-phone,
+  a.icon-livechat {
     width: 55px;
     height: 55px;
   }
+
   .adv {
     margin-bottom: -1%;
     width: 55%;
   }
+
   .adv_style.adv {
     width: 78%;
   }
+
   .btn-store {
     width: 79% !important;
   }
+
   .playweb {
     width: 59% !important;
   }
+
 }
 
 @media (max-width:320px) {
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     font-size: 16px;
   }
 
@@ -933,11 +1047,13 @@ button:hover, a#facebook:hover {
     font-size: 70%;
   }
 
-  div#register h3, div#login h3 {
+  div#register h3,
+  div#login h3 {
     font-size: 16px;
   }
 
-  .error, .errors {
+  .error,
+  .errors {
     font-size: 10px;
   }
 

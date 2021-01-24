@@ -4,6 +4,7 @@ var userAgent = navigator.userAgent || navigator.vendor || window.opera;
 var isIPadPro = /Macintosh/.test(userAgent) && 'ontouchend' in document;
 var session = null;
 var isMobile = true;
+var autofill = false;
 
 function receiveMessage(event)
 {
@@ -57,6 +58,28 @@ $(document).ready(function() {
         $(this).parent().children('input').attr('type', 'text');
       }
     });
+
+    setTimeout(clearBGAutoFill, 50);
+
+    $('input').on('change focus', function (e) {
+      setTimeout(clearBGAutoFill, 50);
+    }).change();
+    
+
+    if (navigator.userAgent.toLowerCase().indexOf("chrome") >= 0 || navigator.userAgent.toLowerCase().indexOf("safari") >= 0) {
+       $('input, select').on('change focus', function (e) {
+            setTimeout(function () {
+                $.each(
+                    document.querySelectorAll('*:-webkit-autofill'),
+                    function () {
+                        var clone = $(this).clone(true, true);
+                        $(this).after(clone).remove();
+                        updateActions();
+                    })
+            }, 50)
+        }).change();
+    }
+    updateActions();
 
     if (/windows phone/i.test(userAgent)) {
       $('.sticky-qrcode, #main, #face1111').hide();
@@ -117,7 +140,23 @@ $(document).ready(function() {
     }
     $('.tab-content #register').addClass('in active show');
 });
+var updateActions = function(){};
+var clearBGAutoFill = function() {
+  if ($('input:-webkit-autofill').length > 0 ){
+    autofill = true;
+  }
 
+  $('input:-webkit-autofill').each(function(){
+    var text = $(this).val();
+    var name = $(this).attr('name');
+    $(this).after(this.outerHTML).remove();
+    $('input[name=' + name + ']').val(text);
+  });
+
+  if (!autofill) {
+    setTimeout(clearBGAutoFill, 50);
+  }
+}
 var lazyLoading = function () {
   var $imageElements = $('body').find("[data-src]");
 
