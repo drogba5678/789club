@@ -22,6 +22,6 @@ $obj->ip = $ip;
 $obj->csrf = $csrf;
 
 $redis->set($obj->csrf, json_encode($obj));
-$redis->expire($obj->csrf, 30);
+// $redis->expire($obj->csrf, 1800);
 
 ?>
