@@ -17,6 +17,12 @@ window.addEventListener("message", receiveMessage, false);
 $(document).ready(function() {
     lazyLoading();
 
+    $.ajaxSetup({
+        headers: {
+            'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+        }
+    });
+
     $(document).on('click', '.adv', function(event) {
       if (/android/i.test(userAgent) && isCHPlay) {
         onDownloadAndroid();

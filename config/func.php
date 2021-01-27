@@ -61,6 +61,13 @@ function getIpAdress() {
 	return $ipAddress;
 }
 
+function connectRedis() {
+	$redis = new \Redis();
+	$redis->connect("127.0.0.1",6379);
+
+	return $redis;
+}
+
 function encrypt($str) {
 	$iv = "1234567890123412";//16 bits
 	$key = 'URnHkG8qnGetwct9';//16 bits

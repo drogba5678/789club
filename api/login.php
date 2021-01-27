@@ -11,7 +11,37 @@ if (!isMethod('POST') || !isAjax()) {
 
 	echo json_encode($res); exit(1);
 }
+// check csrf
+$redis = connectRedis();
+$ip = getIpAdress();
+$csrf = $_SERVER['HTTP_X_CSRF_TOKEN'] ?? null;
 
+if ($csrf == null) {
+	$res->code = "403";
+	$res->message = "Truy cập bị từ chối.";
+
+	echo json_encode($res);
+	die;
+}
+
+// verify csrf token
+$obj = json_decode($redis->get($csrf));
+
+if ($obj->ip != $ip || $obj->csrf != $csrf) {
+	$res->code = "403";
+	$res->message = "Truy cập bị từ chối.";
+
+	echo json_encode($res);
+	die;
+}
+
+if ($obj->logged) {
+	$res->code = "403";
+	$res->message = "Bạn đang đăng nhập hệ thống.";
+
+	echo json_encode($res);
+	die;
+}
 // validate
 if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_POST['password']) {
 	$res->code = 400;

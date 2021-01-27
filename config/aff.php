@@ -2,6 +2,7 @@
 	$affId = "789";
 	$GTM = "5GNDBCH";
 	$fbPixels = [];
+	$showCanonical = true;
 
 	switch ($_SERVER['HTTP_HOST']) {
 	    case 'tai789.net':
@@ -60,6 +61,9 @@
 	    case 'qc.danh789.com':
 	    	$GTM = "PCPWZZ7";
 	    	break;
+	    case 'qc.789.moi':
+			$showCanonical = false;
+			break;
     }
 	
 	if (isset($_GET['a']))

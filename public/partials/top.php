@@ -1,6 +1,7 @@
 <?php
 
   require_once "../config/whitelistIp.php";
+  require_once "../config/csrf.php";
   $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
 
 ?>
@@ -17,7 +18,9 @@
     <meta name="description" content="Game 789 Club là game đánh bài đổi thưởng với nhiều thể loại như: Tài xỉu, Tiến lên, Phỏm... +50K khi tham gia game đánh bài đổi thưởng trực tuyến">
     <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
     <meta name="author" content="789 Club">
+    <?php if ($showCanonical): ?>
     <link rel="canonical" href="https://<?php echo $conf['cp']; ?>" />
+    <?php endif ?>
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <meta name="referrer" content="no-referrer" />
@@ -27,6 +30,8 @@
 
     <!-- AFF ID -->
     <meta name="affId" content="<?php echo $affId; ?>">
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
 
     <title>Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020</title>
 
