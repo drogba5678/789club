@@ -71,7 +71,7 @@ $res = callAPI($conf['apiUrl'], 'POST', [], $params);
 $res->key = $conf['cryptSecrectKey'];
 
 if ($res->status == 200 && $res->code == 0) {
-	$obj->logged = true;
+	$obj->submitted++;
 	$redis->set($csrf, json_encode($obj));
 	$redis->expire($csrf, 1800);
 }
