@@ -35,13 +35,14 @@ if ($obj->ip != $ip || $obj->csrf != $csrf) {
 	die;
 }
 
-if ($obj->logged) {
-	$res->code = "403";
-	$res->message = "Bạn đang đăng nhập hệ thống.";
+// if ($obj->logged) {
+// 	$res->code = "403";
+// 	$res->message = "Bạn đang đăng nhập hệ thống.";
 
-	echo json_encode($res);
-	die;
-}
+// 	echo json_encode($res);
+// 	die;
+// }
+
 // validate
 if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_POST['password']) {
 	$res->code = 400;
@@ -68,9 +69,7 @@ $res = callAPI($conf['apiUrl'], 'POST', [], $params);
 $res->key = $conf['cryptSecrectKey'];
 
 if ($res->status == 200 && $res->code == 0) {
-	$obj->logged = true;
-	$redis->set($csrf, json_encode($obj));
-	$redis->expire($csrf, 1800);
+	$redis->delete($csrf);
 }
 
 echo json_encode($res); exit(1);
