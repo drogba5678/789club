@@ -6,7 +6,7 @@ $t = strtotime('now');
 
 $redis = connectRedis();
 
-$csrf = crypt("CSRF::" . $ip, '789');
+$csrf = md5("CSRF::" . $ip . '::789');
 
 // check cache
 $obj = json_decode($redis->get($csrf));
