@@ -326,7 +326,7 @@ var onDownloadAndroid = function() {
   if (typeof fbq !== "undefined")
     fbq('track', 'ClickDownloadAndroid');
 
-  window.location.href = "http://"+ conf.dl +"/android.html?t=" + Date.parse(new Date);
+  window.location.href = "https://"+ conf.dl +"/android.html?t=" + Date.parse(new Date);
 
   if (isApk)
     setTimeout(function(){
@@ -338,7 +338,7 @@ var onDownloadIOS = function(){
   if (typeof fbq !== "undefined")
     fbq('track', 'ClickDownloadIos');
 
-  window.location.href = "http://"+ conf.dl +"/caidat.php?t=" + Date.parse(new Date);
+  window.location.href = "https://"+ conf.dl +"/caidat.php?t=" + Date.parse(new Date);
 
   if (isIpa)
     setTimeout(function(){
