@@ -1,6 +1,7 @@
 "use strict";
 
 $(document).ready(function() {
+  $('#myraterecap').html($('.wrapper-recaptcha').clone(true, true));
     $.validator.addMethod(
       "regex",
       function(value, element, regexp) {
@@ -13,7 +14,8 @@ $(document).ready(function() {
     onRegFrmSubmit();
     onLoginFrmSubmit();
   });
-
+var checkCaptchaRegister = false;
+var checkCaptchaLogin = false;
 var onRegFrmSubmit = function() {
   $("#registerForm").validate({
         rules: {
@@ -75,7 +77,11 @@ var onRegFrmSubmit = function() {
             this.defaultShowErrors();
         },
         submitHandler: function(form) {
-            onRegister();        
+            if (!checkCaptchaRegister) {
+                $('.recaptcha-register').append('<div id="captcha-error" class="error errors" style="">Hãy click vào đây để tiếp tục!</div>');
+            } else {
+                onRegister();
+            }      
              return false;
         }
     });
@@ -134,10 +140,38 @@ var onLoginFrmSubmit = function() {
             this.defaultShowErrors();
         },
         submitHandler: function(form) {
-            onLogin();        
+            if (!checkCaptchaLogin) {
+                $('.recaptcha-login').append('<div id="captcha-error2" class="error errors" style="">Hãy click vào đây để tiếp tục!</div>');
+            } else {
+                onLogin();
+            }       
              return false;
         }
     });
      
     return;
+}
+
+var captchaError = $('#captcha-error');
+// $('#captcha-error').remove();
+
+function recaptcha_calback() {
+    checkCaptchaRegister = true;
+    if (captchaError) {
+        $('#captcha-error').remove();
+    }
+
+}
+function recaptcha_calback2() {
+    checkCaptchaLogin = true;
+    if (captchaError) {
+        $('#captcha-error2').remove();
+    }
+
+}
+function recaptcha_calback_expired() {
+    checkCaptchaRegister = false;
+}
+function recaptcha_calback_expired2() {
+    checkCaptchaLogin = false;
 }

@@ -748,6 +748,11 @@ a#facebook:hover {
   margin: 0px auto;
 }
 
+.wrapper-recaptcha {
+  margin: 0px auto;
+  width: 95%;
+}
+
 @media (max-width:1200px) {
   a.icon-phone,
   .sticky-qrcode,
