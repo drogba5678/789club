@@ -50,6 +50,14 @@ if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_P
 	echo json_encode($res); exit(1);
 }
 
+// validate captcha
+if (!$_POST['captcha'] || $_POST['captcha'] == '' || $_POST['captcha'] !== $_SESSION['captcha']) {
+ $res->code = 400;
+ $res->message = "Bad Request."; 
+
+ echo json_encode($res); exit(1);
+}
+
 
 $conf = include_once("../config/config.php");
 
@@ -74,6 +82,8 @@ if ($res->status == 200 && $res->code == 0) {
 	$obj->submitted++;
 	$redis->set($csrf, json_encode($obj));
 	$redis->expire($csrf, 1800);
+	// remove captcha
+	session_destroy();
 }
 
 echo json_encode($res); exit(1);

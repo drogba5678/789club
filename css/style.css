@@ -748,9 +748,28 @@ a#facebook:hover {
   margin: 0px auto;
 }
 
-.wrapper-recaptcha {
-  margin: 0px auto;
-  width: 95%;
+.recaptcha-input {
+  position: relative;
+}
+.recaptcha-input .recaptcha-bg {
+  background-size: 100%;
+  background-position: center;
+  border-radius: 0px 50px 50px 0;
+  height: 46px;
+  overflow: hidden;
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  width: 10rem;
+}
+
+.wrapper-recaptcha .form-control:focus ~ .recaptcha-bg, 
+.wrapper-recaptcha .form-control:hover ~ .recaptcha-bg {
+  right: 10px;
+}
+
+.recaptcha-input input {
+  padding-right: 10rem;
 }
 
 @media (max-width:1200px) {
@@ -976,6 +995,22 @@ a#facebook:hover {
 
   .form-group > i.icon-prepend {
     left: 10px;
+  }
+
+  .recaptcha-input .recaptcha-bg {
+    height: 31px;
+    right: 6px;
+    top: 7px;
+    width: 100px;
+  }
+
+  .wrapper-recaptcha .form-control:focus ~ .recaptcha-bg, 
+  .wrapper-recaptcha .form-control:hover ~ .recaptcha-bg {
+    right: 5px;
+  }
+
+  .recaptcha-input input {
+    padding-right: 110px;
   }
 
   a.icon-phone,

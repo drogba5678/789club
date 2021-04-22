@@ -64,8 +64,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=3.1.5" rel="stylesheet">
-  <script src='https://www.google.com/recaptcha/api.js' async defer></script>
+  <link href="/build/style.min.css?v=3.1.6" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
@@ -151,8 +150,12 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                 <i class="far fa-eye"></i>
                 <i class="fas fa-key icon-prepend"></i>
               </div>
-              <div class="mb-4 mt-3 wrapper-recaptcha">
-                <div class="g-recaptcha recaptcha-register" data-sitekey="6Ld1XbEaAAAAAJn2xCOaZ42c9E7eoKDKIhUPH98x" data-size="normal" data-callback="recaptcha_calback" data-expired-callback="recaptcha_calback_expired"></div>
+              <div class="form-group wrapper-recaptcha">
+                <div class="recaptcha-input">
+                  <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Nhập Captcha">
+                  <div class="recaptcha-bg" style="background-image: url('/get-captcha.html');"></div>
+                </div>
+                <i class="far fa-keyboard icon-prepend"></i>
               </div>
               <div class="form-group btn-form">
                 <button class="btnsubmit" type="submit">
@@ -181,9 +184,6 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                 <input type="password" class="form-control" name="password" placeholder="Mật khẩu">
                 <i class="far fa-eye"></i>
                 <i class="fas fa-key icon-prepend"></i>
-              </div>
-              <div class="mb-4 mt-3 wrapper-recaptcha">
-                <div class="g-recaptcha recaptcha-login" data-sitekey="6Ld1XbEaAAAAAJn2xCOaZ42c9E7eoKDKIhUPH98x" data-size="normal" data-callback="recaptcha_calback2" data-expired-callback="recaptcha_calback_expired2"></div>
               </div>
               <div class="form-group btn-form">
                 <button class="btnsubmit" type="submit">
