@@ -1,4 +1,5 @@
 <?php
+
 session_start();
 require_once "../config/func.php";
 
@@ -51,9 +52,9 @@ if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_P
 }
 
 // validate captcha
-if (!$_POST['captcha'] || $_POST['captcha'] == '' || $_POST['captcha'] !== $_SESSION['captcha']) {
+if (!$_POST['captcha'] || $_POST['captcha'] == '' || strtolower($_POST['captcha']) !== strtolower($_SESSION['captcha'])) {
  $res->code = 400;
- $res->message = "Bad Request."; 
+ $res->message = "Captcha Invalid."; 
 
  echo json_encode($res); exit(1);
 }
