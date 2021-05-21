@@ -64,7 +64,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=3.1.6" rel="stylesheet">
+  <link href="/build/style.min.css?v=3.1.7" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
@@ -92,7 +92,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   <h1>Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020</h1>
-  <a href="tel:0376797577" class="icon-phone" title="789 - gọi điện cho chúng tôi"></a>
+  <a href="tel:0369789789" class="icon-phone" title="789 - gọi điện cho chúng tôi"></a>
   <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
   <header>
     <div class="container">
