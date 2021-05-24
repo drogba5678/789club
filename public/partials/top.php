@@ -145,11 +145,6 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                 <i class="far fa-eye"></i>
                 <i class="fas fa-key icon-prepend"></i>
               </div>
-              <div class="form-group">
-                <input type="password" class="form-control" id="repeat-pwd" name="repeat_pwd" placeholder="Nhập lại mật khẩu">
-                <i class="far fa-eye"></i>
-                <i class="fas fa-key icon-prepend"></i>
-              </div>
               <div class="form-group wrapper-recaptcha">
                 <div class="recaptcha-input">
                   <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Nhập Captcha">
