@@ -1,5 +1,5 @@
 <script>var v = '3.1.0';</script>
-<script src="/build/app.min.js?v=3.1.6"></script>
+<script src="/build/app.min.js?v=3.1.7"></script>
 <?php if (count($fbPixels) > 0) { ?>
   <!-- Facebook Pixel Code -->
 	<script>

@@ -44,7 +44,7 @@ if ($obj->submitted > 3) {
 	die;
 }
 // validate
-if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_POST['password'] || !$_POST['repeat_pwd'] || $_POST['password'] != $_POST['repeat_pwd']) {
+if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_POST['password']) {
 	$res->code = 400;
 	$res->message = "Bad Request."; 
 
@@ -72,7 +72,7 @@ $params = [
 	"alsoLogin" => false,
 	"bundle" => "bundle"
 ];
-
+$_POST['repeat_pwd'] = $_POST['password'];
 $params = array_merge($params, $_POST);
 $params['hash'] = md5($params['username'] . $params['password'] . $params['platformId'] . $params['os'] . $conf['SecretKey']);
 

@@ -28,10 +28,6 @@ var onRegFrmSubmit = function() {
         required: true,
         minlength: 6
       },
-      repeat_pwd: {
-        required: true,
-        equalTo: "#pwd"
-      },
       captcha: {
         required: true,
         minlength: 6
@@ -47,11 +43,6 @@ var onRegFrmSubmit = function() {
       password: {
         required: "Vui lòng nhập mật khẩu",
         minlength: "Mật khẩu tối thiểu 6 ký tự"
-      },
-
-      repeat_pwd: {
-        required: "Vui lòng nhập mật khẩu",
-        equalTo: "Nhập lại mật khẩu không đúng"
       },
       captcha: {
         required: "Vui lòng nhập captcha",
