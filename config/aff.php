@@ -25,6 +25,7 @@
 	    case 'ah.choi789.info':
 	    case 'web.club789.uk':
 	    case 'web.tai789.cc':
+	    case 'co.789vip.vin':
 	      $GTM = 'WL34Q6T';
 	      $affId = "KUN";
 	    break;
