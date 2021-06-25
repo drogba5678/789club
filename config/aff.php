@@ -3,6 +3,7 @@
 	$GTM = "5GNDBCH";
 	$fbPixels = [];
 	$showCanonical = true;
+	$fbmeta = null;
 
 	switch ($_SERVER['HTTP_HOST']) {
 	    case 'tai789.net':
@@ -30,6 +31,12 @@
 	      $GTM = 'WL34Q6T';
 	      $affId = "KUN";
 	    break;
+	
+	    case '789vn.club':
+	      $GTM = 'WL34Q6T';
+	      $affId = "KUN";
+	      $fbmeta = '3szgjwyluqbktiqkqhwv462zt6ra0p':
+	      break;
 
 	    case 'tai789.online':
 	    case 'tai789.life':
