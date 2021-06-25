@@ -35,7 +35,7 @@
 	    case '789vn.club':
 	      $GTM = 'WL34Q6T';
 	      $affId = "KUN";
-	      $fbmeta = '3szgjwyluqbktiqkqhwv462zt6ra0p':
+	      $fbmeta = '3szgjwyluqbktiqkqhwv462zt6ra0p';
 	      break;
 
 	    case 'tai789.online':
