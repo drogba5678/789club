@@ -22,6 +22,9 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <?php if ($showCanonical) : ?>
     <link rel="canonical" href="https://<?php echo $conf['cp']; ?>" />
   <?php endif ?>
+  <?php if ($fbmeta != null) : ?>
+   <meta name="facebook-domain-verification" content="<?php echo $fbmeta; ?>" />
+  <?php endif ?>
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <meta name="referrer" content="no-referrer" />
