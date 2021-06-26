@@ -15,7 +15,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <meta http-equiv="content-language" content="vi" />
   <meta name="google" content="notranslate" />
-  <meta name="title" content="Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020" />
+  <meta name="title" content="789 game  - Top 1 game bài đổi thưởng 789 Club uy tín 2021" />
   <meta name="description" content="Game 789 Club là game đánh bài đổi thưởng với nhiều thể loại như: Tài xỉu, Tiến lên, Phỏm... +50K khi tham gia game đánh bài đổi thưởng trực tuyến">
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
@@ -31,13 +31,14 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
   <meta name="google-site-verification" content="n0YpHTH8LtLnmtK7TQ_xcC5ydwJo5qN3WTe0lIVfPf4" />
   <meta name="google-site-verification" content="AXcRYxfS0FIyMyMpRuthiWShuI4W0SKuMOJENdPLNYk" />
+  <meta name="google-site-verification" content="hPKRxzxLlRUO1aXegspmEYhA0wPWn4UJOE5d_SzOpHM" />
 
   <!-- AFF ID -->
   <meta name="affId" content="<?php echo $affId; ?>">
   <!-- CSRF Token -->
   <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
 
-  <title>Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020</title>
+  <title>789 game  - Top 1 game bài đổi thưởng 789 Club uy tín 2021</title>
 
   <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
@@ -94,7 +95,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <h1>Game 789 Club - Top 1 game bài đổi thưởng Online uy tín 2020</h1>
+  <h1>789 game  - Top 1 game bài đổi thưởng 789 Club uy tín 2021</h1>
   <a href="tel:0369789789" class="icon-phone" title="789 - gọi điện cho chúng tôi"></a>
   <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
   <header>
