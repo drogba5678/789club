@@ -8,9 +8,10 @@ $res = new \stdClass();
 // check if is empty $_POST
 if (!isMethod('POST') || !isAjax()) {
 	$res->code = 400;
-	$res->message = "Invalid method."; 
+	$res->message = "Invalid method.";
 
-	echo json_encode($res); exit(1);
+	echo json_encode($res);
+	exit(1);
 }
 // check csrf
 $redis = connectRedis();
@@ -44,19 +45,21 @@ if ($obj->submitted > 3) {
 	die;
 }
 // validate
-if (!$_POST['username'] || str_replace(' ', '',$_POST['username']) == '' || !$_POST['password']) {
+if (!$_POST['username'] || str_replace(' ', '', $_POST['username']) == '' || !$_POST['password']) {
 	$res->code = 400;
-	$res->message = "Bad Request."; 
+	$res->message = "Bad Request.";
 
-	echo json_encode($res); exit(1);
+	echo json_encode($res);
+	exit(1);
 }
 
 // validate captcha
 if (!$_POST['captcha'] || $_POST['captcha'] == '' || strtolower($_POST['captcha']) !== strtolower($_SESSION['captcha'])) {
- $res->code = 400;
- $res->message = "Captcha Invalid."; 
+	$res->code = 400;
+	$res->message = "Captcha không hợp lệ.";
 
- echo json_encode($res); exit(1);
+	echo json_encode($res);
+	exit(1);
 }
 
 
@@ -87,4 +90,5 @@ if ($res->status == 200 && $res->code == 0) {
 	session_destroy();
 }
 
-echo json_encode($res); exit(1);
+echo json_encode($res);
+exit(1);
