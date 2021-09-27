@@ -822,12 +822,16 @@ button:hover, a#facebook:hover {
 }
 
 @media (min-width:1601px) {
+  .sticky-qrcode .container {
+    max-width: 800px;
+    margin-top: .5rem;
+  }
   .slogan {
-    width: 100%;
-    margin: 2% auto -12rem;
+    width: 80%;
+    margin: 2% auto -10rem;
   }
   #form .container {
-    max-width: 800px;
+    max-width: 700px;
     margin: 0 auto;
   }
 }
