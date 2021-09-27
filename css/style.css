@@ -758,10 +758,6 @@ button:hover, a#facebook:hover {
   width: 9rem;
 }
 
-.wrapper-recaptcha .form-control:focus~.recaptcha-bg, .wrapper-recaptcha .form-control:hover~.recaptcha-bg {
-  right: 10px;
-}
-
 .recaptcha-input input {
   padding-right: 9rem;
 }
@@ -1183,9 +1179,6 @@ button:hover, a#facebook:hover {
 }
 
 @media (max-width:480px) {
-  .wrapper-recaptcha .form-control:focus~.recaptcha-bg, .wrapper-recaptcha .form-control:hover~.recaptcha-bg {
-    right: 5px;
-  }
   .recaptcha-input input {
     padding-right: 110px;
   }
