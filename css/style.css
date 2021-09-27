@@ -166,7 +166,7 @@ h1 {
 }
 
 #form .tab-content {
-  background: url(../images/bg-form.png?v=12) top center / 100% 100% no-repeat;
+  background: url(../images/bg-form.png?v=6.1.8) top center / 100% 100% no-repeat;
   margin: -1% auto 0;
   padding: 4.5rem 6rem 3.8rem;
   position: relative;
@@ -749,13 +749,13 @@ button:hover, a#facebook:hover {
 .recaptcha-input .recaptcha-bg {
   background-size: 100%;
   background-position: center;
-  border-radius: 0px 50px 50px 0;
+  border-radius: 0px 20px 20px 0;
   height: 46px;
   overflow: hidden;
   position: absolute;
   right: 0;
   top: 0;
-  width: 10rem;
+  width: 9rem;
 }
 
 .wrapper-recaptcha .form-control:focus~.recaptcha-bg, .wrapper-recaptcha .form-control:hover~.recaptcha-bg {
@@ -763,7 +763,7 @@ button:hover, a#facebook:hover {
 }
 
 .recaptcha-input input {
-  padding-right: 10rem;
+  padding-right: 9rem;
 }
 
 @media (max-width:1700px) {
@@ -776,7 +776,7 @@ button:hover, a#facebook:hover {
   .recaptcha-input .recaptcha-bg {
     background-size: 100%;
     background-position: center;
-    border-radius: 0px 50px 50px 0;
+    border-radius: 0px 20px 20px 0;
     height: 46px;
     overflow: hidden;
     position: absolute;
@@ -1116,7 +1116,7 @@ button:hover, a#facebook:hover {
   #form .tab-content {
     margin: 0 auto 0;
     padding: 3.9rem 4rem 3rem;
-    background: url(../images/bg-form.png?v=12) top center/116% 101% no-repeat;
+    background: url(../images/bg-form.png?v=6.1.8) top center/116% 101% no-repeat;
   }
   .form-control {
     height: 36px;
@@ -1173,15 +1173,16 @@ button:hover, a#facebook:hover {
   section.thankform {
     margin-top: 2rem;
   }
+  .recaptcha-input .recaptcha-bg {
+    height: 36px;
+    right: 0;
+    top: 0;
+    width: 100px;
+    border-radius: 0 11px 11px 0;
+  }
 }
 
 @media (max-width:480px) {
-  .recaptcha-input .recaptcha-bg {
-    height: 31px;
-    right: 6px;
-    top: 7px;
-    width: 100px;
-  }
   .wrapper-recaptcha .form-control:focus~.recaptcha-bg, .wrapper-recaptcha .form-control:hover~.recaptcha-bg {
     right: 5px;
   }

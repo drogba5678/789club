@@ -41,7 +41,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=6.1.8" rel="stylesheet">
+  <link href="/build/style.min.css?v=6.1.9" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
