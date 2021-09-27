@@ -1,13 +1,18 @@
 <div class="sticky-qrcode">
-  <img data-src="images/banner-game.png" src="images/banner-game-lazy.png" border="0" alt="game bài online ăn tiền thật đã có phiên bản PC, phiên bản web">
+  <div class="container">
+    <img data-src="images/banner-game.png" src="images/banner-game-lazy.png" border="0" alt="">
+  </div>
 </div>
 <div class="loading">
-  <img src="images/loading.gif" alt="Với hàng trăm ngàn người chơi, đảm bảo bạn sẽ không cảm thấy cô đơn khi tham gia đánh bài trực tuyến">
+  <img src="images/loading.gif" alt="">
 </div>
 <div id="banners" class="carousel slide" data-ride="carousel">
+  <a class="logo text-center">
+    <img class="img-responsive" src="images/logo-lazy.png" data-src="images/logo.png" alt="">
+  </a>
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img class="d-block w-100" data-src="images/banner1.png" src="images/banner-lazy.png" alt="Game chơi bài đổi thưởng thẻ cào ăn tiền thật 789club">
+      <img class="d-block w-100" data-src="images/banner1.png" src="images/banner-lazy.png" alt="">
     </div>
   </div>
 </div>
