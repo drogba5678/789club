@@ -559,6 +559,17 @@ img {
 .sticky-qrcode .container {
   max-width: 900px;
   margin-top: 1rem;
+  display: flex;
+}
+
+.sticky-qrcode .container img {
+  flex: 1;
+  width: 25%;
+}
+
+.sticky-qrcode .container img:hover {
+  -webkit-filter: drop-shadow(2px 2px 8px #ffd600) brightness(1.3)!important;
+  filter: drop-shadow(2px 2px 8px #ffd600) brightness(1.3)!important;
 }
 
 .sticky-qrcode>img {
@@ -1029,6 +1040,10 @@ button:hover, a#facebook:hover {
 }
 
 @media (max-width:640px) {
+  #main {
+    max-width: 80%;
+    margin: auto;
+  }
   a.icon-livechat, a.icon-phone {
     width: 90px;
     height: 90px;
@@ -1158,7 +1173,7 @@ button:hover, a#facebook:hover {
     max-width: 85%;
   }
   small {
-    font-size: 80%;
+    font-size: 60%;
   }
   #form .nav-tabs {
     margin-bottom: 8px;

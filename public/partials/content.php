@@ -1,6 +1,10 @@
 <div class="sticky-qrcode">
   <div class="container">
-    <img data-src="images/banner-game.png" src="images/banner-game-lazy.png" border="0" alt="">
+    <img data-src="images/game1.png" src="images/game-lazy.png" border="0" alt="">
+    <img data-src="images/game2.png" src="images/game-lazy.png" border="0" alt="">
+    <img data-src="images/game3.png" src="images/game-lazy.png" border="0" alt="">
+    <img data-src="images/game4.png" src="images/game-lazy.png" border="0" alt="">
+
   </div>
 </div>
 <div class="loading">
