@@ -244,9 +244,9 @@ input:-webkit-autofill {
   flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  width: 120%;
+  width: 100%;
   margin: 10% auto 0;
-  left: -10%;
+  left: 0;
 }
 
 /* .form-control:hover::-webkit-input-placeholder, .form-control:focus::-webkit-input-placeholder {
@@ -348,7 +348,7 @@ a.icon-phone, a.icon-livechat {
 a.icon-phone {
   width: 234px;
   height: 124px;
-  background-image: url(../images/btn-hotline.png?v=14);
+  background-image: url(../images/btn-hotline.png?v=15);
   top: 11rem;
   left: 50%;
   transform: translateX(-50%);
@@ -380,12 +380,12 @@ a.icon-livechat {
   outline: none;
   border: none;
   padding: 0 !important;
-  margin-right: -10px;
 }
 
 a#facebook {
   margin: 0;
   margin-left: -10px;
+  display: none;
 }
 
 .error, .errors {

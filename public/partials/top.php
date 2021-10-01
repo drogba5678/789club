@@ -41,7 +41,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=6.1.13" rel="stylesheet">
+  <link href="/build/style.min.css?v=6.1.15" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
@@ -72,7 +72,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <h1></h1>
   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
-    <a href="tel:0369789789" class="icon-phone" title="">
+    <a href="tel:02877788789" class="icon-phone" title="">
       <img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt="">
 
     </a>
