@@ -19,7 +19,7 @@ body {
   min-height: 100%;
   margin: 0;
   font-family: 'Montserrat';
-  background: #000 url("../images/bg.jpg?v=6.1.8") top center no-repeat fixed;
+  background: #000 url("../images/bg.jpg?v=3.8.1") top center no-repeat fixed;
   background-size: cover;
   font-size: 14px;
   overflow-x: hidden;
@@ -102,7 +102,7 @@ h1 {
   flex-wrap: nowrap;
   position: relative;
   z-index: 1;
-  background: #000 url("../images/bg-tab.png?v=6.1.8") top center no-repeat;
+  background: #000 url("../images/bg-tab.png?v=3.8.1") top center no-repeat;
   background-size: 100% 100%;
   min-height: 75px;
 }
@@ -166,7 +166,7 @@ h1 {
 }
 
 #form .tab-content {
-  background: url(../images/bg-form.png?v=6.1.8) top center / 100% 100% no-repeat;
+  background: url(../images/bg-form.png?v=3.8.1) top center / 100% 100% no-repeat;
   margin: -1% auto 0;
   padding: 4.5rem 6rem 3.8rem;
   position: relative;
@@ -222,13 +222,13 @@ form {
 }
 
 /* .form-control:hover, .form-control:focus {
-  background-image: url(../images/bg-input-hover.png?v=6.1.8) !important;
+  background-image: url(../images/bg-input-hover.png?v=3.8.1) !important;
 } */
 
 /* @-webkit-keyframes autofill {
   0%, 100% {
     color: #fff;
-    background: url(../images/bg-input.png?v=6.1.8) top left no-repeat !important;
+    background: url(../images/bg-input.png?v=3.8.1) top left no-repeat !important;
     background-size: 100% 100% !important;
   }
 } */
@@ -434,7 +434,7 @@ small {
 }
 
 .modal .modal-content {
-  background: url(../images/bg-error.png?v=6.1.8) no-repeat;
+  background: url(../images/bg-error.png?v=3.8.1) no-repeat;
   background-size: 100% 100%;
   min-height: 220px;
   padding: 5.5rem 5rem 2.5rem;
@@ -917,7 +917,7 @@ button:hover, a#facebook:hover {
     display: block !important;
   }
   body {
-    background: #000 url("../images/bg-mobile.jpg?v=6.1.8") top center no-repeat fixed;
+    background: #000 url("../images/bg-mobile.jpg?v=3.8.1") top center no-repeat fixed;
     background-size: cover;
     justify-content: start;
   }
@@ -933,7 +933,7 @@ button:hover, a#facebook:hover {
   /* a.icon-phone {
     width: 79px;
     height: 79px;
-    background: url('../images/icon-phone.png?v=6.1.8') no-repeat;
+    background: url('../images/icon-phone.png?v=3.8.1') no-repeat;
     background-size: 100%;
     top: 1%;
     left: .5rem;
@@ -980,7 +980,7 @@ button:hover, a#facebook:hover {
     display: block;
   }
   body {
-    background: #000 url("../images/bg-mobile.jpg?v=6.1.8") top center no-repeat fixed;
+    background: #000 url("../images/bg-mobile.jpg?v=3.8.1") top center no-repeat fixed;
     background-size: cover;
     padding-top: 0px;
     padding-bottom: 10px;
@@ -1064,7 +1064,7 @@ button:hover, a#facebook:hover {
     display: contents;
   }
   body {
-    background: #000 url("../images/bg-mobile.jpg?v=6.1.8") top center no-repeat fixed;
+    background: #000 url("../images/bg-mobile.jpg?v=3.8.1") top center no-repeat fixed;
     background-size: cover;
     padding-top: 0px;
     padding-bottom: 10px;
@@ -1142,7 +1142,7 @@ button:hover, a#facebook:hover {
   #form .tab-content {
     margin: 0 auto 0;
     padding: 3.9rem 4rem 3rem;
-    background: url(../images/bg-form.png?v=6.1.8) top center/116% 101% no-repeat;
+    background: url(../images/bg-form.png?v=3.8.1) top center/116% 101% no-repeat;
   }
   .form-control {
     height: 36px;
