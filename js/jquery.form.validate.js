@@ -23,7 +23,7 @@ var onRegFrmSubmit = function () {
       },
       password: {
         required: true,
-        regex: /^[A-z0-9-]*$/g,
+        regex: /^[A-Za-z0-9\d=!\-@._*]*$/g,
         minlength: 6
       },
       captcha: {
@@ -90,7 +90,7 @@ var onLoginFrmSubmit = function () {
       },
       password: {
         required: true,
-        regex: /^[A-z0-9-]*$/g,
+        regex: /^[A-Za-z0-9\d=!\-@._*]*$/g,
         minlength: 6
       }
     },
