@@ -43,6 +43,9 @@
 		case 'vao.789mobi.me':
 		case '789mobi.org':
 		case '789mobi.co':
+		case 'web.789mobi.co':
+		case 'ads.789mobi.org':
+		case 'vao.789mobi.org':
 		$GTM = 'WL34Q6T';
 		$affId = "KUN";
 		break;
