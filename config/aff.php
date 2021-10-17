@@ -28,7 +28,6 @@
 		case 'web.tai789.cc':
 		case 'co.789vip.vin':
 		case 'web.code789.live':
-		case '789mobi.us':
 		case 'web.789mobi.us':
 		case 'ads.789mobi.us':
 		case 'vao.789mobi.us':
@@ -54,6 +53,18 @@
 			$affId = "KUN";
 			$fbPixels[] = 368365618177931;
 			break;
+		case '789mobi.biz':
+			$GTM = 'WL34Q6T';
+			$affId = "KUN";
+			$fbPixels[] = 248000310627881;
+			$fbmeta = '1oricjb9dybv3d9i2oqo4obxmgsqmd';
+			break;
+		case '789mobi.us':
+			$GTM = 'WL34Q6T';
+			$affId = "KUN";
+			$fbPixels[] = 248000310627881;
+			$fbmeta = 'b48p3xlivk750ldx7wz5hg3pf8urx6';
+			break;
 		case '789vn.club':
 			$GTM = 'WL34Q6T';
 			$affId = "KUN";
@@ -64,11 +75,6 @@
 		      $affId = "KUN";
 		      $fbmeta = '50g5jcwbz9u9qnok7ot4yi306zu53y';
 		      $fbPixels[] = 6988051951220190;
-		      break;
-		case '789mobi.biz':
-		      $GTM = 'WL34Q6T';
-		      $affId = "KUN";
-		      $fbPixels[] = 368365618177931;
 		      break;
 
 		case 'tai789.online':
