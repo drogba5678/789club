@@ -36,7 +36,6 @@
 		case 'ads.789mobi.biz':
 		case 'vao.789mobi.biz':
 		case 'web.789mobi.me':
-		case 'lp.789mobi.me':
 		case 'ads.789mobi.me':
 		case 'vao.789mobi.me':
 		case '789mobi.org':
@@ -49,6 +48,11 @@
 		break;
 	
 		case 'lp.789mobi.us':
+			$GTM = 'WL34Q6T';
+			$affId = "KUN";
+			$fbPixels[] = 368365618177931;
+			break;
+		case 'lp.789mobi.me':
 			$GTM = 'WL34Q6T';
 			$affId = "KUN";
 			$fbPixels[] = 368365618177931;
