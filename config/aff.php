@@ -80,6 +80,11 @@
 		      $fbmeta = '50g5jcwbz9u9qnok7ot4yi306zu53y';
 		      $fbPixels[] = 6988051951220190;
 		      break;
+		case '789mobi.pro':
+		      $GTM = 'WL34Q6T';
+		      $affId = "KUN";
+		      $fbmeta = '3a11e6ur2yjjchppp5aaqyb3u8dd30';
+		      break;
 
 		case 'tai789.online':
 		case 'tai789.life':
