@@ -61,13 +61,13 @@
 			$GTM = 'WL34Q6T';
 			$affId = "KUN";
 			$fbPixels[] = 248000310627881;
-			$fbmeta = '1oricjb9dybv3d9i2oqo4obxmgsqmd';
+			$fbmeta = 'cw8anmsnujqjcpx69vptvqdskxy1ci';
 			break;
 		case '789mobi.us':
 			$GTM = 'WL34Q6T';
 			$affId = "KUN";
 			$fbPixels[] = 248000310627881;
-			$fbmeta = 'b48p3xlivk750ldx7wz5hg3pf8urx6';
+			$fbmeta = '6akr7atec7xtg27yozj86e567w0ij0';
 			break;
 		case '789vn.club':
 			$GTM = 'WL34Q6T';
