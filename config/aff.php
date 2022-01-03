@@ -43,6 +43,7 @@
 		case 'web.789mobi.co':
 		case 'ads.789mobi.org':
 		case 'vao.789mobi.org':
+		case 'taigame789.us':
 		$GTM = 'WL34Q6T';
 		$affId = "KUN";
 		break;
