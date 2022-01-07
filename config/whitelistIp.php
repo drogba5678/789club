@@ -1,5 +1,24 @@
 <?php
   require_once "../config/func.php";
+
+  function ipCIDRCheck ($IP, Array $whitelistIp) {
+    foreach($whitelistIp as $CIDR) {
+      list ($net, $mask) = explode("/", $CIDR);
+     
+      $ip_net = ip2long ($net);
+      $ip_mask = ~((1 << (32 - $mask)) - 1);
+
+      $ip_ip = ip2long ($IP);
+
+      $ip_ip_net = $ip_ip & $ip_mask;
+
+      if($ip_ip_net == $ip_net)
+        return true;
+    }
+
+    return false;
+  }
+
   $ipAddress = getIpAdress();
 
   if (in_array(geoip_country_code_by_name($ipAddress), ['KH', 'LA'])) {
@@ -12,7 +31,7 @@
     $whitelistIp = json_decode(curl_exec($curl));
     curl_close($curl);
 
-    if (!in_array($ipAddress, $whitelistIp)) {
+    if (!in_array($ipAddress, $whitelistIp) && !ipCIDRCheck($ipAddress, $whitelistIp)) {
       header("HTTP/1.0 404 Not Found.");die;
     }
   }
