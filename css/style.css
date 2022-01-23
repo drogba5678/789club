@@ -272,9 +272,9 @@ input:-ms-input-placeholder {
 }
 
 a, button, textarea:focus, textarea.form-control:focus, input.form-control:focus, input[type=text]:focus, input[type=password]:focus, input[type=email]:focus, input[type=number]:focus, [type=text].form-control:focus, [type=password].form-control:focus, [type=email].form-control:focus, [type=tel].form-control:focus, [contenteditable].form-control:focus, input:-webkit-autofill, input:-webkit-autofill:hover, input:-webkit-autofill:focus, input:-webkit-autofill:active {
-  box-shadow: inset 0 -1px 0 transparent!important;
-  -webkit-box-shadow: 0 -1px 0 transparent!important;
-  outline: none!important;
+  box-shadow: inset 0 -1px 0 transparent !important;
+  -webkit-box-shadow: 0 -1px 0 transparent !important;
+  outline: none !important;
 }
 
 .mb-0 {
@@ -348,7 +348,7 @@ a.icon-phone, a.icon-livechat {
 a.icon-phone {
   width: 234px;
   height: 124px;
-  background-image: url(../images/btn-hotline.png?v=15);
+  background-image: url(../images/btn-hotline.png?v=16);
   top: 11rem;
   left: 50%;
   transform: translateX(-50%);
@@ -515,10 +515,12 @@ h5 {
     -webkit-filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
     filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
   }
+
   50% {
     -webkit-filter: none;
     filter: none;
   }
+
   100% {
     -webkit-filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
     filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
@@ -530,10 +532,12 @@ h5 {
     -webkit-filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
     filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
   }
+
   50% {
     -webkit-filter: none;
     filter: none;
   }
+
   100% {
     -webkit-filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
     filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
@@ -568,8 +572,8 @@ img {
 }
 
 .sticky-qrcode .container img:hover {
-  -webkit-filter: drop-shadow(2px 2px 8px #ffd600) brightness(1.3)!important;
-  filter: drop-shadow(2px 2px 8px #ffd600) brightness(1.3)!important;
+  -webkit-filter: drop-shadow(2px 2px 8px #ffd600) brightness(1.3) !important;
+  filter: drop-shadow(2px 2px 8px #ffd600) brightness(1.3) !important;
 }
 
 .sticky-qrcode>img {
@@ -777,9 +781,11 @@ button:hover, a#facebook:hover {
   .btn-form {
     margin: 5% auto 0;
   }
+
   .recaptcha-input input {
     padding-right: 8rem;
   }
+
   .recaptcha-input .recaptcha-bg {
     background-size: 100%;
     background-position: center;
@@ -791,6 +797,7 @@ button:hover, a#facebook:hover {
     top: 0;
     width: 8rem;
   }
+
   #form .tab-content {
     margin: 0% auto 0;
     padding: 4.5rem 6rem 3.8rem;
@@ -798,34 +805,42 @@ button:hover, a#facebook:hover {
     width: 85%;
     min-height: 246px;
   }
+
   .form-box {
     max-width: 100%;
     margin: auto;
   }
+
   #banners {
     top: 6%;
     max-width: 13%;
     position: fixed;
     left: 1%;
   }
+
   #face1111 .container, #form .container, header .container {
     max-width: 540px;
   }
+
   #form .container {
     max-width: 668px;
     margin: 0 auto;
   }
+
   .slogan {
     width: 75%;
     margin: 2% auto -9rem;
   }
+
   .sticky-qrcode {
     margin-top: -.5rem;
   }
+
   #form .nav-tabs {
     margin-bottom: 10px;
     min-height: 70px;
   }
+
   .sticky-qrcode .container {
     max-width: 560px;
     margin-top: .4rem;
@@ -837,10 +852,12 @@ button:hover, a#facebook:hover {
     max-width: 800px;
     margin-top: .5rem;
   }
+
   .slogan {
     width: 80%;
     margin: 2% auto -10rem;
   }
+
   #form .container {
     max-width: 700px;
     margin: 0 auto;
@@ -857,25 +874,31 @@ button:hover, a#facebook:hover {
     text-align: center;
     margin-bottom: -2rem;
   }
+
   .logo-bai>img, .logo>img, .slogan>img {
     width: initial;
   }
+
   a.icon-phone {
     position: fixed;
     left: 6rem;
     top: 1rem;
     background: transparent;
   }
+
   a.icon-livechat {
     top: 1rem;
     bottom: auto;
   }
+
   .icon-phone img {
     display: block;
   }
+
   a.icon-phone {
     height: 102px;
   }
+
   #banners, .welcome>img {
     display: none !important;
   }
@@ -894,42 +917,54 @@ button:hover, a#facebook:hover {
     width: 100%;
     margin: 4% auto .5rem;
   }
+
   .btn1111>small {
     display: none !important;
   }
+
   .dacotaikhoan {
     display: none !important;
   }
+
   .tabcontent_style .btnsubmit {
     width: 100%;
     margin: 0 auto;
   }
+
   .btn-form {
     margin: 12% auto 0;
   }
+
   .onlyregister #tabregister {
     max-width: 65% !important;
   }
+
   .onlyregister .changeImg {
     display: none !important;
   }
+
   .onlyregister .changeImg2 {
     display: block !important;
   }
+
   body {
     background: #000 url("../images/bg-mobile.jpg?v=3.8.1") top center no-repeat fixed;
     background-size: cover;
     justify-content: start;
   }
+
   .showpc {
     display: none;
   }
+
   .hidepc {
     display: block;
   }
+
   a.icon-phone, .sticky-qrcode, #banners, #games {
     display: none;
   }
+
   /* a.icon-phone {
     width: 79px;
     height: 79px;
@@ -947,18 +982,22 @@ button:hover, a#facebook:hover {
   .sticky-qrcode {
     display: none;
   }
+
   .icon-phone img {
     display: block;
     margin-left: 20px;
   }
+
   a.icon-livechat {
     right: 0;
   }
+
   .icon-phone img {
     display: block;
     margin-left: 20px;
     max-width: initial;
   }
+
   #form .nav-tabs {
     width: 89%;
   }
@@ -979,16 +1018,19 @@ button:hover, a#facebook:hover {
   a.icon-phone {
     display: block;
   }
+
   body {
     background: #000 url("../images/bg-mobile.jpg?v=3.8.1") top center no-repeat fixed;
     background-size: cover;
     padding-top: 0px;
     padding-bottom: 10px;
   }
+
   .adv {
     margin-bottom: -1%;
     width: 70%;
   }
+
   .adv_style.adv {
     width: 80%;
   }
@@ -998,12 +1040,15 @@ button:hover, a#facebook:hover {
   .adv {
     width: 58%;
   }
+
   .adv_style.adv {
     width: 70%;
   }
+
   .btn-store {
     width: 59%;
   }
+
   .playweb {
     width: 39%;
   }
@@ -1013,27 +1058,35 @@ button:hover, a#facebook:hover {
   .logo {
     width: 30%;
   }
+
   .slogan {
     width: 80%;
   }
+
   .adv {
     width: 28%;
   }
+
   .adv_style.adv {
     width: 38%;
   }
+
   .btn-store {
     width: 35%;
   }
+
   .playweb {
     width: 25%;
   }
+
   #form .nav-tabs {
     width: 66%;
   }
+
   #form .tab-content {
     width: 76%;
   }
+
   .mt-2rem {
     margin-top: 8% !important;
   }
@@ -1044,161 +1097,203 @@ button:hover, a#facebook:hover {
     max-width: 80%;
     margin: auto;
   }
+
   a.icon-livechat, a.icon-phone {
     width: 90px;
     height: 90px;
   }
+
   .welcome {
     position: fixed;
     left: 0;
     top: 2%;
   }
+
   .icon-phone img {
     display: block;
     margin-left: 0;
     max-width: initial;
     max-width: 90px;
   }
+
   a.icon-phone {
     left: 0;
     display: contents;
   }
+
   body {
     background: #000 url("../images/bg-mobile.jpg?v=3.8.1") top center no-repeat fixed;
     background-size: cover;
     padding-top: 0px;
     padding-bottom: 10px;
   }
+
   body.fullscreen {
     background-size: auto;
   }
+
   a>img {
     width: 100%;
   }
+
   .logo {
     width: 36%;
   }
+
   .playweb {
     width: 69% !important;
   }
+
   .btn-store {
     width: 85% !important;
   }
+
   .adv {
     width: 75%;
   }
+
   .adv>div {
     width: 100%;
     text-align: center;
   }
+
   #main {
     margin-top: 10px;
   }
+
   #main, .mt-2rem {
-    margin-top: -2%!important;
+    margin-top: -2% !important;
   }
+
   .error, .errors {
     font-size: 13px;
   }
+
   .adv_style.adv {
     width: 90%;
   }
+
   .vuottuonglua {
     max-width: 85%;
   }
+
   .modal-dialog {
     max-width: 300px;
   }
+
   .modal .modal-content {
     padding: 4rem 3rem 2.5rem;
     min-height: 142px;
   }
+
   .modal .modal-content .modal-body {
     font-size: 12px;
   }
+
   .form-group>i.icon-prepend {
     left: 0;
   }
+
   .form-box, form {
     max-width: 100%;
     width: 100%;
     margin: auto;
   }
+
   #form .nav-tabs {
     margin-bottom: 10px;
     min-height: 57px;
   }
+
   #form .nav-tabs {
     width: 100%;
   }
+
   #form .tab-content {
     min-height: 178px;
     width: 100%;
   }
+
   .slogan {
     width: 94%;
     margin: 4% auto 0rem;
   }
+
   #form .tab-content {
     margin: 0 auto 0;
     padding: 3.9rem 4rem 3rem;
     background: url(../images/bg-form.png?v=3.8.1) top center/116% 101% no-repeat;
   }
+
   .form-control {
     height: 36px;
     font-size: 12px;
     padding-left: 50px;
   }
+
   .form-group>i {
     height: 36px;
     font-size: 14px;
   }
+
   .form-control {
     border-radius: 11px;
     margin-bottom: .5rem;
   }
+
   .form-group>i.icon-prepend {
     left: -4px;
     width: 36px;
     top: 0px;
   }
+
   i.icon-prepend.mta1 {
     margin-top: 0px;
   }
+
   .btn-form {
     margin: 2% auto 0;
     transform: translateY(7px);
   }
+
   .vuottuonglua img {
     max-width: 85%;
   }
+
   small {
     font-size: 60%;
   }
+
   #form .nav-tabs {
     margin-bottom: 8px;
     min-height: 49px;
   }
+
   .logo {
     width: 29%;
     margin-top: 3px;
   }
+
   .error, .errors {
     margin-top: -.5rem;
     font-size: 12px !important;
   }
+
   .slogan {
     width: 88%;
     margin: 6% auto -6%;
     z-index: 2;
   }
+
   .vuottuonglua {
     max-width: 72%;
     margin: -5px auto;
   }
+
   section.thankform {
     margin-top: 2rem;
   }
+
   .recaptcha-input .recaptcha-bg {
     height: 36px;
     right: 0;
@@ -1212,9 +1307,11 @@ button:hover, a#facebook:hover {
   .recaptcha-input input {
     padding-right: 110px;
   }
+
   .adv {
     width: 70%;
   }
+
   .adv_style.adv {
     width: 90%;
   }
@@ -1254,18 +1351,23 @@ button:hover, a#facebook:hover {
   h1, h2, h3, h4, h5, h6 {
     font-size: 16px;
   }
+
   h4 {
     font-size: 13px;
   }
+
   small {
     font-size: 70%;
   }
+
   div#register h3, div#login h3 {
     font-size: 16px;
   }
+
   .error, .errors {
     font-size: 10px;
   }
+
   .ads-no-web {
     width: 42%;
   }
