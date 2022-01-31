@@ -348,10 +348,16 @@ a.icon-phone, a.icon-livechat {
 a.icon-phone {
   width: 234px;
   height: 124px;
-  background-image: url(../images/btn-hotline.png?v=16);
+  background-image: url(../images/btn-hotline.png?v=17);
   top: 11rem;
   left: 50%;
   transform: translateX(-50%);
+}
+
+a.icon-phone2 {
+  background-image: url(../images/btn-hotline2.png?v=17);
+  top: 18rem;
+  height: 70px;
 }
 
 .welcome {
@@ -899,6 +905,10 @@ button:hover, a#facebook:hover {
     height: 102px;
   }
 
+  a.icon-phone2 {
+    display: none;
+  }
+
   #banners, .welcome>img {
     display: none !important;
   }
@@ -1012,11 +1022,18 @@ button:hover, a#facebook:hover {
     max-width: 35%;
     display: inline-block;
   }
+  a.icon-phone2 {
+    display: none;
+  }
 }
 
 @media only screen and (min-device-width:320px) and (max-device-width:1024px) and (orientation:landscape) {
   a.icon-phone {
     display: block;
+  }
+
+  a.icon-phone2 {
+    display: none;
   }
 
   body {
@@ -1119,6 +1136,10 @@ button:hover, a#facebook:hover {
   a.icon-phone {
     left: 0;
     display: contents;
+  }
+
+  a.icon-phone2 {
+    display: none;
   }
 
   body {
