@@ -1,7 +1,7 @@
 <?php
 
 return [
-	"apiUrl" => "https://api.xeui.io/id/res",
+	"apiUrl" => "https://api.xeui.live/id/res",
   "commandReg" => "registerLPHash",
   "commandLogin" => "loginLPHash",
   "SecretKey" => 'domaytimduocday',
