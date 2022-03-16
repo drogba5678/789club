@@ -1,7 +1,7 @@
 <?php
 $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
 return [
-  "apiUrl" => "https://api.". $conf['api'] ?? "xeui.live" ."/id/res",
+  "apiUrl" => "https://api.". ($conf['api'] ?? "xeui.live") ."/id/res",
   "commandReg" => "registerLPHash",
   "commandLogin" => "loginLPHash",
   "SecretKey" => 'domaytimduocday',
