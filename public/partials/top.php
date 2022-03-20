@@ -64,7 +64,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=3.8.3" rel="stylesheet">
+  <link href="/build/style.min.css?v=3.8.4" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
@@ -94,7 +94,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:0396693616" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
-    <a href="tel:0376797577" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a>
+    <a href="tel:02877788789" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a>
   </div>
   <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
   <div>
