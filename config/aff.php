@@ -6,7 +6,6 @@
 	$fbmeta = null;
 
 	switch ($_SERVER['HTTP_HOST']) {
-		case 'tai789.net':
 		case 'tai789.top':
 		case 'tai789.vip':
 		case 'tai.choi789.info':
@@ -123,6 +122,10 @@
 			break;
 		case 'qc.789.moi':
 			$showCanonical = false;
+			break;
+		case 'tai789.net':
+			$affId = "789_seo_cheng2";
+			$GTM = 'WL34Q6T';
 			break;
     }
 	

@@ -11,8 +11,8 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <meta http-equiv="content-language" content="vi" />
   <meta name="google" content="notranslate" />
-  <meta name="title" content="789 game  - Top 1 game bài đổi thưởng 789 Club uy tín 2021" />
-  <meta name="description" content="Game 789 Club là game đánh bài đổi thưởng với nhiều thể loại như: Tài xỉu, Tiến lên, Phỏm... +50K khi tham gia game đánh bài đổi thưởng trực tuyến">
+  <meta name="title" content="789Club - Top game bài đổi thưởng 789 Club uy tín 2022 - Tải 789Club" />
+  <meta name="description" content=" Link  789Club - Game 789 Club là game đánh bài đổi thưởng với nhiều thể loại như: Tài xỉu, Tiến lên, Phỏm... +50K khi tham gia game 789Club">
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
@@ -25,16 +25,14 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <meta name="referrer" content="no-referrer" />
   <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));   ?>" />
-  <meta name="google-site-verification" content="n0YpHTH8LtLnmtK7TQ_xcC5ydwJo5qN3WTe0lIVfPf4" />
-  <meta name="google-site-verification" content="AXcRYxfS0FIyMyMpRuthiWShuI4W0SKuMOJENdPLNYk" />
-  <meta name="google-site-verification" content="hPKRxzxLlRUO1aXegspmEYhA0wPWn4UJOE5d_SzOpHM" />
+  <meta name="google-site-verification" content="ftmoFR_QaBtcdKDDuVizNdvoP5OaSXuRSJupIZIcano" />
 
   <!-- AFF ID -->
   <meta name="affId" content="<?php echo $affId; ?>">
   <!-- CSRF Token -->
   <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
 
-  <title>789 game - Top 1 game bài đổi thưởng 789 Club uy tín 2021</title>
+  <title>789Club - Top game bài đổi thưởng 789 Club uy tín 2022 - Tải 789Club</title>
 
   <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
@@ -90,7 +88,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <h1>789 game - Top 1 game bài đổi thưởng 789 Club uy tín 2021</h1>
+  <h1>789Club - Top game bài đổi thưởng 789 Club uy tín 2022 - Tải 789Club</h1>
   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
