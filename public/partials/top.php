@@ -16,7 +16,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
-    <link rel="canonical" href="https://<?php echo $conf['cp']; ?>" />
+    <link rel="canonical" href="https://qc.789d.club/" />
   <?php endif ?>
   <?php if ($fbmeta != null) : ?>
     <meta name="facebook-domain-verification" content="<?php echo $fbmeta; ?>" />
