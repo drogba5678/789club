@@ -124,6 +124,7 @@
 			$showCanonical = false;
 			break;
 		case 'tai789.net':
+		case 'tai789.cc':
 			$affId = "789_seo_cheng2";
 			$GTM = 'WL34Q6T';
 			break;
