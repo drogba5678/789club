@@ -16,7 +16,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
-    <link rel="canonical" href="https://tai789.net/" />
+    <link rel="canonical" href="https://tai789.cc/" />
   <?php endif ?>
   <?php if ($fbmeta != null) : ?>
     <meta name="facebook-domain-verification" content="<?php echo $fbmeta; ?>" />
@@ -26,7 +26,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta name="referrer" content="no-referrer" />
   <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));   ?>" />
   <meta name="google-site-verification" content="ftmoFR_QaBtcdKDDuVizNdvoP5OaSXuRSJupIZIcano" />
-
+  <meta name="google-site-verification" content="4IussxqfLPjQVFpopy9n_xsof0hYuFH4ayjQNCEadl0" />
   <!-- AFF ID -->
   <meta name="affId" content="<?php echo $affId; ?>">
   <!-- CSRF Token -->
