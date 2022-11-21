@@ -42,6 +42,24 @@ a {
   color: #f89e22;
 }
 
+.btn-seo {
+  display: block;
+  width: 100%;
+  text-align: right;
+
+  padding: 0rem 4rem 1rem;
+}
+
+button.white {
+  color: #ffffff;
+  padding: 0;
+  display: inline-block;
+  width: 100px;
+  /* max-width: 200px; */
+  text-shadow: 1px 1px 1px #000;
+}
+
+
 a:hover {
   color: #f89e22;
 }
@@ -783,6 +801,110 @@ button:hover, a#facebook:hover {
   padding-right: 9rem;
 }
 
+#seoInfo {
+  margin-top: 0rem;
+  font-size: 15px;
+  color: #fff;
+  padding-bottom: 2rem;
+  text-align: left;
+}
+
+#seoInfo b {
+  font-weight: 700;
+}
+
+#seoInfo h1 {
+  display: block;
+  font-size: 18px;
+}
+
+#seoInfo h2 {
+  font-size: 16px;
+}
+
+#seoInfo h3 {
+  font-size: 14px;
+}
+
+#seoInfo .container {
+  max-width: 770px;
+}
+
+#seoInfo a {
+  color: #fff;
+  text-shadow: 1px 1px 0 #c02e05, 1px -1px 0 #c02e05, -1px 1px 0 #c02e05, -1px -1px 0 #c02e05, 1px 0px 0 #c02e05, 0px 1px 0 #c02e05, -1px 0px 0 #c02e05, 0px -1px 0 #c02e05;
+}
+
+section#seoInfo img {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+.nano {
+  overflow: hidden;
+}
+
+h2.mb-2 {
+  margin-bottom: 1rem !important;
+  /* display: inline-block; */
+}
+
+#seoModal .modal-content {
+  padding: 0;
+}
+
+#info::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  border-radius: 9px;
+  background-color: #fff;
+}
+
+#info::-webkit-scrollbar {
+  width: 9px;
+  background-color: transparent;
+}
+
+#seoModal .modal-content {
+  background: transparent;
+}
+
+#seoModal .modal-content button {
+  right: -10%;
+  left: auto;
+  top: -10%;
+  bottom: auto;
+}
+
+#info::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+  background-color: #555;
+}
+
+#seoModal .modal-content .modal-body {
+  max-width: 100%;
+}
+
+#seoInfo #info {
+  max-height: 400px;
+  overflow-y: scroll;
+  outline: none;
+  padding-top: 1rem;
+  overflow-x: hidden;
+}
+
+
+
+
+@media (min-width: 1024px) {
+  #seoModal .modal-dialog {
+    max-width: 600px;
+    margin: 1.75rem auto;
+  }
+
+
+}
+
 @media (max-width:1600px) {
   .btn-form {
     margin: 5% auto 0;
@@ -1022,6 +1144,7 @@ button:hover, a#facebook:hover {
     max-width: 35%;
     display: inline-block;
   }
+
   a.icon-phone2 {
     display: none;
   }
@@ -1030,6 +1153,10 @@ button:hover, a#facebook:hover {
 @media only screen and (min-device-width:320px) and (max-device-width:1024px) and (orientation:landscape) {
   a.icon-phone {
     display: block;
+  }
+
+  #seoInfo {
+    padding-bottom: 0;
   }
 
   a.icon-phone2 {
@@ -1041,6 +1168,14 @@ button:hover, a#facebook:hover {
     background-size: cover;
     padding-top: 0px;
     padding-bottom: 10px;
+  }
+
+  #seoInfo #info {
+    max-height: 70vh;
+    overflow-y: scroll;
+    outline: 0;
+    padding-top: 1rem;
+    overflow-x: hidden;
   }
 
   .adv {
@@ -1110,6 +1245,26 @@ button:hover, a#facebook:hover {
 }
 
 @media (max-width:640px) {
+  #seoModal .modal-content button {
+    right: -5%;
+    left: auto;
+    top: -13%;
+    bottom: auto;
+  }
+
+
+  #seoModal .modal-dialog {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .btn-seo {
+    display: block;
+    width: 100%;
+    text-align: right;
+    padding: 0 1rem 1rem;
+  }
+
   #main {
     max-width: 80%;
     margin: auto;

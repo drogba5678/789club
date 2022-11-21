@@ -11,8 +11,8 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <meta http-equiv="content-language" content="vi" />
   <meta name="google" content="notranslate" />
-  <meta name="title" content="789Club - Top game bài đổi thưởng 789 Club uy tín 2022 - Tải 789Club" />
-  <meta name="description" content=" Link  789Club - Game 789 Club là game đánh bài đổi thưởng với nhiều thể loại như: Tài xỉu, Tiến lên, Phỏm... +50K khi tham gia game 789Club">
+  <meta name="title" content="789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức" />
+  <meta name="description" content="Trang tải 789 club cho Ios, Android chính thức để nhận 50k tân thủ. Đăng nhập, đăng ký 789club chơi đa dạng bài đổi thưởng.">
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
@@ -24,7 +24,8 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <meta name="referrer" content="no-referrer" />
-  <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));   ?>" />
+  <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));      ?>" />
+
   <meta name="google-site-verification" content="ftmoFR_QaBtcdKDDuVizNdvoP5OaSXuRSJupIZIcano" />
   <meta name="google-site-verification" content="4IussxqfLPjQVFpopy9n_xsof0hYuFH4ayjQNCEadl0" />
   <!-- AFF ID -->
@@ -32,7 +33,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <!-- CSRF Token -->
   <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
 
-  <title>789Club - Top game bài đổi thưởng 789 Club uy tín 2022 - Tải 789Club</title>
+  <title>789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức</title>
 
   <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
@@ -62,7 +63,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=3.8.9" rel="stylesheet">
+  <link href="/build/style.min.css?v=3.8.10" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
@@ -88,7 +89,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <h1>789Club - Top game bài đổi thưởng 789 Club uy tín 2022 - Tải 789Club</h1>
+  <h1>789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức</h1>
   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
@@ -114,7 +115,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
     <section id="form">
       <div class="container">
         <div class="row">
-          <div class="tab-content">
+          <div class="tab-content ">
             <ul class="nav nav-tabs">
               <li class="active" id="tabregister">
                 <a id="register-tab" data-toggle="tab" href="#register" class="show active">
@@ -210,6 +211,11 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                 </div>
               </form>
             </div>
+          </div>
+          <div class="btn-seo">
+            <button type="button" class="btn white" data-toggle="modal" data-target="#seoModal">
+              Xem thêm
+            </button>
           </div>
         </div>
       </div>
