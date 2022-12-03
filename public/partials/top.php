@@ -90,12 +90,12 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   <h1>789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức</h1>
-  <div class="welcome">
+<!--   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
-    <!-- <a href="tel:02877788789" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a> -->
+    <a href="tel:02877788789" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a>
   </div>
-  <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
+  <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a> -->
   <div>
     <header>
       <div class="container">
