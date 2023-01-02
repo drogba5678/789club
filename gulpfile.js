@@ -20,7 +20,8 @@ const jsPath = [
 './js/re.js',
 './js/jquery.validate.min.js',
 './js/jquery.form.validate.js',
-'./js/app.sdfsdfdsfsf.js'
+'./js/app.sdfsdfdsfsf.js',
+'./js/lc.js'
 ];
 // CSS task
 function css() {

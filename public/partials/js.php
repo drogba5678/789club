@@ -1,7 +1,7 @@
 <script>
 	var v = '3.8.3';
 </script>
-<script src="/build/app.min.js?v=3.8.5"></script>
+<script src="/build/app.min.js?v=3.8.6"></script>
 <?php if (count($fbPixels) > 0) { ?>
 	<!-- Facebook Pixel Code -->
 	<script>
@@ -35,7 +35,7 @@
 	</noscript>
 	<!-- End Facebook Pixel Code -->
 <?php } ?>
-<!-- <noscript>
-	<a href="https://www.livechatinc.com/chat-with/11920617/" rel="nofollow">Chat with us</a>,
+<noscript>
+	<a href="https://www.livechatinc.com/chat-with/14834220/" rel="nofollow">Chat with us</a>,
 	powered by <a href="https://www.livechatinc.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a>
-</noscript> -->
+</noscript>
