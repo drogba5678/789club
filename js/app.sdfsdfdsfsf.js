@@ -3,7 +3,7 @@ var affId = $('meta[name="affId"]').attr('content');
 var userAgent = navigator.userAgent || navigator.vendor || window.opera;
 var isIPadPro = /Macintosh/.test(userAgent) && 'ontouchend' in document;
 var session = null;
-var isMobile = true;
+var isMobile = false;
 var autofill = false;
 
 function receiveMessage(event) {
