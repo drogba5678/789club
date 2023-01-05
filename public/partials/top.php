@@ -94,8 +94,8 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
     <a href="tel:02877788789" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a>
-  </div>
-  <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a> -->
+  </div> -->
+  <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
   <div>
     <header>
       <div class="container">
