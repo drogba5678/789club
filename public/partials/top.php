@@ -11,8 +11,8 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <meta http-equiv="content-language" content="vi" />
   <meta name="google" content="notranslate" />
-  <meta name="title" content="789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức" />
-  <meta name="description" content="Trang tải 789 club cho Ios, Android chính thức để nhận 50k tân thủ. Đăng nhập, đăng ký 789club chơi đa dạng bài đổi thưởng.">
+  <meta name="title" content="789 Club - Tải Game 789 Ios, Android, Apk Uy Tín Nhất 2023" />
+  <meta name="description" content="789 Club cung cấp sản phẩm, dịch vụ sòng bài trực tuyến. Tải 789 club trải nghiệm chơi sòng bạc đẳng cấp Las Vegas thu nhỏ ngay!">
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
@@ -33,7 +33,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <!-- CSRF Token -->
   <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
 
-  <title>789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức</title>
+  <title>789 Club - Tải Game 789 Ios, Android, Apk Uy Tín Nhất 2023</title>
 
   <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
