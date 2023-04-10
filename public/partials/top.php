@@ -11,7 +11,7 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <meta http-equiv="content-language" content="vi" />
   <meta name="google" content="notranslate" />
-  <meta name="title" content="789 Club - Tải Game 789 Ios, Android, Apk Uy Tín Nhất 2023" />
+  <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023" />
   <meta name="description" content="789 Club cung cấp sản phẩm, dịch vụ sòng bài trực tuyến. Tải 789 club trải nghiệm chơi sòng bạc đẳng cấp Las Vegas thu nhỏ ngay!">
   <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
   <meta name="author" content="789 Club">
@@ -24,16 +24,13 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <meta name="referrer" content="no-referrer" />
-  <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));      ?>" />
-
-  <meta name="google-site-verification" content="ftmoFR_QaBtcdKDDuVizNdvoP5OaSXuRSJupIZIcano" />
-  <meta name="google-site-verification" content="4IussxqfLPjQVFpopy9n_xsof0hYuFH4ayjQNCEadl0" />
+  <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));?>" />
   <!-- AFF ID -->
   <meta name="affId" content="<?php echo $affId; ?>">
   <!-- CSRF Token -->
   <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
 
-  <title>789 Club - Tải Game 789 Ios, Android, Apk Uy Tín Nhất 2023</title>
+  <title>789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023</title>
 
   <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
@@ -101,13 +98,13 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
       <div class="container">
         <div class="row hidepc">
           <a class="logo text-center">
-            <img class="img-responsive" src="images/logo-lazy.png" data-src="images/logo.png" alt="789 - tải game bài đổi thưởng nhiều người chơi nhất">
+            <img class="img-responsive" src="images/logo-lazy.png" data-src="images/logo.png" alt="Game bài 789 Club">
           </a>
         </div>
         <div class="row">
           <a class="slogan text-center">
             <img class="img-responsive showpc" src="images/slogan-lazy.png" data-src="images/slogan.png" alt="789 - tải game bài đổi thưởng nhiều người chơi nhất">
-            <img class="img-responsive hidepc" src="images/slogan-mb-lazy.png" data-src="images/slogan-mb.png" alt="789 - tải game bài đổi thưởng nhiều người chơi nhất">
+            <img class="img-responsive hidepc" src="images/slogan-mb-lazy.png" data-src="images/slogan-mb.png" alt="Sòng bài đẳng cấp Las Vegas 789 club">
           </a>
         </div>
       </div>
@@ -119,17 +116,17 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
             <ul class="nav nav-tabs">
               <li class="active" id="tabregister">
                 <a id="register-tab" data-toggle="tab" href="#register" class="show active">
-                  <img src="images/tab-lazy.png" data-src="images/tab-dangky.png" alt="Cơ hội nhận tới 200k khi tham gia đánh bài ăn tiền thật trực tuyến trên 789.club">
-                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangky-active.png" alt="Cơ hội nhận tới 200k khi tham gia đánh bài ăn tiền thật trực tuyến trên 789.club" class="changeImg">
-                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangky-mb.png" alt="Cơ hội nhận tới 200k khi tham gia đánh bài ăn tiền thật trực tuyến trên 789.club" class="changeImg2">
+                  <img src="images/tab-lazy.png" data-src="images/tab-dangky.png" alt="Đăng ký 789 Club">
+                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangky-active.png" alt="Đăng ký 789" class="changeImg">
+                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangky-mb.png" alt="Đăng ký thành viên tại 789 Club" class="changeImg2">
 
                 </a>
               </li>
               <li id="choinhanhtab">
                 <a id="login-tab" data-toggle="tab" href="#login">
-                  <img src="images/tab-lazy.png" data-src="images/tab-dangnhap.png" alt="game chơi bài đổi thẻ cào uy tín, không giới hạn số lượng thẻ cào đổi ra">
-                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangnhap-active.png" alt="game chơi bài đổi thẻ cào uy tín, không giới hạn số lượng thẻ cào đổi ra">
-                  <img class="tabsweb" src="images/tab-active-lazy.png" data-src="images/tab-choinhanhweb.png" alt="game chơi bài đổi thẻ cào uy tín, không giới hạn số lượng thẻ cào đổi ra">
+                  <img src="images/tab-lazy.png" data-src="images/tab-dangnhap.png" alt="đăng nhập 789 Club">
+                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangnhap-active.png" alt="đăng nhập vào 789 club">
+                  <img class="tabsweb" src="images/tab-active-lazy.png" data-src="images/tab-choinhanhweb.png" alt="chơi 789 club nhanh trên web">
                 </a>
               </li>
             </ul>
@@ -146,14 +143,14 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                   <div class="form-group">
                     <input type="text" class="form-control" id="usrname" name="username" placeholder="Tên đăng nhập" autocomplete="off">
                     <i class="icon-prepend">
-                      <img src="images/icon-user.png" data-src="images/icon-user.png" alt="">
+                      <img src="images/icon-user.png" data-src="images/icon-user.png" alt="biểu tượng user">
                     </i>
                   </div>
                   <div class="form-group">
                     <input type="password" class="form-control" id="pwd" name="password" placeholder="Mật khẩu">
                     <i class="far fa-eye"></i>
                     <i class="icon-prepend">
-                      <img src="images/icon-lock.png" data-src="images/icon-lock.png" alt="">
+                      <img src="images/icon-lock.png" data-src="images/icon-lock.png" alt="biểu thượng khóa user">
                     </i>
                   </div>
                   <div class="form-group wrapper-recaptcha">
@@ -162,16 +159,16 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                       <div class="recaptcha-bg" style="background-image: url('/get-captcha.html');"></div>
                     </div>
                     <i class="icon-prepend mta1">
-                      <img src="images/icon-captcha.png" data-src="images/icon-captcha.png" alt="">
+                      <img src="images/icon-captcha.png" data-src="images/icon-captcha.png" alt="mã captcha đăng nhập 789 club">
                     </i>
                   </div>
                 </div>
                 <div class="form-group btn-form">
                   <button class="btnsubmit" type="submit">
-                    <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="cách đăng ký tài khoản game bài đổi thưởng mới nhất 2020" width="100%" />
+                    <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="Đăng ký 789 Club" width="100%" />
                   </button>
                   <a id="facebook" href="javascript:;" onclick="onLoginFB();" class="facebook-reg">
-                    <img src="images/btn-facebook-lazy.png" data-src="images/btn-facebook.png" alt="Game bài đổi thưởng qua thẻ ngân hàng, hổ trợ tất cả các ngân hàng lớn tại Việt Nam" width="100%">
+                    <img src="images/btn-facebook-lazy.png" data-src="images/btn-facebook.png" alt="đăng ký 789 club qua facebook" width="100%">
                   </a>
                 </div>
               </form>
@@ -190,23 +187,23 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
                     <input type="text" id="username" class="form-control" name="username" placeholder="Tên đăng nhập" autocomplete="off">
                     <!-- <i class="fas fa-user icon-prepend"></i> -->
                     <i class="icon-prepend">
-                      <img src="images/icon-user.png" data-src="images/icon-user.png" alt="">
+                      <img src="images/icon-user.png" data-src="images/icon-user.png" alt="biểu tượng user 789 club">
                     </i>
                   </div>
                   <div class="form-group">
                     <input type="password" class="form-control" name="password" placeholder="Mật khẩu">
                     <i class="far fa-eye"></i>
                     <i class="icon-prepend">
-                      <img src="images/icon-lock.png" data-src="images/icon-lock.png" alt="">
+                      <img src="images/icon-lock.png" data-src="images/icon-lock.png" alt="biểu tượng ổ khóa tại 789 club">
                     </i>
                   </div>
                 </div>
                 <div class="form-group btn-form">
                   <button class="btnsubmit" type="submit">
-                    <img src="images/btn-lazy.png" data-src="images/btn-dangnhap.png" alt="đăng nhập ứng dụng đánh bài trực tuyến ăn tiền thật" width="100%">
+                    <img src="images/btn-lazy.png" data-src="images/btn-dangnhap.png" alt="Đăng nhập 789 club chơi game" width="100%">
                   </button>
                   <a id="facebook" href="javascript:;" onclick="onLoginFB();" class="facebook-reg">
-                    <img src="images/btn-facebook-lazy.png" data-src="images/btn-facebook.png" alt="789 còn là cổng game đổi thẻ cào uy tín, phí chuyển đổi thấp" width="100%">
+                    <img src="images/btn-facebook-lazy.png" data-src="images/btn-facebook.png" alt="Đăng nhập 789 club qua facebook" width="100%">
                   </a>
                 </div>
               </form>
