@@ -122,13 +122,13 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
 
                 </a>
               </li>
-              <li id="choinhanhtab">
+<!--               <li id="choinhanhtab">
                 <a id="login-tab" data-toggle="tab" href="#login">
                   <img src="images/tab-lazy.png" data-src="images/tab-dangnhap.png" alt="đăng nhập 789 Club">
                   <img src="images/tab-active-lazy.png" data-src="images/tab-dangnhap-active.png" alt="đăng nhập vào 789 club">
                   <img class="tabsweb" src="images/tab-active-lazy.png" data-src="images/tab-choinhanhweb.png" alt="chơi 789 club nhanh trên web">
                 </a>
-              </li>
+              </li> -->
             </ul>
             <div id="register" class="tab-pane fade">
               <form class="regFrm" name="registerForm" action="" id="registerForm" method="POST" role="form">

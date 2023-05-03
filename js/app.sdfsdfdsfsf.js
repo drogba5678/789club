@@ -184,22 +184,22 @@ var onPlayWeb = function (obj) {
   if (typeof fbq !== "undefined")
     fbq('track', 'ClickPlayWeb');
 
-  if (session == null) {
-    $(obj).parent().hide();
-    $('#main').addClass('mt-2rem');
-    $('.nav-tabs').addClass('tabs-active');
-    $('#form').addClass('choinhanh').show();
-    $('.adv, .dacotaikhoan, .hoac, #playonweb').hide();
-    $('.nav-tabs #register-tab').removeClass('show active');
-    $('.nav-tabs #login-tab').addClass('show active');
-    $('.tab-content #register').removeClass('in active show');
-    $('.tab-content #login').addClass('in active show');
-    $(".nav-tabs > li").removeClass('active');
-    $(".nav-tabs > li:has(> a.active)").addClass('active');
-    $('#username').focus();
+  // if (session == null) {
+  //   $(obj).parent().hide();
+  //   $('#main').addClass('mt-2rem');
+  //   $('.nav-tabs').addClass('tabs-active');
+  //   $('#form').addClass('choinhanh').show();
+  //   $('.adv, .dacotaikhoan, .hoac, #playonweb').hide();
+  //   $('.nav-tabs #register-tab').removeClass('show active');
+  //   $('.nav-tabs #login-tab').addClass('show active');
+  //   $('.tab-content #register').removeClass('in active show');
+  //   $('.tab-content #login').addClass('in active show');
+  //   $(".nav-tabs > li").removeClass('active');
+  //   $(".nav-tabs > li:has(> a.active)").addClass('active');
+  //   $('#username').focus();
 
-    return;
-  }
+  //   return;
+  // }
 
   window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string;
   return;
