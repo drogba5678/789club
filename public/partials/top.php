@@ -1,6 +1,19 @@
 <?php
 require_once "../config/csrf.php";
 $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+$getParram = $_GET;
+$setparram = '';
+$addparram = '';
+$count = 0;
+foreach ($getParram as $key => $value) {
+  if ($key != 'branchseo') {
+    if($count > 0) {
+      $addparram = '&'; 
+    }
+    $setparram .= $addparram.$key.'='.$value;
+  }
+  $count++;
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -214,6 +227,11 @@ $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), tru
               Xem thêm
             </button>
           </div>
+        </div>
+        <div class="row playonweb-pc">
+          <a href="https://<?php echo $conf['wg'].'?'.$setparram; ?>" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
+            <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Chơi 789 club nhanh trên web" width="100%" />
+          </a>
         </div>
       </div>
     </section>

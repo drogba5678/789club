@@ -86,7 +86,7 @@ $(document).ready(function () {
   updateActions();
 
   if (/windows phone/i.test(userAgent)) {
-    $('.sticky-qrcode, #main, #face1111').hide();
+    $('.sticky-qrcode, #main, #face1111, .playonweb-pc').hide();
     $('.tab-content #register').addClass('in active show');
     isMobile = true;
     $('#form').addClass('choinhanh');
@@ -95,7 +95,7 @@ $(document).ready(function () {
 
 
   if (/android/i.test(userAgent)) {
-    $('.sticky-qrcode, #face1111, #btn1111').hide();
+    $('.sticky-qrcode, #face1111, #btn1111, .playonweb-pc').hide();
     $('.tab-content #register').addClass('in active show');
     $('#main, #android, #playonweb, .dacotaikhoan,a.icon-phone, .android1111, .playweb1111').show();
     isMobile = true;
@@ -119,7 +119,7 @@ $(document).ready(function () {
   }
 
   if ((/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) || isIPadPro) {
-    $('.sticky-qrcode, #face1111, #btn1111').hide();
+    $('.sticky-qrcode, #face1111, #btn1111, .playonweb-pc').hide();
     $('.tab-content #register').addClass('in active show');
     $('#main, #ios, #playonweb, .dacotaikhoan,a.icon-phone, .ios1111, .playweb1111').show();
     isMobile = true;
