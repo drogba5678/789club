@@ -6,13 +6,16 @@ $setparram = '';
 $addparram = '';
 $count = 0;
 foreach ($getParram as $key => $value) {
-  if ($key != 'branchseo') {
-    if($count > 0) {
-      $addparram = '&'; 
-    }
+	$value = trim($value);
+  if (!empty($value)) {
+  	$count++;
+    if($count > 0 && $count <= 1) {
+      $addparram = '?'; 
+    } elseif($count > 1) {
+    	$addparram = '&'; 
+  	}
     $setparram .= $addparram.$key.'='.$value;
   }
-  $count++;
 }
 ?>
 <!DOCTYPE html>
@@ -229,7 +232,7 @@ foreach ($getParram as $key => $value) {
           </div>
         </div>
         <div class="row playonweb-pc">
-          <a href="https://<?php echo $conf['wg'].'?'.$setparram; ?>" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
+          <a href="https://<?php echo $conf['wg'].$setparram; ?>" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
             <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Chơi 789 club nhanh trên web" width="100%" />
           </a>
         </div>
