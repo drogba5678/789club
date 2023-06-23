@@ -19,7 +19,7 @@ foreach ($getParram as $key => $value) {
 }
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 
 <head>
   <meta charset="utf-8">
