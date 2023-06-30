@@ -23,8 +23,9 @@ var onRegFrmSubmit = function () {
       },
       password: {
         required: true,
-        regex: /^[A-Za-z0-9\d=!@#\$%\^&\_?\*]*$/g,
-        minlength: 6
+        minlength: 6,
+        maxlength: 30,
+        regex: /^[A-Za-z0-9_-]{6,30}$/igm,
       },
       captcha: {
         required: true,
@@ -40,8 +41,9 @@ var onRegFrmSubmit = function () {
       },
       password: {
         required: "Vui lòng nhập mật khẩu",
-        regex: "Mật khẩu không hợp lệ",
-        minlength: "Mật khẩu tối thiểu 6 ký tự"
+        minlength: "Mật khẩu tối thiểu 6 ký tự",
+        maxlength: "Mật khẩu tối đa 30 ký tự",
+        regex: "Mật khẩu không hợp lệ"
       },
       captcha: {
         required: "Vui lòng nhập captcha",
@@ -90,9 +92,10 @@ var onLoginFrmSubmit = function () {
       },
       password: {
         required: true,
-        regex: /^[A-Za-z0-9\d=!@#\$%\^&\_?\*]*$/g,
-        minlength: 6
-      }
+        minlength: 6,
+        maxlength: 30,
+        regex: /^[A-Za-z0-9_-]{6,30}$/igm,
+      },
     },
     messages: {
       username: {
@@ -103,8 +106,9 @@ var onLoginFrmSubmit = function () {
       },
       password: {
         required: "Vui lòng nhập mật khẩu",
-        regex: "Mật khẩu không hợp lệ",
-        minlength: "Mật khẩu tối thiểu 6 ký tự"
+        minlength: "Mật khẩu tối thiểu 6 ký tự",
+        maxlength: "Mật khẩu tối đa 30 ký tự",
+        regex: "Mật khẩu không hợp lệ"
       }
     },
     errorElement: "div",
