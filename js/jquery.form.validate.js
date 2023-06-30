@@ -24,8 +24,8 @@ var onRegFrmSubmit = function () {
       password: {
         required: true,
         minlength: 6,
-        maxlength: 30,
-        regex: /^[A-Za-z0-9_-]{6,30}$/igm,
+        maxlength: 32,
+        regex: /^[A-Za-z0-9_-]{6,32}$/igm,
       },
       captcha: {
         required: true,
@@ -42,7 +42,7 @@ var onRegFrmSubmit = function () {
       password: {
         required: "Vui lòng nhập mật khẩu",
         minlength: "Mật khẩu tối thiểu 6 ký tự",
-        maxlength: "Mật khẩu tối đa 30 ký tự",
+        maxlength: "Mật khẩu tối đa 32 ký tự",
         regex: "Mật khẩu không hợp lệ"
       },
       captcha: {
@@ -93,8 +93,8 @@ var onLoginFrmSubmit = function () {
       password: {
         required: true,
         minlength: 6,
-        maxlength: 30,
-        regex: /^[A-Za-z0-9_-]{6,30}$/igm,
+        maxlength: 32,
+        regex: /^[A-Za-z0-9_-]{6,32}$/igm,
       },
     },
     messages: {
@@ -107,7 +107,7 @@ var onLoginFrmSubmit = function () {
       password: {
         required: "Vui lòng nhập mật khẩu",
         minlength: "Mật khẩu tối thiểu 6 ký tự",
-        maxlength: "Mật khẩu tối đa 30 ký tự",
+        maxlength: "Mật khẩu tối đa 32 ký tự",
         regex: "Mật khẩu không hợp lệ"
       }
     },
