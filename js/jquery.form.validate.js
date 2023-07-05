@@ -25,7 +25,7 @@ var onRegFrmSubmit = function () {
         required: true,
         minlength: 6,
         maxlength: 32,
-        regex: /^[A-Za-z0-9_-]{6,32}$/igm,
+        regex: /^[A-Za-z0-9-`~!@#$%^&*()\-_+={}\[\]|\\;:,<.>/?]{6,32}$/igm,
       },
       captcha: {
         required: true,
@@ -94,7 +94,7 @@ var onLoginFrmSubmit = function () {
         required: true,
         minlength: 6,
         maxlength: 32,
-        regex: /^[A-Za-z0-9_-]{6,32}$/igm,
+        regex: /^[A-Za-z0-9-`~!@#$%^&*()\-_+={}\[\]|\\;:,<.>/?]{6,32}$/igm,
       },
     },
     messages: {
