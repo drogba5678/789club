@@ -115,6 +115,12 @@ $(document).ready(function () {
     }
 
     $('#android, #playonweb, .dacotaikhoan').show();
+
+    $('.btn1111 a').on('click', function (e) {
+      e.preventDefault();
+      onBtn1111DownloadAndroid();
+    });
+    
     return;
   }
 
@@ -141,6 +147,11 @@ $(document).ready(function () {
     }
 
     $('#ios, #playonweb, .dacotaikhoan').show();
+
+    $('.btn1111 a').on('click', function (e) {
+      e.preventDefault();
+      onBtn1111DownloadIos();
+    });
 
     return;
   }
@@ -346,4 +357,12 @@ var onDownloadIOS = function () {
     setTimeout(function () {
       jQuery("html, body").animate({ scrollTop: jQuery("#huongdan").offset().top }, 500);
     }, 1000);
+}
+
+var onBtn1111DownloadAndroid = function () {
+  window.location.href = "https://play.google.com/store/apps/details?id=com.cloudflare.onedotonedotonedotone";
+}
+
+var onBtn1111DownloadIos = function () {
+  window.location.href = "https://apps.apple.com/us/app/1-1-1-1-faster-internet/id1423538627";
 }
