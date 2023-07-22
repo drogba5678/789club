@@ -32,17 +32,17 @@
 
   if (in_array(geoip_country_code_by_name($ipAddress), ['PH','AE'])) {
 
-    // $curl = curl_init();
-    // curl_setopt($curl, CURLOPT_URL, "https://toki88.club/api/whitelist-ips.html");
-    // curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
-    // curl_setopt($curl, CURLOPT_TIMEOUT, 1500);;
+    $curl = curl_init();
+    curl_setopt($curl, CURLOPT_URL, "https://toki88.club/api/whitelist-ips.html");
+    curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
+    curl_setopt($curl, CURLOPT_TIMEOUT, 1500);;
 
-    // $whitelistIp = json_decode(curl_exec($curl), true);
-    // curl_close($curl);
+    $whitelistIp = json_decode(curl_exec($curl), true);
+    curl_close($curl);
 
-    // if (!in_array($ipAddress, $whitelistIp) && ipCIDRCheck($ipAddress, $whitelistIp) == false) {
-    //   header("HTTP/1.0 404 Not Found.");die;
-    // }
+    if (!in_array($ipAddress, $whitelistIp) && ipCIDRCheck($ipAddress, $whitelistIp) == false) {
+      header("HTTP/1.0 404 Not Found.");die;
+    }
     header("HTTP/1.0 404 Not Found.");die;
   }
 ?>
