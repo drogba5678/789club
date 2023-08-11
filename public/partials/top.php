@@ -7,15 +7,15 @@ $setparram = '';
 $addparram = '';
 $count = 0;
 foreach ($getParram as $key => $value) {
-	$value = trim($value);
+  $value = trim($value);
   if (!empty($value)) {
-  	$count++;
-    if($count > 0 && $count <= 1) {
-      $addparram = '?'; 
-    } elseif($count > 1) {
-    	$addparram = '&'; 
-  	}
-    $setparram .= $addparram.$key.'='.$value;
+    $count++;
+    if ($count > 0 && $count <= 1) {
+      $addparram = '?';
+    } elseif ($count > 1) {
+      $addparram = '&';
+    }
+    $setparram .= $addparram . $key . '=' . $value;
   }
 }
 ?>
@@ -41,7 +41,7 @@ foreach ($getParram as $key => $value) {
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <meta name="referrer" content="no-referrer" />
-  <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf));?>" />
+  <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
   <!-- AFF ID -->
   <meta name="affId" content="<?php echo $affId; ?>">
   <!-- CSRF Token -->
@@ -77,7 +77,7 @@ foreach ($getParram as $key => $value) {
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
 
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=3.8.10" rel="stylesheet">
+  <link href="/build/style.min.css?v=3.8.11" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>
@@ -104,12 +104,22 @@ foreach ($getParram as $key => $value) {
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   <h1>789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức</h1>
-<!--   <div class="welcome">
+  <!--   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
     <a href="tel:02877788789" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a>
   </div> -->
-  <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
+  <div class="welcome">
+    <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-tele" title="">
+      <img class="img-responsive" src="images/tele.png" alt="">
+    </a>
+    <a target="_blank" href="https://www.facebook.com/789daigiaonline" class="icon-fb" title="">
+      <img class="img-responsive" src="images/fb.png" alt="">
+    </a>
+    <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
+
+  </div>
+
   <div>
     <header>
       <div class="container">
@@ -139,7 +149,7 @@ foreach ($getParram as $key => $value) {
 
                 </a>
               </li>
-<!--               <li id="choinhanhtab">
+              <!--               <li id="choinhanhtab">
                 <a id="login-tab" data-toggle="tab" href="#login">
                   <img src="images/tab-lazy.png" data-src="images/tab-dangnhap.png" alt="đăng nhập 789 Club">
                   <img src="images/tab-active-lazy.png" data-src="images/tab-dangnhap-active.png" alt="đăng nhập vào 789 club">
@@ -233,7 +243,7 @@ foreach ($getParram as $key => $value) {
           </div>
         </div>
         <div class="row playonweb-pc">
-          <a href="https://<?php echo $conf['wg'].$setparram; ?>" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
+          <a href="https://<?php echo $conf['wg'] . $setparram; ?>" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
             <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Chơi 789 club nhanh trên web" width="100%" />
           </a>
         </div>
