@@ -72,7 +72,7 @@ $params = [
 	"deviceId" => "",
 	"brand" => $conf['brand'],
 	"ip" => getIpAdress(),
-	"alsoLogin" => false,
+	"alsoLogin" => true,
 	"bundle" => "bundle"
 ];
 $_POST['repeat_pwd'] = $_POST['password'];

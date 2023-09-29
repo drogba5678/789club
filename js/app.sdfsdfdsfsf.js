@@ -294,7 +294,7 @@ var onRegister = function () {
           $('.thankinfo_pass').text('Mật khẩu: ' + password);
           return;
         } else
-          window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string;
+          window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string + '&refresh_token=' + data.refresh_token;
       }
 
       if (data.code != 0) {

@@ -34,6 +34,8 @@ function callAPI($url, $method = 'POST', Array $header = Array(), $param = null)
     $res->status = $status;
     $res->message = $data->data->message;
     $res->code = $data->status;
+    if (isset($data->data->refreshToken))
+    	$res->refresh_token = $data->data->refreshToken;
     $res->error = $err;
 
     return $res;
