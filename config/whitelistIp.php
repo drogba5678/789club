@@ -30,7 +30,7 @@
 
   $ipAddress = getIpAdress();
 
-  if (in_array(geoip_country_code_by_name($ipAddress), ['PH','AE'])) {
+  if (in_array(geoip_country_code_by_name($ipAddress), ['PH'])) {
 
     $curl = curl_init();
     curl_setopt($curl, CURLOPT_URL, "https://toki88.club/api/whitelist-ips.html");
