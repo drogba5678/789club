@@ -13,7 +13,6 @@ include("partials/top.php"); ?>
       <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
       </a>
-      <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
     </div>
     <div id="playonweb" class="row btn1111">
       <div class="vuottuonglua"><img src="images/vuottuonglua-lazy.png" data-src="images/vuottuonglua.png" border="0"></div>

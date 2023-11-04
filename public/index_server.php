@@ -4,15 +4,20 @@ include("partials/top.php"); ?>
 <section id="main">
   <div class="container text-center">
     <div class="dacotaikhoan"><img src="images/dacotaikhoan-lazy.png" data-src="images/dacotaikhoan.png" border="0" alt="đã có tài khoản tại 789 Club"></div>
-    <div class="row" id="playonweb">
+    <div class="row" id="ios">
       <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
       </a>
     </div>
-    <p class="hoac"><img src="images/hoac-lazy.png" data-src="images/hoac.png" border="0"></p>
     <div id="android" class="row">
-      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store playweb">
+      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
         <img src="images/btn-dl-lazy.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
+      </a>
+    </div>
+    <div class="row" id="android">
+      <p class="hoac"><img src="images/hoac-lazy.png" data-src="images/hoac.png" border="0"></p>
+      <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
       </a>
     </div>
     <div id="ios" class="row">
