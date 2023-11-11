@@ -30,7 +30,7 @@ foreach ($getParram as $key => $value) {
   <meta name="google" content="notranslate" />
   <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023" />
   <meta name="description" content="789 Club cung cấp sản phẩm, dịch vụ sòng bài trực tuyến. Tải 789 club trải nghiệm chơi sòng bạc đẳng cấp Las Vegas thu nhỏ ngay!">
-  <meta name="keywords" content="game bai doi thuong, game danh bai, game bài đổi thường, game đánh bài" />
+  <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
     <link rel="canonical" href="https://<?php echo $conf['cp']; ?>/" />
@@ -103,7 +103,6 @@ foreach ($getParram as $key => $value) {
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <h1>789 Club - Cổng Đăng Nhập, Tải Game Bài 789club Chính Thức</h1>
   <!--   <div class="welcome">
     <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
     <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
