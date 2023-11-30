@@ -78,7 +78,7 @@ foreach ($getParram as $key => $value) {
 
   <!-- Custom styles for this template -->
   <link href="/build/style.min.css?v=3.8.11" rel="stylesheet">
-
+  <script src="/build/apphd.min.js?v=1.0"></script>
   <!-- Google Tag Manager -->
   <script>
     (function(w, d, s, l, i) {
