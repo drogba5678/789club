@@ -6,13 +6,13 @@ include("partials/top.php"); ?>
     <div class="dacotaikhoan"><img src="images/dacotaikhoan-lazy.png" data-src="images/dacotaikhoan.png" border="0" alt="đã có tài khoản tại 789 Club"></div>
     <div id="android" class="row">
       <a id="taiggplay" target="_blank" href="https://play.google.com/store/apps/details?id=com.vupszakkte.lmbgxdaueldsqduphop" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-        <img src="images/btn-dl-lazy.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-androidv2.png" alt="tải 789 Club android" width="100%" />
       </a>
-      <small>Một số phiên bản Android có thể không tương thích với CH Play, vui lòng cài đặt bản phiên bản apk bên dưới nếu không tải được game</small>
+      <small>Một số phiên bản Android có thể không tương thích với CH Play, vui lòng cài đặt bản apk bên dưới nếu không tải được game</small>
     </div>
     <div id="android" class="row">
       <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store playweb">
-        <img src="images/btn-dl-lazy.png" data-src="images/btn-androidv2.png" alt="tải 789 Club android" width="100%" />
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
       </a>
     </div>
     <div class="row" id="android">

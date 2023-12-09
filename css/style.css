@@ -494,8 +494,7 @@ small {
   width: 100%;
   display: block;
   clear: both;
-  text-shadow: red 0 0 4px, red 0 0 4px, red 0 0 4px, red 0 0 4px, red 0 0 4px,
-    red 0 0 4px;
+  text-shadow: #2386fd 0 0 4px, #2386fd 0 0 4px, #2386fd 0 0 4px, #2386fd 0 0 4px, #2386fd 0 0 4px, #2386fd 0 0 4px;
 }
 
 small {
