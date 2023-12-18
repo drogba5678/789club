@@ -1,5 +1,5 @@
 <script>
-	var v = '3.8.7';
+	var v = '3.8.8';
 </script>
 <script src="/build/app.min.js?v=3.9.6"></script>
 <?php if (count($fbPixels) > 0) { ?>
