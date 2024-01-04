@@ -33,7 +33,7 @@ foreach ($getParram as $key => $value) {
   <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
   <meta name="author" content="789 Club">
   <?php if ($showCanonical) : ?>
-    <link rel="canonical" href="https://<?php echo $conf['cp']; ?>/" />
+    <link rel="canonical" href="https://<?php echo $conf['cc']; ?>/" />
   <?php endif ?>
   <?php if ($fbmeta != null) : ?>
     <meta name="facebook-domain-verification" content="<?php echo $fbmeta; ?>" />
