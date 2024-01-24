@@ -68,7 +68,7 @@
             </div>
             <div class="col-12 col-lg-4 d-none d-lg-block text-center">
                 <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span></div>
-                <div class="ftbtnstyle"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
+                <div class="ftbtnstyle"><a class="icon-livechat" href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
             <div class="col-6 col-lg-4 text-center">
                 <p class="ftlbl">THEO DÕI CHÚNG TÔI</p>
@@ -79,7 +79,7 @@
                 </p>
             </div>
             <div class="col-12 d-block d-lg-none pt-4">
-                <div class="ftbtnstyle"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
+                <div class="ftbtnstyle"><a class="icon-livechat" href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
         </div>
     </div>
