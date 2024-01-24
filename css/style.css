@@ -1954,6 +1954,17 @@ small a {
     height: 35px;
   }
 
+  .social-list {
+    top: 4rem;
+    right: 11%;
+    left: auto;
+  }
+
+  .social-list .bannergames{
+    display: block;
+    width: 100px;
+  }
+
   .thankform {
     max-width: 280px;
     margin-bottom: 0;
