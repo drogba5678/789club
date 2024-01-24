@@ -1431,6 +1431,10 @@ small a {
     padding: 15px 0;
   }
 
+  .content_seo {
+    padding: 1rem 10px;
+  }
+
 
 
 }
@@ -1843,10 +1847,13 @@ small a {
 
   #form .container,
   #main .container,
-  header .container,
+  header .container {
+    max-width: 250px !important;
+  }
+
   #seoInfo .container,
   #huongdan .container {
-    max-width: 250px !important;
+    max-width: 300px !important;
   }
 
   header {
@@ -1936,6 +1943,10 @@ small a {
     font-size: 10px;
     margin-bottom: -0.4rem;
     padding-top: 0;
+  }
+
+  .content_seo {
+    padding: 1rem 10px;
   }
 
   a.icon-livechat, a.icon-phone {
