@@ -1432,7 +1432,7 @@ small a {
   }
 
   .content_seo {
-    padding: 1rem 10px;
+    padding: 1rem 10px !important;
   }
 
 
@@ -1946,7 +1946,7 @@ small a {
   }
 
   .content_seo {
-    padding: 1rem 10px;
+    padding: 1rem 10px !important;
   }
 
   a.icon-livechat, a.icon-phone {
