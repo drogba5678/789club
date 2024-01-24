@@ -1843,8 +1843,9 @@ small a {
 
   #form .container,
   #main .container,
-  header .container {
-    max-width: 300px;
+  header .container,
+  #seoInfo .container {
+    max-width: 250px;
   }
 
   header {
@@ -1862,6 +1863,7 @@ small a {
 
   .stylebtn {
     padding: 10px 0;
+    margin-bottom: 0 !important;
   }
 
   .btn1111 > small {
@@ -1872,9 +1874,14 @@ small a {
     height: 125px !important;
   }
 
+  #form {
+    margin-bottom: 1rem;
+  }
+
   #form .tab-content {
     margin-bottom: 0;
     width: 100%;
+    background-size: 100% 90%;
   }
 
   #form .nav-tabs {
@@ -1904,6 +1911,14 @@ small a {
     right: 10px;
   }
 
+  .capcha_box {
+    width: 94px;
+  }
+
+  .capcha_field .form-control {
+    padding-right: 96px;
+  }
+
   .instyle {
     border-radius: 12px;
   }
@@ -1915,6 +1930,7 @@ small a {
 
   .btn_form {
     margin-bottom: 0;
+    padding-top: .5rem;
   }
 
   .error,
@@ -1922,6 +1938,11 @@ small a {
     font-size: 10px;
     margin-bottom: -0.4rem;
     padding-top: 0;
+  }
+
+  a.icon-livechat, a.icon-phone {
+    width: 35px;
+    height: 35px;
   }
 
   .thankform {
@@ -3126,6 +3147,7 @@ footer p span {
 }
 
 @media only screen and (min-device-width: 320px) and (max-device-width: 1024px) and (orientation:landscape) {
+  
   #inforModal .modal-dialog {
     max-width: 350px;
   }
@@ -3178,6 +3200,8 @@ footer p span {
   .notis_info .closemodal {
     width: 45px;
   }
+
+
 
 }
 
