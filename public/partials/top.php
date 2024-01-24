@@ -136,7 +136,7 @@ foreach ($getParram as $key => $value) {
                                         <div class="instyle capcha_field">
                                             <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Nhập Captcha" autocomplete="off">
                                             <div class="capcha_box">
-                                                <div class="recaptcha-bg" style="background-image: url('https://789.win/get-captcha.html');"></div>
+                                                <div class="recaptcha-bg" style="background-image: url('/get-captcha.html');"></div>
                                             </div>
                                         </div>
                                         <i class="fal fa-barcode-read"></i>
