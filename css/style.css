@@ -1844,8 +1844,9 @@ small a {
   #form .container,
   #main .container,
   header .container,
-  #seoInfo .container {
-    max-width: 250px;
+  #seoInfo .container,
+  #huongdan .container {
+    max-width: 250px !important;
   }
 
   header {
@@ -1968,11 +1969,6 @@ small a {
   .thankinfo_pass,
   .thankinfo_user {
     font-size: 14px;
-  }
-
-  #huongdan .container,
-  #seoInfo .container {
-    max-width: 350px;
   }
 
   #huongdan h3,
