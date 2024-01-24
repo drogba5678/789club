@@ -6,7 +6,7 @@ include("partials/top.php"); ?>
     
     <div class="row" id="android">
       <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
-        <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-play-web.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
       </a>
     </div>
     <div id="ios" class="row">

@@ -6,7 +6,7 @@ include("partials/top.php"); ?>
     
     <div class="row" id="ios">
       <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
-        <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-play-web.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
       </a>
     </div>
     <div id="ios" class="row">
@@ -17,7 +17,7 @@ include("partials/top.php"); ?>
     </div>
     <div id="android" class="row">
       <a id="taiggplay" target="_blank" href="https://play.google.com/store/apps/details?id=com.vupszakkte.lmbgxdaueldsqduphop" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-        <img src="images/btn-dl-lazy.png" data-src="images/btn-androidv2.png" alt="tải 789 Club android" width="100%" />
+        <img src="images/btn-dl-lazy.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
       </a>
       <small>Một số phiên bản Android có thể không tương thích với CH Play, vui lòng cài đặt bản apk bên dưới nếu không tải được game</small>
     </div>
