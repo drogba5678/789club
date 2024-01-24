@@ -38,8 +38,8 @@ foreach ($getParram as $key => $value) {
   <?php if ($fbmeta != null) : ?>
     <meta name="facebook-domain-verification" content="<?php echo $fbmeta; ?>" />
   <?php endif ?>
-  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="/apple-icon.png" type="image/png">
+  <link rel="icon" href="/apple-icon.png" type="image/png">
   <meta name="referrer" content="no-referrer" />
   <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
   <!-- AFF ID -->
@@ -49,35 +49,10 @@ foreach ($getParram as $key => $value) {
 
   <title>789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023</title>
 
-  <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="/images/favicons/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="/images/favicons/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="/images/favicons/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="/images/favicons/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="/images/favicons/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="/images/favicons/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/images/favicons/android-icon-192x192.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/images/favicons/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
-  <link rel="manifest" href="/images/favicons/manifest.json">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="/images/favicons/ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
-
   <!-- Custom fonts for this template -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
-
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=3.8.12" rel="stylesheet">
+  <link href="/build/style.min.css?v=4.0.0" rel="stylesheet">
   <script src="/build/apphd.min.js?v=1.0"></script>
   <!-- Google Tag Manager -->
   <script>
@@ -103,160 +78,98 @@ foreach ($getParram as $key => $value) {
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <!--   <div class="welcome">
-    <img class="img-responsive" src="images/welcome-lazy.png" data-src="images/welcome.png" alt="">
-    <a href="tel:02877788789" class="icon-phone" title="789 - gọi điện cho chúng tôi"><img class="img-responsive" src="images/hotline-mb.png" data-src="images/hotline-mb.png" alt=""></a>
-    <a href="tel:02877788789" class="icon-phone icon-phone2" title="789 - gọi điện cho chúng tôi"></a>
-  </div> -->
-  <div class="welcome">
-    <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-tele" title="">
-      <img class="img-responsive" src="images/tele.png" alt="">
-    </a>
-    <a target="_blank" href="https://www.facebook.com/789daigiaonline" class="icon-fb" title="">
-      <img class="img-responsive" src="images/fb.png" alt="">
-    </a>
-    <a href="javascript:;" class="icon-livechat" title="789 - chat với chúng tôi"></a>
-
-  </div>
-
-  <div>
-    <header>
-      <div class="container">
-        <div class="row hidepc">
-          <a class="logo text-center">
-            <img class="img-responsive" src="images/logo-lazy.png" data-src="images/logo.png" alt="Game bài 789 Club">
-          </a>
-        </div>
-        <div class="row">
-          <a class="slogan text-center">
-            <img class="img-responsive showpc" src="images/slogan-lazy.png" data-src="images/slogan.png" alt="789 - tải game bài đổi thưởng nhiều người chơi nhất">
-            <img class="img-responsive hidepc" src="images/slogan-mb-lazy.png" data-src="images/slogan-mb.png" alt="Sòng bài đẳng cấp Las Vegas 789 club">
-          </a>
-        </div>
-      </div>
-    </header>
-    <section id="form">
-      <div class="container">
-        <div class="row">
-          <div class="tab-content ">
-            <ul class="nav nav-tabs">
-              <li class="active" id="tabregister">
-                <a id="register-tab" data-toggle="tab" href="#register" class="show active">
-                  <img src="images/tab-lazy.png" data-src="images/tab-dangky.png" alt="Đăng ký 789 Club">
-                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangky-active.png" alt="Đăng ký 789" class="changeImg">
-                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangky-mb.png" alt="Đăng ký thành viên tại 789 Club" class="changeImg2">
-
-                </a>
-              </li>
-              <!--               <li id="choinhanhtab">
-                <a id="login-tab" data-toggle="tab" href="#login">
-                  <img src="images/tab-lazy.png" data-src="images/tab-dangnhap.png" alt="đăng nhập 789 Club">
-                  <img src="images/tab-active-lazy.png" data-src="images/tab-dangnhap-active.png" alt="đăng nhập vào 789 club">
-                  <img class="tabsweb" src="images/tab-active-lazy.png" data-src="images/tab-choinhanhweb.png" alt="chơi 789 club nhanh trên web">
-                </a>
-              </li> -->
-            </ul>
-            <div id="register" class="tab-pane fade">
-              <form class="regFrm" name="registerForm" action="" id="registerForm" method="POST" role="form">
-                <input type="hidden" name="affId" value="">
-                <input type="hidden" name="os" value="">
-                <input type="hidden" name="utm_source" value="">
-                <input type="hidden" name="utm_medium" value="">
-                <input type="hidden" name="utm_campaign" value="">
-                <input type="hidden" name="utm_content" value="">
-                <input type="hidden" name="utm_term" value="">
-                <div class="form-box">
-                  <div class="form-group">
-                    <input type="text" class="form-control" id="usrname" name="username" placeholder="Tên đăng nhập" autocomplete="off">
-                    <i class="icon-prepend">
-                      <img src="images/icon-user.png" data-src="images/icon-user.png" alt="biểu tượng user">
-                    </i>
-                  </div>
-                  <div class="form-group">
-                    <input type="password" class="form-control" id="pwd" name="password" placeholder="Mật khẩu">
-                    <i class="far fa-eye"></i>
-                    <i class="icon-prepend">
-                      <img src="images/icon-lock.png" data-src="images/icon-lock.png" alt="biểu thượng khóa user">
-                    </i>
-                  </div>
-                  <div class="form-group wrapper-recaptcha">
-                    <div class="recaptcha-input">
-                      <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Nhập Captcha">
-                      <div class="recaptcha-bg" style="background-image: url('/get-captcha.html');"></div>
+  <article>
+        <div class="social-list">
+            <div class="bannergames">
+                <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="">
+                        </div>
                     </div>
-                    <i class="icon-prepend mta1">
-                      <img src="images/icon-captcha.png" data-src="images/icon-captcha.png" alt="mã captcha đăng nhập 789 club">
-                    </i>
-                  </div>
                 </div>
-                <div class="form-group btn-form">
-                  <button class="btnsubmit" type="submit">
-                    <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="Đăng ký 789 Club" width="100%" />
-                  </button>
-                  <a id="facebook" href="javascript:;" onclick="onLoginFB();" class="facebook-reg">
-                    <img src="images/btn-facebook-lazy.png" data-src="images/btn-facebook.png" alt="đăng ký 789 club qua facebook" width="100%">
-                  </a>
-                </div>
-              </form>
             </div>
-            <div id="login" class="tab-pane fade">
-              <form class="loginFrm" name="loginForm" action="" id="loginForm" method="POST" role="form">
-                <input type="hidden" name="affId" value="">
-                <input type="hidden" name="os" value="">
-                <input type="hidden" name="utm_source" value="">
-                <input type="hidden" name="utm_medium" value="">
-                <input type="hidden" name="utm_campaign" value="">
-                <input type="hidden" name="utm_content" value="">
-                <input type="hidden" name="utm_term" value="">
-                <div class="form-box">
-                  <div class="form-group">
-                    <input type="text" id="username" class="form-control" name="username" placeholder="Tên đăng nhập" autocomplete="off">
-                    <!-- <i class="fas fa-user icon-prepend"></i> -->
-                    <i class="icon-prepend">
-                      <img src="images/icon-user.png" data-src="images/icon-user.png" alt="biểu tượng user 789 club">
-                    </i>
-                  </div>
-                  <div class="form-group">
-                    <input type="password" class="form-control" name="password" placeholder="Mật khẩu">
-                    <i class="far fa-eye"></i>
-                    <i class="icon-prepend">
-                      <img src="images/icon-lock.png" data-src="images/icon-lock.png" alt="biểu tượng ổ khóa tại 789 club">
-                    </i>
-                  </div>
+        </div>
+        <main>
+            <header>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="logo text-center">
+                                <img data-src="images/logo.png" src="images/logo-lazy.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="slogan"><img src="images/slogan-lazy.png" data-src="images/slogan.png" alt=""></div>
+                        </div>
+                    </div>
                 </div>
-                <div class="form-group btn-form">
-                  <button class="btnsubmit" type="submit">
-                    <img src="images/btn-lazy.png" data-src="images/btn-dangnhap.png" alt="Đăng nhập 789 club chơi game" width="100%">
-                  </button>
-                  <a id="facebook" href="javascript:;" onclick="onLoginFB();" class="facebook-reg">
-                    <img src="images/btn-facebook-lazy.png" data-src="images/btn-facebook.png" alt="Đăng nhập 789 club qua facebook" width="100%">
-                  </a>
+            </header>
+            <section id="form">
+                <div class="container">
+                    <div class="row">
+                        <div class="tab-content">
+                            <ul class="nav nav-tabs">
+                                <li class="active"><a id="register-tab" data-toggle="tab" href="#register" class="active show"><img src="images/tab-lazy.png" data-src="images/tab-dangky.png" alt=""></a></li>
+                            </ul>
+                            <div id="register" class="tab-pane show active fade">
+                                <form class="regFrm" role="form" id="registerForm" method="POST" action="">
+                                    <input type="hidden" name="affId" value="">
+                                    <input type="hidden" name="os" value="">
+                                    <input type="hidden" name="utm_source" value="">
+                                    <input type="hidden" name="utm_medium" value="">
+                                    <input type="hidden" name="utm_campaign" value="">
+                                    <input type="hidden" name="utm_content" value="">
+                                    <input type="hidden" name="utm_term" value="">
+                                    <div class="form-group">
+                                        <div class="instyle"><input type="text" class="form-control" id="usrname" name="username" placeholder="Tên đăng nhập" autocomplete="off"></div>
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="instyle"><input type="password" class="form-control" id="pwd" name="password" placeholder="Mật khẩu" autocomplete="off"></div>
+                                        <i class="fas fa-lock-alt"></i>
+                                        <i class="far fa-eye icon-prepend"></i>
+                                    </div>
+                                    <div class="form-group mb-0">
+                                        <div class="instyle capcha_field">
+                                            <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Nhập Captcha" autocomplete="off">
+                                            <div class="capcha_box">
+                                                <div class="recaptcha-bg" style="background-image: url('https://789.win/get-captcha.html');"></div>
+                                            </div>
+                                        </div>
+                                        <i class="fal fa-barcode-read"></i>
+                                    </div>
+                                    <div class="form-group btn_form">
+                                        <button type="submit" class="btnsubmit m-auto">
+                                            <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="" />
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row playonweb-pc active btn1111">
+                        <a rel="nofollow" href="h/" target="_blank" title="" class="store playweb-server mb-1">
+                            <img src="images/btn-dl.png" data-src="images/btn-play-web.png" alt="" />
+                        </a>
+                    </div>
+                    <div class="row playonweb-pc active">
+                        <a rel="nofollow" rel="nofollow" href="https://1.1.1.1/" target="_blank" class="m-auto playweb text-center">
+                            <img src="images/btn-dl.png" data-src="images/btn-facevpn.png" alt="" />
+                        </a>
+                        <small>Cài đặt để vượt chặn và truy cập <a href="https://789.club/" target="_blank" title="789.club">789.club</a> chính hãng</small>
+                    </div>
                 </div>
-              </form>
-            </div>
-          </div>
-          <div class="btn-seo">
-            <button type="button" class="btn white" data-toggle="modal" data-target="#seoModal">
-              Xem thêm
-            </button>
-          </div>
-        </div>
-        <div class="row playonweb-pc">
-          <a href="https://<?php echo $conf['wg'] . $setparram; ?>" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
-            <img src="images/btn-dl-lazy.png" data-src="images/btn-playweb.png" alt="Chơi 789 club nhanh trên web" width="100%" />
-          </a>
-        </div>
-      </div>
-    </section>
-  </div>
-  <section class="thankform">
-    <div class="container text-center">
-      <div class="thankinfo">
-        <div class="title-tks">
-          BẠN ĐÃ ĐĂNG KÝ THÀNH CÔNG:
-        </div>
-        <p class="thankinfo_user"></p>
-        <p class="thankinfo_pass"></p>
-      </div>
-    </div>
-  </section>
+            </section>
+            <section class="thankform">
+                <div class="thanktop">
+                    <div class="thanktop_ttl">CHÚC MỪNG!</div>
+                    <div class="thanktop_lbl">Bạn đã đăng ký thành công</div>
+                </div>
+                <div class="thankinfo">
+                    <p class="thankinfo_user">Tên đăng nhập: <span id="show_user">abcxyz</span></p>
+                    <p class="thankinfo_pass">Mật khẩu: <span id="show_pass">***G</span></p>
+                </div>
+            </section>

@@ -8,22 +8,29 @@ const babel = require('gulp-babel');
 const pkg = require('./package.json');
 
 const cssPath = [
-'./css/normalize.css',
-'./css/style.css'
+  './public/vendor/bootstrap/css/bootstrap.min.css',
+  './css/all.css',
+  './css/normalize.css',
+  './css/nano.css',
+  './css/style.css'
 ];
 const jsPath = [
-'./public/vendor/bootstrap/js/bootstrap.min.js',
-'./js/jquery.validate.min.js',
-'./js/jquery.form.validate.js',
-'./js/app.sdfsdfdsfsf.js',
-'./js/lc.js'
+  './public/vendor/bootstrap/js/bootstrap.min.js',
+  './js/jquery.nanoscroller.min.js',
+  './js/jquery.validate.min.js',
+  './js/jquery.form.validate.js',
+  './js/app.sdfsdfdsfsf.js'
 ];
 const jsPathHd = [
-'./public/vendor/jquery/jquery.min.js',
-'./js/cryptojs.min.js',
-'./js/conf.js',
-'./js/ua-parser.min.js',
-'./js/re.js'
+  './public/vendor/jquery/jquery.min.js',
+  './js/cryptojs.min.js',
+  './js/conf.js',
+  './js/ua-parser.min.js',
+  './js/re.js'
+];
+
+const jslc = [
+  './js/lc.js'
 ];
 // CSS task
 function css() {
@@ -51,13 +58,22 @@ function jsHd() {
     .pipe(concat('apphd.min.js'))
     .pipe(gulp.dest('./public/build'))
 }
+function jsLc() {
+  return gulp
+    .src(jslc)
+    .pipe(babel())
+    .pipe(uglify())
+    .pipe(concat('lc.min.js'))
+    .pipe(gulp.dest('./public/build'))
+}
 // Watch files
 function watchFiles() {
   gulp.watch(cssPath, css);
   gulp.watch(jsPath, js);
   gulp.watch(jsPathHd, jsHd);
+  gulp.watch(jslc, jsLc);
 }
 
-gulp.task("default", gulp.parallel(css, js, jsHd));
+gulp.task("default", gulp.parallel(css, js, jsHd, jsLc));
 gulp.task("dev", gulp.parallel(watchFiles));
 
