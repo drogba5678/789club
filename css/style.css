@@ -2646,7 +2646,7 @@ footer p span {
   #form .container,
   #main .container,
   header .container {
-    max-width: 640px;
+    max-width: 640px !important;
   }
 
   .logo {
