@@ -7,19 +7,7 @@
                         <div class="nano">
                             <div class="nano-content">
                                 <h1>789 Club - Game Bài Đổi Thưởng Online Uy Tín</h1>
-                                <p><span style="font-weight: 400;">789club là một trong những sòng bài trực tuyến hàng đầu tại Việt Nam, nơi bạn có thể tận hưởng những trò chơi bài đổi thưởng hấp dẫn và đa dạng. Với sự đa dạng về game bài và tính năng độc đáo, 789club đã thu hút được hàng ngàn người chơi tham gia trải nghiệm!</span></p>
-                                <h2><span style="font-weight: 400;">Đa dạng game bài đổi thưởng</span></h2>
-                                <p><span style="font-weight: 400;">789club cung cấp một loạt các trò chơi bài đổi thưởng phong phú và đa dạng từ game bài đến các trò chơi xí ngầu thú vị và hồi hộp. Với sự đa dạng game đổi thưởng, 789club sẽ mang trải nghiệm game tuyệt vời đến cho người chơi!</span></p>
-                                <h2><span style="font-weight: 400;">Giao diện thân thiện và dễ sử dụng</span></h2>
-                                <p><span style="font-weight: 400;">789club được thiết kế với giao diện đẹp mắt, thân thiện và dễ sử dụng. Ngay từ khi truy cập vào trang web, bạn sẽ dễ dàng điều hướng và tìm thấy những trò chơi mà bạn quan tâm.</span></p>
-                                <p><span style="font-weight: 400;">Giao diện sắp xếp hợp lý và các chức năng được đặt ở vị trí thuận tiện, giúp bạn tiết kiệm thời gian và tập trung vào trò chơi.</span></p>
-                                <h2><span style="font-weight: 400;">Uy tín và bảo mật</span></h2>
-                                <p><span style="font-weight: 400;">789club cam kết đảm bảo tính bảo mật và an toàn cho người chơi. Tất cả thông tin cá nhân và giao dịch của bạn đều được bảo vệ một cách tuyệt đối.</span></p>
-                                <p><span style="font-weight: 400;">Hệ thống bảo mật tiên tiến và các biện pháp bảo toàn thông tin nghiêm ngặt được áp dụng để đảm bảo rằng thông tin của bạn không bị rò rỉ hoặc đánh cắp.</span></p>
-                                <h2><span style="font-weight: 400;">Hỗ trợ khách hàng 24/7</span></h2>
-                                <p><span style="font-weight: 400;">789club cung cấp dịch vụ hỗ trợ khách hàng 24/7, giúp bạn giải đáp mọi thắc mắc và giải quyết các vấn đề kỹ thuật một cách nhanh chóng.</span></p>
-                                <p><span style="font-weight: 400;">Bạn có thể liên hệ với hỗ trợ viên thông qua Livechat trực tuyến được đào tạo bài bản, chuyên nghiệp và tận tâm.</span></p>
-                                <p><span style="font-weight: 400;">Tóm lại, 789club là một sòng bài trực tuyến uy tín và đáng tin cậy, nơi bạn có thể tận hưởng những trò chơi bài đổi thưởng phong phú và thú vị. 789club là lựa chọn lý tưởng cho những ai đam mê sự hồi hộp và thử thách của các trò chơi game bài trực tuyến!</span></p>
+                                <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
                             </div>
                         </div>
                     </div>
