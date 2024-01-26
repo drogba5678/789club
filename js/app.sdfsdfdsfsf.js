@@ -9,13 +9,6 @@ var autofill = false;
 $(document).ready(function() {
     lazyLoading();
 
-    $(document).on('click', '.capcha_icon', function(event) {
-        event.preventDefault();
-        $(this).toggleClass('active');
-        $('.recaptcha-bg').css('background-image', 'url(/get-captcha.html?v=' + countClick + ')');
-        countClick++;
-    });
-
     var parser = new UAParser();
     parser.setUA(userAgent);
     var result = parser.getResult();
@@ -109,7 +102,6 @@ $(document).ready(function() {
         return;
     }
     $('.tab-content #register').addClass('in active show');
-    $('.nano').nanoScroller();
     if ($(window).width() > 1000) {
         if ($(window).scrollTop() > $('#list_slider').offset().top + 100) {
             $('#banners, .social-list').addClass('active');
@@ -118,6 +110,19 @@ $(document).ready(function() {
         }
     }
 });
+
+$(window).scroll(function(event) {
+    var offsettopFT = $('footer').offset().top;
+    var screenH = $(window).height();
+    var articleH = $('article').outerHeight();
+    var Offlinebtm = $('#linebtm').offset().top;
+    if (($(window).scrollTop() + 200 + $('#banners').outerHeight()) > Offlinebtm) {
+        $('#banners, .social-list').addClass('active');
+    } else {
+        $('#banners, .social-list').removeClass('active');
+    }
+});
+
 var updateActions = function() {};
 var clearBGAutoFill = function() {
     if ($('input:-webkit-autofill').length > 0) {

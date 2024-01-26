@@ -52,7 +52,7 @@ foreach ($getParram as $key => $value) {
   <!-- Custom fonts for this template -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=4.0.8" rel="stylesheet">
+  <link href="/build/style.min.css?v=4.1.0" rel="stylesheet">
   <script src="/build/apphd.min.js?v=1.0"></script>
   <!-- Google Tag Manager -->
   <script>
@@ -84,11 +84,25 @@ foreach ($getParram as $key => $value) {
                 <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="">
+                            <img class="w-100" src="images/banner-add-lazy.png" data-src="images/banner-tx.png" alt="">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="w-100" src="images/banner-add-lazy.png" data-src="images/banner-ld.png" alt="">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="w-100" src="images/banner-add-lazy.png" data-src="images/banner-bc.png" alt="">
                         </div>
                     </div>
+                    <ol class="carousel-indicators">
+                        <li data-target="#bannergame" data-slide-to="0" class="active"></li>
+                        <li data-target="#bannergame" data-slide-to="1"></li>
+                        <li data-target="#bannergame" data-slide-to="2"></li>
+                    </ol>
                 </div>
             </div>
+            <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-phone icon-phone1" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/btn-contact-lazy.png" data-src="images/btn-tele.png" alt=""></a>
+            <a target="_blank" href="https://www.facebook.com/789daigiaonline" class="icon-phone icon-phone2" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/btn-contact-lazy.png" data-src="images/btn-fb.png" alt=""></a>
+            <a href="javascript:;" class="icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/btn-contact-lazy.png" data-src="images/btn-chat.png" alt=""></a>
         </div>
         <main>
             <header>

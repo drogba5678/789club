@@ -6,6 +6,8 @@
                     <div class="content_seo">
                         <div class="nano">
                             <div class="nano-content">
+                                <div class="logo"><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></div>
+                                <div class="slogan"><img src="images/slogan-lazy.png" data-src="images/slogan.png" alt=""></div>
                                 <h1>789 Club - Game Bài Đổi Thưởng Online Uy Tín</h1>
                                 <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
                             </div>
@@ -72,13 +74,8 @@
             </div>
         </div>
     </div>
-    <div class="copyright">©2023 Bản Quyền Thuộc 789club</div>
+    <div class="copyright">©2024 Bản Quyền Thuộc 789club</div>
 </footer>
-<div class="listbtn_contact">
-    <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-phone icon-phone1" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"></a>
-    <a target="_blank" href="https://www.facebook.com/789daigiaonline" class="icon-phone icon-phone2" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"></a>
-    <a href="javascript:;" class="icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"></a>
-</div>
 <div class="loading">
     <img src="images/loading.gif" alt="Đang tải game" width="22" height="22">
 </div>
