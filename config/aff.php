@@ -4,7 +4,7 @@
 	$fbPixels = [];
 	$showCanonical = true;
 	$fbmeta = null;
-	$domaindl = 'https://camau.vip/android.html';
+	$domaindl = 'https://emgaimua.vip/android.html';
 	$webgame = $conf['wg'];
 	switch ($_SERVER['HTTP_HOST']) {
 		
