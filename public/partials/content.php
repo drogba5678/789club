@@ -1,4 +1,3 @@
-    </main>
     <section id="seoInfo">
         <div class="container">
             <div class="row">

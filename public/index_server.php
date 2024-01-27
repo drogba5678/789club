@@ -34,6 +34,7 @@ include("partials/top.php"); ?>
     
   </div>
 </section>
+</main>
 <section id="huongdan">
   <div class="container">
     <div class="row">

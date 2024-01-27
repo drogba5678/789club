@@ -12,6 +12,7 @@ include("partials/top.php"); ?>
     
   </div>
 </section>
+</main>
 <?php include("partials/content.php"); ?>
 </div>
 <!-- Bootstrap core JavaScript -->
