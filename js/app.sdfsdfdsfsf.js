@@ -102,14 +102,7 @@ $(document).ready(function() {
         return;
     }
     $('.tab-content #register').addClass('in active show');
-    
-    if ($(window).width() > 1000) {
-        if ($(window).scrollTop() > $('#list_slider').offset().top + 100) {
-            $('#banners, .social-list').addClass('active');
-        } else {
-            $('#banners, .social-list').removeClass('active');
-        }
-    }
+
 });
 
 $(window).scroll(function(event) {
