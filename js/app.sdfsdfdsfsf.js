@@ -125,10 +125,11 @@ $(window).scroll(function(event) {
 
 $(window).scroll(function(event) {
     var offsettopForm = $('#form').offset().top;
+    $('header').css('height', $('header').outerHeight()+'px');
     if ($(window).scrollTop() > offsettopForm) {
-        $('header').addClass('active');
+        $('header .container').addClass('active');
     } else {
-        $('header').removeClass('active');
+        $('header .container').removeClass('active');
     }
 });
 

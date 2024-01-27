@@ -75,7 +75,7 @@ header {
   margin-bottom: 0;
 }
 
-header.active {
+header .container.active {
   position: fixed;
   top: 0;
   left: 0;
