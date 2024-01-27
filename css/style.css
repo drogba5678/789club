@@ -1809,7 +1809,7 @@ small a {
 
 }
 
-@media screen and (max-height:480px) and (max-width:991px) and (orientation:landscape) {
+@media screen and (max-height: 480px) and (max-width: 991px) and (orientation:landscape) {
   .notis_info.catfishmb {
     display: none !important;
   }
@@ -1890,7 +1890,7 @@ small a {
 
 }
 
-@media screen and (max-height:480px) and (max-width:630px) and (orientation:landscape) {
+@media screen and (max-height: 480px) and (max-width: 630px) and (orientation:landscape) {
   #banners {
     width: 90px;
   }
@@ -1947,14 +1947,14 @@ small a {
     padding-bottom: 0;
   }
 
-  #form .container,
-  main #main .container,
-  header .container {
+  body #form .container,
+  body main #main .container,
+  body header .container {
     max-width: 250px !important;
   }
 
-  #seoInfo .container,
-  #huongdan .container {
+  body #seoInfo .container,
+  body #huongdan .container {
     max-width: 300px !important;
   }
 
@@ -1975,66 +1975,76 @@ small a {
     height: 150px !important;
   }
 
-  #form .tab-content {
+  body #form .tab-content {
     margin-bottom: 0;
     width: 100%;
   }
 
-  #form .nav-tabs {
+  body #form .tab-content .nav-tabs {
     margin-bottom: 0.5rem;
     width: 50%;
   }
 
-  form {
+  body #form .tab-content form {
     width: 85%;
   }
 
-  .form-group {
+  body #form .tab-content .form-group {
     margin-bottom: 0.5rem;
   }
 
-  .form-control,
-  .form-group > i {
+  body #form .tab-content .form-control,
+  body #form .tab-content .form-group > i {
     height: 32px;
   }
 
-  .form-group > i {
+  body #form .tab-content .form-group > i {
     font-size: 16px;
     left: 10px;
   }
 
-  .form-group > i.icon-prepend {
+  body #form .tab-content .form-group > i.icon-prepend {
     right: 10px;
+    left: auto;
   }
 
   .instyle {
     border-radius: 12px;
   }
 
-  .form-control {
-    font-size: 12px;
+  body #form .tab-content .form-control {
+    font-size: 10px;
     border-radius: 12px;
+    padding-left: 38px;
   }
 
-  .btn_form {
+  body #form .tab-content .capcha_field .form-control {
+    padding-right: 96px;
+  }
+
+  body #form .tab-content .btn_form {
     margin-bottom: 0;
   }
 
-  .error,
-  .errors {
+  body #form .tab-content .error,
+  body #form .tab-content .errors {
     font-size: 10px;
     margin-bottom: -0.4rem;
     padding-top: 0;
   }
 
-  a.icon-livechat,
-  a.icon-phone {
+  body a.icon-livechat,
+  body a.icon-phone {
     width: 35px;
     height: 35px;
   }
 
-  .icon-phone.icon-phone2 {
-    top: 55px;
+  body .icon-phone.icon-phone2 {
+    top: 50px;
+  }
+
+  body #form .tab-content .capcha_box {
+    width: 94px;
   }
 
   .thankform {
