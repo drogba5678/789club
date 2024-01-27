@@ -3,7 +3,6 @@ include("partials/top.php"); ?>
 <!-- DOWNLOAD -->
 <section id="main">
   <div class="container text-center">
-    
     <div class="row stylebtn" id="ios">
       <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
         <img src="images/btn-dl.png" data-src="images/btn-play-web.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
