@@ -8,7 +8,7 @@ var autofill = false;
 
 $(document).ready(function() {
     lazyLoading();
-
+    fixCatfishBanner();
     var parser = new UAParser();
     parser.setUA(userAgent);
     var result = parser.getResult();
@@ -102,6 +102,7 @@ $(document).ready(function() {
         return;
     }
     $('.tab-content #register').addClass('in active show');
+    
     if ($(window).width() > 1000) {
         if ($(window).scrollTop() > $('#list_slider').offset().top + 100) {
             $('#banners, .social-list').addClass('active');
@@ -109,7 +110,6 @@ $(document).ready(function() {
             $('#banners, .social-list').removeClass('active');
         }
     }
-    fixCatfishBanner();
 });
 
 $(window).scroll(function(event) {
@@ -125,14 +125,16 @@ $(window).scroll(function(event) {
 });
 
 function fixCatfishBanner() {
-    var catfishMb = $('.catfishmb').outerHeight() - 30;
-    var screenfullH = $(window).height();
-    if ($('.catfishmb').css('display') == 'block') {
-        $('main').css('min-height', (screenfullH - catfishMb)+'px');
-        $('#seoInfo').css('padding-top', '0px');
-    } else {
-        $('main,#seoInfo').removeAttr('style');
-    }
+    setTimeout(function() {
+        var catfishMb = $('.catfishmb').outerHeight() - 30;
+        var screenfullH = $(window).height();
+        if ($('.catfishmb').css('display') == 'block') {
+            $('main').css('min-height', (screenfullH - catfishMb)+'px');
+            $('#seoInfo').css('padding-top', '0px');
+        } else {
+            $('main,#seoInfo').removeAttr('style');
+        }
+    }, 100);
 }
 
 var updateActions = function() {};
