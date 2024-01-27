@@ -133,7 +133,7 @@ header .container.active {
   width: 80%;
   padding: 0;
   background: url(../images/bg-form.png?v=4.0.1) top center no-repeat;
-  background-size: 100% 85%;
+  background-size: 100% 90%;
   margin: 1rem auto 0;
 }
 
@@ -2805,7 +2805,7 @@ footer p span {
 
   .bannergames,
   .social-list a {
-    width: 222px;
+    width: 215px;
   }
 
   .iframebox {
@@ -2849,7 +2849,7 @@ footer p span {
   
   .bannergames
   .social-list a {
-    width: 222px;
+    width: 215px;
   }
 
   #banners {

@@ -52,7 +52,7 @@ foreach ($getParram as $key => $value) {
   <!-- Custom fonts for this template -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
   <!-- Custom styles for this template -->
-  <link href="/build/style.min.css?v=4.1.2" rel="stylesheet">
+  <link href="/build/style.min.css?v=4.1.3" rel="stylesheet">
   <script src="/build/apphd.min.js?v=1.0"></script>
   <!-- Google Tag Manager -->
   <script>
@@ -155,7 +155,7 @@ foreach ($getParram as $key => $value) {
                                         </div>
                                         <i class="fal fa-barcode-read"></i>
                                     </div>
-                                    <div class="form-group btn_form">
+                                    <div class="form-group btn_form mb-0">
                                         <button type="submit" class="btnsubmit m-auto">
                                             <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="" />
                                         </button>
