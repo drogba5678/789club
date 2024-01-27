@@ -2541,6 +2541,10 @@ footer p span {
 }
 
 .ftbtnstylemb {
+  text-align: center;
+}
+
+.ftbtnstylemb a {
   color: #c5ffff;
   text-shadow: 1px 1px 0 #570c9a, 1px -1px 0 #570c9a, -1px 1px 0 #570c9a, -1px -1px 0 #570c9a, 1px 0 0 #570c9a, 0 1px 0 #570c9a, -1px 0 0 #570c9a, 0 -1px 0 #570c9a;
   font-weight: 700;
