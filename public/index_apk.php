@@ -1,5 +1,4 @@
-<?php include("../config/aff.php");
-include("partials/top.php"); ?>
+<?php include("partials/top.php"); ?>
   <section id="main">
     <div class="container text-center">
       <div id="ios" class="row stylebtn">

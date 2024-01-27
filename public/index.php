@@ -1,4 +1,4 @@
-<?php include("../config/aff.php"); include("partials/top.php"); ?>
+<?php include("partials/top.php"); ?>
   <section id="main">
     <div class="container text-center">
       <div id="android" class="row stylebtn mb-0 pb-0">
