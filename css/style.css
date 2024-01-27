@@ -1496,10 +1496,11 @@ small a {
   }
 
   header .logo {
-    width: 30%;
+    width: 28%;
   }
 
   #form .tab-content {
+    margin-top: .5rem;
     width: 90% !important;
   }
 
@@ -1523,7 +1524,7 @@ small a {
 
   .form-control,
   .form-group > i {
-    height: 45px;
+    height: 43px;
   }
 
   .form-control {
@@ -1545,7 +1546,7 @@ small a {
   }
 
   .capcha_box {
-    width: 1302px;
+    width: 132px;
   }
 
   .thankform {
@@ -1607,7 +1608,7 @@ small a {
 
 @media (max-width:400px) {
   header .logo {
-    width: 28%;
+    width: 26%;
   }
 
   .stylebtn {
