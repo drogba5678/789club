@@ -123,6 +123,15 @@ $(window).scroll(function(event) {
     }
 });
 
+$(window).scroll(function(event) {
+    var offsettopForm = $('#form').offset().top;
+    if ($(window).scrollTop() > offsettopForm) {
+        $('header').addClass('active');
+    } else {
+        $('header').removeClass('active');
+    }
+});
+
 var updateActions = function() {};
 var clearBGAutoFill = function() {
     if ($('input:-webkit-autofill').length > 0) {

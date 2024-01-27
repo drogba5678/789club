@@ -6,8 +6,6 @@
                     <div class="content_seo">
                         <div class="nano">
                             <div class="nano-content">
-                                <div class="logo"><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></div>
-                                <div class="slogan"><img src="images/slogan-lazy.png" data-src="images/slogan.png" alt=""></div>
                                 <h1>789 Club - Game Bài Đổi Thưởng Online Uy Tín</h1>
                                 <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
                             </div>

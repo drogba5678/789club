@@ -75,6 +75,14 @@ header {
   margin-bottom: 0;
 }
 
+header.active {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 110;
+}
+
 .logo {
   width: 24%;
   margin: 0 auto;
@@ -994,7 +1002,7 @@ small a {
 .notis_ttl {
   width: 75%;
   margin: 0px auto;
-  padding: .8rem 0;
+  padding: 1rem 0;
 }
 
 .banner-lst {
@@ -1023,7 +1031,7 @@ small a {
   display: flex;
   align-items: center;
   color: #fff;
-  padding: 1rem 1rem 1rem 45px;
+  padding: 1.2rem 1rem 1.2rem 45px;
   position: relative;
 }
 
@@ -2691,7 +2699,7 @@ footer p span {
   }
 
   .notis_note {
-    padding: 9px 5px;
+    padding: 1rem 5px;
     font-size: 17px;
   }
 
@@ -2704,7 +2712,7 @@ footer p span {
 
 @media screen and (min-width: 1110px) and (max-width: 1440px) {
   .notis_note {
-    padding: 8px 5px;
+    padding: 1rem 5px;
     font-size: 14px;
   }
 
@@ -2784,7 +2792,7 @@ footer p span {
   #banners {
     left: auto;
     right: calc(50% + (640px / 2) + 5rem);
-    width: 240px;
+    width: 245px;
     max-width: 245px;
     top: 227px;
   }
@@ -2797,7 +2805,7 @@ footer p span {
 
   .bannergames,
   .social-list a {
-    width: 240px;
+    width: 222px;
   }
 
   .iframebox {
@@ -2835,10 +2843,13 @@ footer p span {
 }
 
 @media only screen and (min-width: 1440px) {
-  .bannergames,
-  #banners,
-  .social-list a {
+  #banners {
     width: 245px;
+  }
+  
+  .bannergames
+  .social-list a {
+    width: 222px;
   }
 
   #banners {
