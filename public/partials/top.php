@@ -165,7 +165,7 @@ foreach ($getParram as $key => $value) {
                         </div>
                     </div>
                     <div class="row playonweb-pc active btn1111">
-                        <a rel="nofollow" href="h/" target="_blank" title="" class="store playweb-server mb-1">
+                        <a rel="nofollow" href="https://<?php echo $webgame.$_SERVER['REQUEST_URI']; ?>" target="_blank" title="" class="store playweb-server mb-1">
                             <img src="images/btn-dl.png" data-src="images/btn-play-web.png" alt="" />
                         </a>
                     </div>
