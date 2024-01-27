@@ -2765,6 +2765,7 @@ footer p span {
   }
 
   #form .tab-content {
+    margin-bottom: .5rem;
     width: 80%;
   }
 
