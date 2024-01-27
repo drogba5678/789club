@@ -5,6 +5,7 @@
 	$showCanonical = true;
 	$fbmeta = null;
 	$domaindl = 'https://camau.vip/android.html';
+	$webgame = $conf['wg'];
 	switch ($_SERVER['HTTP_HOST']) {
 		case 'tai789.top':
 		case 'tai789.vip':
