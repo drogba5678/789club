@@ -3,18 +3,18 @@
 <section id="main">
   <div class="container text-center">
     
-    <div id="android" class="row stylebtn mb-0 pb-0 pt-0">
+    <div id="android" class="row stylebtn mb-0 pb-0">
       <a id="taiggplay" target="_blank" href="<?php echo $domaindl; ?>" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
         <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
       </a>
       <small>Một số phiên bản Android có thể không tương thích với CH Play, vui lòng cài đặt bản apk bên dưới nếu không tải được game</small>
     </div>
-    <div id="android" class="row stylebtn">
+    <div id="android" class="row stylebtn pt-0">
       <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store playweb">
         <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
       </a>
     </div>
-    <div id="ios" class="row stylebtn pt-0">
+    <div id="ios" class="row stylebtn">
       <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
         <img src="images/btn-dl.png" data-src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
       </a>

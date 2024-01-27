@@ -1163,6 +1163,7 @@ small a {
   background-size: contain;
   background-repeat: no-repeat;
   margin-top: 0 !important;
+  position: unset;
 }
 
 .ftbtn .ftchat {
@@ -2451,7 +2452,7 @@ footer .container {
 }
 
 .logoft {
-  width: 40%;
+  width: 30%;
   height: auto;
   margin: 0px auto;
 }
@@ -2532,12 +2533,20 @@ footer p span {
 
 .ftlbl {
   text-transform: uppercase;
-  color: #66a6ff;
   font-size: 16px;
   padding-bottom: 0.8rem;
-  background: linear-gradient(to bottom, rgba(102, 166, 255, 1) 0%, rgba(137, 247, 254, 1) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #c5ffff;
+  text-shadow: 1px 1px 0 #570c9a, 1px -1px 0 #570c9a, -1px 1px 0 #570c9a, -1px -1px 0 #570c9a, 1px 0 0 #570c9a, 0 1px 0 #570c9a, -1px 0 0 #570c9a, 0 -1px 0 #570c9a;
+  font-weight: 700;
+}
+
+.ftbtnstylemb {
+  color: #c5ffff;
+  text-shadow: 1px 1px 0 #570c9a, 1px -1px 0 #570c9a, -1px 1px 0 #570c9a, -1px -1px 0 #570c9a, 1px 0 0 #570c9a, 0 1px 0 #570c9a, -1px 0 0 #570c9a, 0 -1px 0 #570c9a;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 16px;
+  margin-bottom: 1rem;
 }
 
 .ftbtn {
@@ -2979,11 +2988,6 @@ footer p span {
     width: 30%;
   }
 
-  footer {
-    text-align: center;
-    display: none;
-  }
-
   .linebtm {
     padding: 2rem 0;
   }
@@ -3110,7 +3114,7 @@ footer p span {
   }
 
   .logoft {
-    width: 80%;
+    width: 30%;
     margin: 0px auto;
   }
 

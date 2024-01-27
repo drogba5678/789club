@@ -47,9 +47,10 @@
 <div class="linebtm" id="linebtm"></div>
 <footer>
     <div class="container">
-        <div class="row pb-4 align-items-center">
+        <div class="row align-items-center">
             <div class="col-12 d-lg-none col-lg-4 text-center">
                 <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span></div>
+                <div class="ftbtnstyle ftbtnstylemb"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
             <div class="col-6 col-lg-4 pb-lg-0 text-center">
                 <p class="ftlbl">CHỨNG NHẬN</p>
@@ -66,9 +67,6 @@
                     <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/789daigiaonline"></a>
                     <a class="fticon ftchat icon-livechat" href="javascript:;"></a>
                 </p>
-            </div>
-            <div class="col-12 d-block d-lg-none pt-4">
-                <div class="ftbtnstyle"><a class="icon-livechat" href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
         </div>
     </div>
