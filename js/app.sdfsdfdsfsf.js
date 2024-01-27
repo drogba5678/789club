@@ -109,6 +109,7 @@ $(document).ready(function() {
             $('#banners, .social-list').removeClass('active');
         }
     }
+    fixCatfishBanner();
 });
 
 $(window).scroll(function(event) {
@@ -122,6 +123,17 @@ $(window).scroll(function(event) {
         $('#banners, .social-list').removeClass('active');
     }
 });
+
+function fixCatfishBanner() {
+    var catfishMb = $('.catfishmb').outerHeight() - 30;
+    var screenfullH = $(window).height();
+    if ($('.catfishmb').css('display') == 'block') {
+        $('main').css('min-height', (screenfullH - catfishMb)+'px');
+        $('#seoInfo').css('padding-top', '0px');
+    } else {
+        $('main,#seoInfo').removeAttr('style');
+    }
+}
 
 var updateActions = function() {};
 var clearBGAutoFill = function() {

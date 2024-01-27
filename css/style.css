@@ -1279,6 +1279,29 @@ small a {
 }
 
 @media (max-width: 991px) {
+  body {
+    background: url(../images/bg-mobile.jpg?v=4.0.1) top center no-repeat fixed;
+    background-size: cover;
+    background-color: #0e0227;
+  }
+
+  .logoft {
+    justify-content: center;
+    margin: 0 auto;
+    width: 30%;
+  }
+
+  .linebtm {
+    padding: 2rem 0;
+  }
+
+  .ftlbl {
+    font-size: 15px;
+  }
+
+  .ftcn {
+    width: 60%;
+  }
   .social-list a img {
     display: none;
   }
@@ -1314,6 +1337,24 @@ small a {
   .bxhiframe {
     margin-bottom: 2rem;
   }
+  #form .tab-content {
+    max-width: 100% !important;
+  }
+
+  a.btn-store {
+    width: 84%;
+    max-width: 100%;
+  }
+
+  a.ios-server,
+  a.playweb {
+    width: 65%;
+    max-width: 100%;
+  }
+
+  form {
+    width: 74%;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1323,6 +1364,10 @@ small a {
 
   header {
     padding-top: 10px;
+  }
+
+  .slogan {
+    display: none;
   }
 
   a.ios-server,
@@ -1441,7 +1486,7 @@ small a {
 
 }
 
-@media (max-width:480px) {
+@media (max-width: 480px) {
   header {
     overflow: hidden;
   }
@@ -1537,13 +1582,16 @@ small a {
 }
 
 @media (max-width: 400px) {
+  header .logo {
+    width: 25%;
+  }
   .stylebtn {
     padding: 10px 0;
   }
 
   .form-control,
   .form-group>i {
-    height: 32px;
+    height: 40px;
   }
 
   .form-control {
@@ -1551,11 +1599,11 @@ small a {
   }
 
   .capcha_box {
-    width: 94px;
+    width: 118px;
   }
 
   .capcha_field .form-control {
-    padding-right: 96px;
+    padding-right: 120px;
   }
 
   .notis_info.catfishmb .banner-lst {
@@ -1572,16 +1620,16 @@ small a {
   }
 
   a.btn-store {
-    width: 69%;
+    width: 79%;
   }
 
   a.playweb-server {
-    width: 59%;
+    width: 69%;
   }
 
   a.ios-server,
   a.playweb {
-    width: 49%;
+    width: 59%;
   }
 
   .android_active a.btn-store {
@@ -1650,7 +1698,7 @@ small a {
 
 }
 
-@media screen and (max-width:480px) and (max-height:650px) {
+@media screen and (max-width: 480px) and (max-height: 650px) {
   .android_active .logo {
     width: 25%;
   }
@@ -1752,7 +1800,7 @@ small a {
 
 }
 
-@media screen and (max-width:480px) and (max-height:520px) {
+@media screen and (max-width: 480px) and (max-height: 520px) {
   .notis_ttllink {
     width: 50% !important;
   }
@@ -2746,6 +2794,32 @@ footer p span {
 
 }
 
+@media only screen and (min-width: 1440px) {
+  #banners {
+    width: 245px;
+  }
+  
+  .bannergames
+  .social-list a {
+    width: 215px;
+  }
+
+  #banners {
+    left: auto;
+    right: calc(50% + (640px / 2) + 5rem);
+  }
+
+  .social-list {
+    left: calc(50% + (640px / 2) + 5rem);
+    right: auto;
+  }
+
+  .notis_note {
+    padding: 11px 5px;
+  }
+
+}
+
 @media (min-width: 1300px) {
   main {
     min-height: 100vh;
@@ -2866,32 +2940,6 @@ footer p span {
 
 }
 
-@media only screen and (min-width: 1440px) {
-  #banners {
-    width: 245px;
-  }
-  
-  .bannergames
-  .social-list a {
-    width: 215px;
-  }
-
-  #banners {
-    left: auto;
-    right: calc(50% + (640px / 2) + 5rem);
-  }
-
-  .social-list {
-    left: calc(50% + (640px / 2) + 5rem);
-    right: auto;
-  }
-
-  .notis_note {
-    padding: 11px 5px;
-  }
-
-}
-
 @media (max-width: 1240px) {
   #seoInfo .container {
     max-width: 550px;
@@ -2924,7 +2972,7 @@ footer p span {
 
 }
 
-@media screen and (min-width:992px) and (max-height:790px) {
+@media screen and (min-width: 992px) and (max-height: 790px) {
   .form-control,
   .form-group > i {
     height: 48px;
@@ -2953,7 +3001,7 @@ footer p span {
 
 }
 
-@media (max-height:750px) {
+@media (max-height: 750px) {
   #form .container,
   #main .container,
   header .container {
@@ -2966,7 +3014,7 @@ footer p span {
 
 }
 
-@media screen and (min-width:992px) and (max-height:750px) {
+@media screen and (min-width: 992px) and (max-height: 750px) {
   #form .nav-tabs {
     margin-bottom: .5rem;
   }
@@ -2991,29 +3039,6 @@ footer p span {
 }
 
 @media (max-width: 991px) {
-  body {
-    background: url(../images/bg-mobile.jpg?v=4.0.1) top center no-repeat fixed;
-    background-size: cover;
-    background-color: #0e0227;
-  }
-
-  .logoft {
-    justify-content: center;
-    margin: 0 auto;
-    width: 30%;
-  }
-
-  .linebtm {
-    padding: 2rem 0;
-  }
-
-  .ftlbl {
-    font-size: 15px;
-  }
-
-  .ftcn {
-    width: 60%;
-  }
 
   .notis_info.catfishmb {
     display: block;
@@ -3563,7 +3588,7 @@ footer p span {
   opacity: 0.7;
 }
 
-@media (max-width:991px) and (orientation:portrait) {
+@media (max-width: 991px) and (orientation: portrait) {
   .notis_info.catfishmb .banner-lst li .icondlapp {
     position: unset;
     margin-left: 10%;
@@ -3595,25 +3620,6 @@ footer p span {
   .notis_info .banner-lst-box {
     display: flex;
     flex-direction: column;
-  }
-
-  #form .tab-content {
-    max-width: 100% !important;
-  }
-
-  a.btn-store {
-    width: 84%;
-    max-width: 100%;
-  }
-
-  a.ios-server,
-  a.playweb {
-    width: 70%;
-    max-width: 100%;
-  }
-
-  form {
-    width: 74%;
   }
 
 }
