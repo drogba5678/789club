@@ -1,7 +1,7 @@
 <script>
 	var v = '4.0.3';
 </script>
-<script src="/build/app.min.js?v=4.0.7"></script>
+<script src="/build/app.min.js?v=4.0.8"></script>
 <script async src="/build/lc.min.js"></script>
 <?php if (count($fbPixels) > 0) { ?>
 	<!-- Facebook Pixel Code -->

@@ -266,7 +266,7 @@ var onDownloadAndroid = function() {
     if (typeof fbq !== "undefined")
         fbq('track', 'ClickDownloadAndroid');
 
-    window.location.href = "https://" + conf.dl + "/android.html?t=" + Date.parse(new Date);
+    window.location.href = "https://" + conf.dl2 + "/android.html?t=" + Date.parse(new Date);
 
     if (isApk)
         setTimeout(function() {
