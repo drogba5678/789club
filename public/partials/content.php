@@ -34,7 +34,7 @@
                 </li>
                 <li>
                     <div class="banner-lst-box">
-                        <div class="banner-lst-lbl">Nhận link <span>MỚI</span></div>
+                        <div class="banner-lst-lbl">Nhận link <span>MỚI NHẤT</span></div>
                     </div>
                     <div class="numberlist"></div>
                 </li>
@@ -113,7 +113,7 @@
                     <div class="numberlist"></div>
                     <div class="d-flex">Nhận link</div>
                 </div>
-                <div class="banner-lst-txt btn1111"><span>MỚI</span></div>
+                <div class="banner-lst-txt btn1111"><span>MỚI NHẤT</span></div>
             </div>
         </li>
     </ul>
