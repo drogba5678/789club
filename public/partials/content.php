@@ -39,7 +39,7 @@
                     <div class="numberlist"></div>
                 </li>
             </ul>
-            <p class="notis_note"><span>789.club</span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn <span class="text-unlines"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1">1.1.1.1</a></span></p>
+            <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn <span class="text-unlines"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1">1.1.1.1</a></span></p>
         </div>
     </div>
 </article>
@@ -104,7 +104,7 @@
                     <div class="numberlist"></div>
                     <div class="d-flex">Truy cập</div>
                 </div>
-                <div class="banner-lst-txt btn1111"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
+                <div class="banner-lst-txt"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
             </div>
         </li>
         <li>

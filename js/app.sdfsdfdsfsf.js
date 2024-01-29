@@ -29,13 +29,13 @@ $(document).ready(function() {
         }, 100);
     });
 
-    $(".form-group > .fa-eye").on('click', function() {
+    $(".form-group .fa-eye").on('click', function() {
         if ($(this).hasClass('fa-eye-slash')) {
             $(this).removeClass('fa-eye-slash');
-            $(this).parent().children('input').attr('type', 'password');
+            $(this).parent().find('input').attr('type', 'password');
         } else {
             $(this).addClass('fa-eye-slash');
-            $(this).parent().children('input').attr('type', 'text');
+            $(this).parent().find('input').attr('type', 'text');
         }
     });
 
