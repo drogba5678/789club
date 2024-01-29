@@ -3,6 +3,7 @@ var affId = $('meta[name="affId"]').attr('content');
 var userAgent = navigator.userAgent || navigator.vendor || window.opera;
 var isIPadPro = /Macintosh/.test(userAgent) && 'ontouchend' in document;
 var session = null;
+var refresh_token = null;
 var isMobile = true;
 var autofill = false;
 
@@ -185,7 +186,7 @@ var onPlayWeb = function(obj) {
     //   return;
     // }
 
-    window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string;
+    window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string + '&refresh_token=' + refresh_token;
     return;
 }
 
@@ -208,6 +209,7 @@ var onRegister = function() {
                 var username = $("#usrname").val();
                 var password = $("#pwd").val();
                 session = setEncrypt($("#usrname").val(), $("#pwd").val(), 'register', data.key);
+                refresh_token = data.refresh_token;
 
                 if (typeof dataLayer !== "undefined") {
                     dataLayer.push({ "event": "formSubmitted", "formName": "Form_Register" });
