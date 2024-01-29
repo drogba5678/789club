@@ -1056,11 +1056,12 @@ small a {
   display: inline-block;
   border-radius: 3px;
   font-weight: 700;
-  padding: 0 8px;
+  padding: 5px;
   margin-left: 5%;
   flex: 2;
   max-width: 50px;
   text-align: center;
+  font-size: 12px;
 }
 
 .icondlapp {
@@ -1078,7 +1079,7 @@ small a {
 }
 
 .banner-lst-box {
-  margin: 0 1rem;
+  margin: 0 .5rem;
   width: 100%;
 }
 
@@ -1202,7 +1203,7 @@ small a {
   }
 
   #banners {
-    width: 220px;
+    width: 240px;
   }
 
   .notis_note {
@@ -2917,8 +2918,8 @@ footer p span {
   #banners {
     left: auto;
     right: calc(50% + (640px / 2) + 5rem);
-    width: 245px;
-    max-width: 245px;
+    width: 250px;
+    max-width: 250px;
     top: 227px;
   }
 
