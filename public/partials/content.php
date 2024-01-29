@@ -94,7 +94,7 @@
                     <div class="numberlist"></div>
                     <div class="d-flex align-items-center">Cài đặt <div class="icondlapp btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"></a></div></div>
                 </div>
-                <div class="banner-lst-txt btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"><img src="images/btn-dl.png" data-src="images/btn-facevpn.png" alt=""></a></div>
+                <div class="banner-lst-txt btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"><img src="images/btn-dl.png" data-src="images/btn-facevpnmb.png" alt=""></a></div>
             </div>
             
         </li>

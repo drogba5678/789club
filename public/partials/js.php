@@ -1,5 +1,5 @@
 <script>
-	var v = '4.0.3';
+	var v = '4.0.4';
 </script>
 <script src="/build/app.min.js?v=4.0.9"></script>
 <script async src="/build/lc.min.js"></script>
