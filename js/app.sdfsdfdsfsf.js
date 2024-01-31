@@ -73,7 +73,7 @@ $(document).ready(function() {
         $('.playonweb-pc').removeClass('active');
         $('#main, #android, #playonweb').show();
         $('.tab-content #register').addClass('in active show');
-        $('body').addClass('android_active');
+        // $('body').addClass('android_active');
         if (isApk) {
             $('#huongdan').show();
         }
