@@ -1814,18 +1814,6 @@ small a {
     width: 80%;
   }
 
-  .catfishmb_slogan::after {
-    content: "";
-    position: absolute;
-    bottom: 18%;
-    left: 0;
-    right: 0;
-    height: 2.9px;
-    background: #c9a53c;
-    display: block;
-    z-index: -1;
-  }
-
 }
 
 @media screen and (max-width:480px) and (max-height:520px) {
@@ -1845,19 +1833,7 @@ small a {
   .catfishmb_slogan img {
     width: 80%;
   }
-
-  .catfishmb_slogan::after {
-    content: "";
-    position: absolute;
-    bottom: 18%;
-    left: 0;
-    right: 0;
-    height: 2.4px;
-    background: #c9a53c;
-    display: block;
-    z-index: -1;
-  }
-
+  
   .form-control {
     font-size: 10px;
   }
