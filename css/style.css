@@ -21,7 +21,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Montserrat", sans-serif;
-  background: url("../images/bg.jpg?v=4.0.1") top center no-repeat fixed;
+  background: url("../images/bg.jpg?v=4.0.2") top center no-repeat fixed;
   background-size: cover;
   background-color: #120602;
   color: #fff;
@@ -598,14 +598,14 @@ small a {
   border: none;
   width: 100% !important;
   outline: none;
-  background: url(../images/bgiframes.jpg?v=4.0.1) top center no-repeat;
+  background: url(../images/bgiframes.jpg?v=4.0.2) top center no-repeat;
   background-size: cover;
   overflow: hidden;
   height: 255px !important;
 }
 
 .stagingiframe .iframebox {
-  background: url(../images/bgiframes.jpg?v=4.0.1) center no-repeat;
+  background: url(../images/bgiframes.jpg?v=4.0.2) center no-repeat;
   background-size: cover;
 }
 
@@ -616,7 +616,7 @@ small a {
 }
 
 .pridiv-th {
-  background: url(../images/bgiframes.jpg?v=4.0.1) top center no-repeat;
+  background: url(../images/bgiframes.jpg?v=4.0.2) top center no-repeat;
   background-size: cover;
   position: absolute;
   top: 0;
@@ -631,7 +631,7 @@ small a {
 }
 
 .stagingiframe .pridiv-th {
-  background: url(../images/bgiframes.jpg?v=4.0.1) center no-repeat;
+  background: url(../images/bgiframes.jpg?v=4.0.2) center no-repeat;
   background-size: cover;
 }
 
@@ -678,14 +678,14 @@ small a {
   width: 90%;
   max-width: 400px;
   margin: 0px auto 1rem;
-  background: url(../images/bg-form.png?v=4.0.1) top center no-repeat;
+  background: url(../images/bg-form.png?v=4.0.2) top center no-repeat;
   background-size: 100% 100%;
   text-align: center;
 }
 
 .thanktop {
   padding: 2rem 2rem 80px;
-  background: url(../images/icon-check.png?v=4.0.1) bottom center no-repeat;
+  background: url(../images/icon-check.png?v=4.0.2) bottom center no-repeat;
   background-size: auto 70px;
   margin-bottom: 1rem;
 }
@@ -1054,7 +1054,7 @@ small a {
 }
 
 #banners .banner-lst-lbl span {
-  background: #649f00;
+  background: #1b387a;
   display: inline-block;
   border-radius: 3px;
   font-weight: 700;
@@ -1069,7 +1069,7 @@ small a {
 .icondlapp {
   width: 20px;
   height: 20px;
-  background: url(../images/icon-dowloadapp.png?v=4.0.1) center no-repeat;
+  background: url(../images/icon-dowloadapp.png?v=4.0.2) center no-repeat;
   background-size: contain;
   display: inline-block;
   animation: icondlNoti 0.5s linear infinite;
@@ -1114,7 +1114,7 @@ small a {
 .numberlist::after {
   border-top: 10px solid transparent;
   border-bottom: 10px solid transparent;
-  border-left: 10px solid #649f00;
+  border-left: 10px solid #1b387a;
   width: 10px;
   height: 20px;
   display: inline-block;
@@ -1126,7 +1126,7 @@ small a {
   width: 20px;
   min-width: 20px;
   height: 20px;
-  background: #649f00;
+  background: #1b387a;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -1143,7 +1143,7 @@ small a {
 
 .notis_note span,
 .notis_note span > a {
-  color: #c5ffff;
+  color: #9dffff;
   text-shadow: 1px 1px 0 #570c9a, 1px -1px 0 #570c9a, -1px 1px 0 #570c9a, -1px -1px 0 #570c9a, 1px 0 0 #570c9a, 0 1px 0 #570c9a, -1px 0 0 #570c9a, 0 -1px 0 #570c9a;
   font-weight: 700;
 }
@@ -1170,15 +1170,15 @@ small a {
 }
 
 .ftbtn .ftchat {
-  background-image: url(../images/icon-chat.png?v=4.0.1);
+  background-image: url(../images/icon-chat.png?v=4.0.2);
 }
 
 .ftbtn .ftfb {
-  background-image: url(../images/icon-fb.png?v=4.0.1);
+  background-image: url(../images/icon-fb.png?v=4.0.2);
 }
 
 .ftbtn .fttele {
-  background-image: url(../images/icon-tele.png?v=4.0.1);
+  background-image: url(../images/icon-tele.png?v=4.0.2);
 }
 
 .listbtn_contact {
@@ -1249,7 +1249,7 @@ small a {
 
 @media screen and (max-width:1000px) {
   body {
-    background: url(../images/bg-mobile.jpg?v=4.0.1) top center no-repeat;
+    background: url(../images/bg-mobile.jpg?v=4.0.2) top center no-repeat;
     background-size: cover;
     background-color: #1e0f08;
     padding-bottom: 14rem;
@@ -1283,7 +1283,7 @@ small a {
 
 @media (max-width:991px) {
   body {
-    background: url(../images/bg-mobile.jpg?v=4.0.1) top center no-repeat fixed;
+    background: url(../images/bg-mobile.jpg?v=4.0.2) top center no-repeat fixed;
     background-size: cover;
     background-color: #0e0227;
   }
@@ -1324,17 +1324,17 @@ small a {
   }
 
   .icon-livechat {
-    background-image: url(../images/icon-chat.png?v=4.0.1);
+    background-image: url(../images/icon-chat.png?v=4.0.2);
     right: 10px;
   }
 
   .icon-phone.icon-phone1 {
-    background-image: url(../images/icon-tele.png?v=4.0.1);
+    background-image: url(../images/icon-tele.png?v=4.0.2);
     left: 10px;
   }
 
   .icon-phone.icon-phone2 {
-    background-image: url(../images/icon-fb.png?v=4.0.1);
+    background-image: url(../images/icon-fb.png?v=4.0.2);
     left: 10px;
     top: 70px;
   }
@@ -2232,7 +2232,7 @@ small a {
 
 .modal .modal-header .modal-title {
   padding: 0px;
-  background: url(../images/bg-title-modal.png?v=4.0.1) top left no-repeat;
+  background: url(../images/bg-title-modal.png?v=4.0.2) top left no-repeat;
   background-size: 100% 100%;
   color: #000;
   text-transform: uppercase;
@@ -2498,7 +2498,7 @@ footer .container {
 }
 
 .ftline {
-  background: url(../images/ftline.png?v=4.0.1) left center no-repeat, url(../images/ftline.png?v=4.0.1) right center no-repeat;
+  background: url(../images/ftline.png?v=4.0.2) left center no-repeat, url(../images/ftline.png?v=4.0.2) right center no-repeat;
   background-size: auto 70%;
 }
 
@@ -2636,11 +2636,11 @@ footer p span {
 }
 
 .ftfb {
-  background-image: url(../images/icon-fb-ft.png?v=4.0.1);
+  background-image: url(../images/icon-fb-ft.png?v=4.0.2);
 }
 
 .fttele {
-  background-image: url(../images/icon-tele-ft.png?v=4.0.1);
+  background-image: url(../images/icon-tele-ft.png?v=4.0.2);
 }
 
 .notis_info.catfishmb {
@@ -3493,7 +3493,7 @@ footer p span {
 }
 
 .content_games {
-  background: url(../images/bg-content-games.png?v=4.0.1) center no-repeat;
+  background: url(../images/bg-content-games.png?v=4.0.2) center no-repeat;
   background-size: 100% 342px;
   padding: 2.5rem 0.2rem 2.5rem 4rem;
   margin-bottom: 1rem;
