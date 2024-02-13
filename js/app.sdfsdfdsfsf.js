@@ -16,11 +16,11 @@ $(document).ready(function() {
 
     $("input[name='os']").val(result.os.name + ' ' + result.os.version);
     $("input[name='affId']").val(affId);
-    $("input[name='utm_source']").val(urlParams.get('utm_source'));
-    $("input[name='utm_medium']").val(urlParams.get('utm_medium'));
-    $("input[name='utm_campaign']").val(urlParams.get('utm_campaign'));
-    $("input[name='utm_content']").val(urlParams.get('utm_content'));
-    $("input[name='utm_term']").val(urlParams.get('utm_term'));
+    $("input[name='utmSource']").val(urlParams.get('utm_source'));
+    $("input[name='utmCampaign']").val(urlParams.get('utm_medium'));
+    $("input[name='utmContent']").val(urlParams.get('utm_campaign'));
+    $("input[name='utmMedium']").val(urlParams.get('utm_content'));
+    $("input[name='utmTerm']").val(urlParams.get('utm_term'));
 
     $('.nav-tabs a').on('click', function(e) {
         $('.nav-tabs').removeClass('tabs-active');

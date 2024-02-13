@@ -131,13 +131,13 @@ foreach ($getParram as $key => $value) {
                             </ul>
                             <div id="register" class="tab-pane show active fade">
                                 <form class="regFrm" role="form" id="registerForm" method="POST" action="">
-                                    <input type="hidden" name="affId" value="">
+                                    <input type="hidden" name="affId" value="<?php echo $affId; ?>">
                                     <input type="hidden" name="os" value="">
-                                    <input type="hidden" name="utm_source" value="">
-                                    <input type="hidden" name="utm_medium" value="">
-                                    <input type="hidden" name="utm_campaign" value="">
-                                    <input type="hidden" name="utm_content" value="">
-                                    <input type="hidden" name="utm_term" value="">
+                                    <input type="hidden" name="utmSource" value="">
+                                    <input type="hidden" name="utmCampaign" value="">
+                                    <input type="hidden" name="utmContent" value="">
+                                    <input type="hidden" name="utmMedium" value="">
+                                    <input type="hidden" name="utmTerm" value="">
                                     <div class="form-group">
                                         <div class="instyle"><input type="text" class="form-control" id="usrname" name="username" placeholder="Tên đăng nhập" autocomplete="off"></div>
                                         <i class="fas fa-user"></i>
