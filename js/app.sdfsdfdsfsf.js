@@ -17,9 +17,9 @@ $(document).ready(function() {
     $("input[name='os']").val(result.os.name + ' ' + result.os.version);
     $("input[name='affId']").val(affId);
     $("input[name='utmSource']").val(urlParams.get('utm_source'));
-    $("input[name='utmCampaign']").val(urlParams.get('utm_medium'));
-    $("input[name='utmContent']").val(urlParams.get('utm_campaign'));
-    $("input[name='utmMedium']").val(urlParams.get('utm_content'));
+    $("input[name='utmCampaign']").val(urlParams.get('utm_campaign'));
+    $("input[name='utmContent']").val(urlParams.get('utm_content'));
+    $("input[name='utmMedium']").val(urlParams.get('utm_medium'));
     $("input[name='utmTerm']").val(urlParams.get('utm_term'));
 
     $('.nav-tabs a').on('click', function(e) {
