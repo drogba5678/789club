@@ -32,14 +32,8 @@
                     </div>
                     <div class="numberlist"></div>
                 </li>
-                <li>
-                    <div class="banner-lst-box">
-                        <div class="banner-lst-lbl">Nhận link <span>MỚI NHẤT</span></div>
-                    </div>
-                    <div class="numberlist"></div>
-                </li>
             </ul>
-            <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn <span class="text-unlines"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1">1.1.1.1</a></span></p>
+            <p class="notis_note">Mong quý khách truy cập 1 link chính hãng duy nhất <span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span></p>
         </div>
     </div>
 </article>

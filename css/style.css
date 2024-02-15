@@ -971,7 +971,7 @@ small a {
 
 #banners {
   top: 1rem;
-  width: 230px;
+  width: 255px;
   position: fixed;
   left: 1%;
   z-index: 12;
@@ -1004,7 +1004,11 @@ small a {
 .notis_ttl {
   width: 75%;
   margin: 0px auto;
-  padding: 1rem 0;
+  padding: 1.5rem 0;
+}
+
+#banners .notis_ttl {
+  border-bottom: 1px solid #201c3e;
 }
 
 .banner-lst {
@@ -1033,7 +1037,7 @@ small a {
   display: flex;
   align-items: center;
   color: #fff;
-  padding: 1.2rem 1rem 1.2rem 45px;
+  padding: 1.4rem 1rem 1.4rem 45px;
   position: relative;
 }
 
@@ -1151,7 +1155,7 @@ small a {
 #banners .notis_note {
   border-top: 2px solid #1a1037;
   color: #fff;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .text-unlines {
@@ -2790,7 +2794,7 @@ footer p span {
 
 @media screen and (min-width:1110px) and (max-width:1440px) {
   .notis_note {
-    padding: 1rem 5px;
+    padding: 1.5rem 5px;
     font-size: 14px;
   }
 
@@ -2925,8 +2929,16 @@ footer p span {
     width: 78%;
   }
 
+  #banners .banner-lst {
+    padding-top: 1rem;
+  }
+
+  #banners .banner-lst li {
+    padding: 1.4rem 1rem 1.4rem 45px;
+  }
+
   .notis_note {
-    padding: 11px 5px;
+    padding: 18px 5px;
   }
 
   #banners.active {
@@ -2943,6 +2955,10 @@ footer p span {
     right: auto;
     left: calc(50% + (640px / 2) + 5rem);
     top: auto;
+  }
+
+  #banners .notis_note {
+    font-size: 14px;
   }
 
 }
