@@ -1004,11 +1004,12 @@ small a {
 .notis_ttl {
   width: 75%;
   margin: 0px auto;
-  padding: 1.5rem 0;
+  padding: 1rem 0;
 }
 
 #banners .notis_ttl {
   border-bottom: 1px solid #201c3e;
+  padding: 1.5rem 0;
 }
 
 .banner-lst {
@@ -1240,13 +1241,13 @@ small a {
   }
 
   .notis_ttl {
-    padding: 0.5rem 0;
+    padding: 1.2rem 0;
   }
 
   .banner-lst li,
   #banners .notis_note {
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
   }
 
 }
@@ -2955,6 +2956,10 @@ footer p span {
     right: auto;
     left: calc(50% + (640px / 2) + 5rem);
     top: auto;
+  }
+
+  #banners .notis_ttl {
+    padding: 1rem 0;
   }
 
   #banners .notis_note {
