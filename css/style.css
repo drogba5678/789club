@@ -1012,6 +1012,10 @@ small a {
   padding: 1.5rem 0;
 }
 
+#banners .notis_ttl img {
+  margin-left: 7%;
+}
+
 .banner-lst {
   list-style: none;
   margin: 0;
