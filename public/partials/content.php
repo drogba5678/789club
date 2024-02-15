@@ -16,7 +16,7 @@
     </section>
     <div id="banners">
         <div class="banners_info">
-            <div class="notis_slogan"><img src="images/title-linkchinhhang-lazy.png" data-src="images/title-linkchinhhang.png" alt=""></div>
+            <div class="notis_slogan"><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club"><img src="images/title-linkchinhhang-lazy.png" data-src="images/title-linkchinhhang.png" alt=""></a></div>
             <div class="notis_ttl"><img src="images/slogan-linkchinhhang-lazy.png" data-src="images/slogan-linkchinhhang.png" alt=""></div>
             <ul class="banner-lst">
                 <li>
