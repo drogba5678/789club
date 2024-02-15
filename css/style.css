@@ -1156,7 +1156,7 @@ small a {
 #banners .notis_note {
   border-top: 2px solid #1a1037;
   color: #fff;
-  font-size: 14px;
+  font-size: 12px;
 }
 
 .text-unlines {
@@ -2963,7 +2963,7 @@ footer p span {
   }
 
   #banners .notis_note {
-    font-size: 14px;
+    font-size: 13px;
   }
 
 }
