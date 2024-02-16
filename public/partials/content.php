@@ -102,5 +102,6 @@
             </div>
         </li>
     </ul>
+    <p class="notis_ttllink"><img src="images/slogan-linkchinhhang-mb-lazy.png" data-src="images/slogan-linkchinhhang-mb.png" alt=""></p>
     <p class="notis_note">Mong quý khách truy cập 1 link chính hãng duy nhất <a href="https://789.club/" target="_blank" rel="nofollow" title="789.club">789.club</a></p>
 </div>
