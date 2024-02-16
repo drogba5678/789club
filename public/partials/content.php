@@ -101,17 +101,6 @@
                 <div class="banner-lst-txt"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
             </div>
         </li>
-        <li>
-            <div class="banner-lst-box">
-                <div class="banner-lst-lbl">
-                    <div class="numberlist"></div>
-                    <div class="d-flex">Nhận link</div>
-                </div>
-                <div class="banner-lst-txt btn1111"><span>MỚI NHẤT</span></div>
-            </div>
-        </li>
     </ul>
-    <p class="notis_ttllink"><img src="images/slogan-linkchinhhang-mb-lazy.png" data-src="images/slogan-linkchinhhang-mb.png" alt=""></p>
-    <div class="notis_note"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club">789.club</a> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn <p class="btn1111"><a class="text-unlines" href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1">1.1.1.1</a></p>
-    </div>
+    <p class="notis_note">Mong quý khách truy cập 1 link chính hãng duy nhất <a href="https://789.club/" target="_blank" rel="nofollow" title="789.club">789.club</a></p>
 </div>

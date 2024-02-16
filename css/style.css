@@ -2386,7 +2386,7 @@ small a {
 }
 
 .notis_info .banner-lst li {
-  width: calc(100% / 3);
+  width: calc(100% / 2);
   flex-wrap: wrap;
   justify-content: flex-start;
   padding: 0 1rem;
@@ -3232,7 +3232,7 @@ footer p span {
   }
 
   .notis_info.catfishmb .notis_note {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .notis_info.catfishmb .icondlapp {
@@ -3292,6 +3292,10 @@ footer p span {
 
   .stylebtn {
     margin-bottom: 0 !important;
+  }
+
+  .catfishmb_slogan {
+    width: 55%;
   }
 
 }
@@ -3662,7 +3666,7 @@ footer p span {
 
 @media (max-width:640px) and (orientation:portrait) {
   .notis_info.catfishmb .banner-lst-lbl {
-    font-size: 2.6vw;
+    font-size: 3vw;
   }
 
   .notis_ttllink {
@@ -3673,15 +3677,11 @@ footer p span {
     width: 72%;
   }
 
-  .notis_ttllink {
-    width: 60%;
-  }
-
 }
 
 @media (max-width:400px) and (orientation:portrait) {
   .notis_ttllink {
-    width: 50% !important;
+    width: 80% !important;
   }
 
   .stylebtn {
