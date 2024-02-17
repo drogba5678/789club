@@ -3128,6 +3128,10 @@ footer p span {
     max-width: 450px !important;
   }
 
+  .notis_info.catfishmb .banner-lst-txt a {
+    margin-left: 14%;
+  }
+
 }
 
 @media (max-width:575px) {
