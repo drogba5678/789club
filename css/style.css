@@ -2393,10 +2393,6 @@ small a {
   border: none;
 }
 
-.notis_info.catfishmb .banner-lst li:nth-child(2n) {
-  border: 1px solid #202241;
-  border-width: 0 1px;
-}
 
 .notis_info .banner-lst-txt,
 .notis_info .banner-lst-txt a {
@@ -3102,6 +3098,15 @@ footer p span {
     align-items: flex-start !important;
   }
 
+  .notis_info.catfishmb .banner-lst {
+    justify-content: center;
+  }
+
+  .notis_info.catfishmb .banner-lst li {
+    width: auto;
+    padding: 0 10%;
+  }
+
   .notis_info.catfishmb {
     background: #0e0127;
     z-index: 101;
@@ -3129,7 +3134,7 @@ footer p span {
   }
 
   .notis_info.catfishmb .banner-lst-txt a {
-    margin-left: 14%;
+    margin-left: 20%;
   }
 
 }
