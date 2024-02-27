@@ -7,7 +7,9 @@
 	$domaindl = 'https://emgaimua.vip/android.html';
 	$webgame = $conf['wg'];
 	switch ($_SERVER['HTTP_HOST']) {
-		
+		case '789club.tv':
+			$affId = "d1978c03c2773fe2113750c3bf2585e6";
+			break;
     }
 	
 	if (isset($_GET['a']))
