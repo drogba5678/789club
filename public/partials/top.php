@@ -1,5 +1,4 @@
 <?php
-require_once "../config/whitelistIp.php";
 require_once "../config/csrf.php";
 $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
 require_once "../config/aff.php";
