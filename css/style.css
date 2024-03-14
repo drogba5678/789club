@@ -3103,8 +3103,8 @@ footer p span {
   }
 
   .notis_info.catfishmb .banner-lst li {
-    width: auto;
-    padding: 0 10%;
+    width: calc(100% / 3);
+    padding: 0 4%;
   }
 
   .notis_info.catfishmb {
