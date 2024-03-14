@@ -3103,9 +3103,14 @@ footer p span {
   }
 
   .notis_info.catfishmb .banner-lst li {
+    width: auto;
+    padding: 0 10%;
+  }
+/*
+  .notis_info.catfishmb .banner-lst li {
     width: calc(100% / 3);
     padding: 0 4%;
-  }
+  }*/
 
   .notis_info.catfishmb {
     background: #0e0127;

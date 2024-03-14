@@ -32,12 +32,12 @@
                     </div>
                     <div class="numberlist"></div>
                 </li>
-                <li>
+<!--                 <li>
                     <div class="banner-lst-box">
                         <div class="banner-lst-lbl">Nhận link <a><img src="images/nhan-link-moi-lazy.png" data-src="images/nhan-link-moi.png" alt=""></a></div>
                     </div>
                     <div class="numberlist"></div>
-                </li>
+                </li> -->
             </ul>
             <p class="notis_note">Mong quý khách truy cập<br/>1 link chính hãng duy nhất <span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span></p>
         </div>
@@ -107,7 +107,7 @@
                 <div class="banner-lst-txt"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
             </div>
         </li>
-        <li>
+<!--         <li>
             <div class="banner-lst-box">
                 <div class="banner-lst-lbl">
                     <div class="numberlist"></div>
@@ -115,7 +115,7 @@
                 </div>
                 <div class="banner-lst-txt"> <a><img src="images/nhan-link-moi-lazy.png" data-src="images/nhan-link-moi.png" alt=""></a></div>
             </div>
-        </li>
+        </li> -->
     </ul>
     <p class="notis_ttllink"><img src="images/slogan-linkchinhhang-mb-lazy.png" data-src="images/slogan-linkchinhhang-mb.png" alt=""></p>
     <p class="notis_note">Mong quý khách truy cập 1 link chính hãng duy nhất <a href="https://789.club/" target="_blank" rel="nofollow" title="789.club">789.club</a></p>
