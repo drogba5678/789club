@@ -39,7 +39,7 @@
                     <div class="numberlist"></div>
                 </li>
             </ul>
-            <p class="notis_note">Mong quý khách truy cập<br/>1 link chính hãng duy nhất <span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span></p>
+            <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span>hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn 1.1.1.1</p>
         </div>
     </div>
 </article>
@@ -118,5 +118,5 @@
         </li>
     </ul>
     <p class="notis_ttllink"><img src="images/slogan-linkchinhhang-mb-lazy.png" data-src="images/slogan-linkchinhhang-mb.png" alt=""></p>
-    <p class="notis_note">Mong quý khách truy cập 1 link chính hãng duy nhất <a href="https://789.club/" target="_blank" rel="nofollow" title="789.club">789.club</a></p>
+    <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn 1.1.1.1</p>
 </div>
