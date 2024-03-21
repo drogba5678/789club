@@ -39,7 +39,7 @@
                     <div class="numberlist"></div>
                 </li>
             </ul>
-            <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span>hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn 1.1.1.1</p>
+            <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn 1.1.1.1</p>
         </div>
     </div>
 </article>
