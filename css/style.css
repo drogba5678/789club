@@ -2902,20 +2902,30 @@ footer p span {
   #banners {
     left: auto;
     right: calc(50% + (640px / 2) + 5rem);
-    width: 250px;
-    max-width: 250px;
-    top: 227px;
+    width: 270px;
+    max-width: 270px;
+    top: 230px;
   }
 
   .social-list {
     left: calc(50% + (640px / 2) + 5rem);
     right: auto;
-    top: 227px;
+    top: 230px;
   }
 
-  .bannergames,
+  #banners .notis_ttl {
+    padding: .7rem 0;
+    width: 78%;
+  }
+
+  .bannergames {
+    width: 241px;
+  }
+
   .social-list a {
-    width: 215px;
+    width: 220px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .iframebox {
