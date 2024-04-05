@@ -991,9 +991,6 @@ small a {
 }
 
 .banners_info {
-  border: 1px solid #2c2f5b;
-  border-radius: 1rem;
-  background: rgba(19, 4, 47, .7);
   position: relative;
   z-index: 1;
   padding-bottom: 0.5rem;

@@ -16,7 +16,7 @@
     </section>
     <div id="banners">
         <div class="banners_info">
-            <div id="bannergs" class="carousel slide carousel-fade" data-ride="carousel">
+            <div id="bannergs" class="carousel slide" data-ride="carousel">
                 <div class="carousel-inner">
                     <div class="carousel-item active">
                         <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-txs.png" alt="">
@@ -28,11 +28,6 @@
                         <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-lts.png" alt="">
                     </div>
                 </div>
-                <ol class="carousel-indicators">
-                    <li data-target="#bannergs" data-slide-to="0" class="active"></li>
-                    <li data-target="#bannergs" data-slide-to="1"></li>
-                    <li data-target="#bannergs" data-slide-to="2"></li>
-                </ol>
             </div>
         </div>
     </div>
