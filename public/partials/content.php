@@ -16,30 +16,24 @@
     </section>
     <div id="banners">
         <div class="banners_info">
-            <div class="notis_slogan"><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club"><img src="images/title-linkchinhhang-lazy.png" data-src="images/title-linkchinhhang.png" alt=""></a></div>
-            <div class="notis_ttl"><img src="images/slogan-linkchinhhang-lazy.png" data-src="images/slogan-linkchinhhang.png" alt=""></div>
-            <ul class="banner-lst">
-                <li>
-                    <div class="banner-lst-box">
-                        <div class="banner-lst-lbl">Cài đặt <a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"><img src="images/btn-vpns-lazy.png" data-src="images/btn-vpns.png" alt=""></a></div>
+            <div id="bannergs" class="carousel slide carousel-fade" data-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-txs.png" alt="">
                     </div>
-                    <div class="icondlapp btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"></a></div>
-                    <div class="numberlist"></div>
-                </li>
-                <li>
-                    <div class="banner-lst-box">
-                        <div class="banner-lst-lbl">Truy cập <a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
+                    <div class="carousel-item">
+                        <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-cds.png" alt="">
                     </div>
-                    <div class="numberlist"></div>
-                </li>
-                <li>
-                    <div class="banner-lst-box">
-                        <div class="banner-lst-lbl">Nhận link <a><img src="images/nhan-link-moi-lazy.png" data-src="images/nhan-link-moi.png" alt=""></a></div>
+                    <div class="carousel-item">
+                        <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-lts.png" alt="">
                     </div>
-                    <div class="numberlist"></div>
-                </li>
-            </ul>
-            <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn 1.1.1.1</p>
+                </div>
+                <ol class="carousel-indicators">
+                    <li data-target="#bannergs" data-slide-to="0" class="active"></li>
+                    <li data-target="#bannergs" data-slide-to="1"></li>
+                    <li data-target="#bannergs" data-slide-to="2"></li>
+                </ol>
+            </div>
         </div>
     </div>
 </article>
@@ -84,39 +78,4 @@
             <div class="modal-body text-center"></div>
         </div>
     </div>
-</div>
-<div class="notis_info catfishmb">
-    <div class="catfishmb_slogan"><img src="images/title-linkchinhhang-lazy.png" data-src="images/title-linkchinhhang.png" alt=""></div>
-    <ul class="banner-lst">
-        <li>
-            <div class="banner-lst-box">
-                <div class="banner-lst-lbl">
-                    <div class="numberlist"></div>
-                    <div class="d-flex align-items-center">Cài đặt <div class="icondlapp btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"></a></div></div>
-                </div>
-                <div class="banner-lst-txt btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"><img src="images/btn-dl.png" data-src="images/btn-facevpnmb.png" alt=""></a></div>
-            </div>
-            
-        </li>
-        <li>
-            <div class="banner-lst-box">
-                <div class="banner-lst-lbl">
-                    <div class="numberlist"></div>
-                    <div class="d-flex">Truy cập</div>
-                </div>
-                <div class="banner-lst-txt"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
-            </div>
-        </li>
-        <li>
-            <div class="banner-lst-box">
-                <div class="banner-lst-lbl">
-                    <div class="numberlist"></div>
-                    <div class="d-flex">Nhận link</div>
-                </div>
-                <div class="banner-lst-txt"> <a><img src="images/nhan-link-moi-lazy.png" data-src="images/nhan-link-moi.png" alt=""></a></div>
-            </div>
-        </li>
-    </ul>
-    <p class="notis_ttllink"><img src="images/slogan-linkchinhhang-mb-lazy.png" data-src="images/slogan-linkchinhhang-mb.png" alt=""></p>
-    <p class="notis_note"><span><a href="https://789.club/" rel="nofollow" target="_blank" title="789.club">789.club</a></span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn 1.1.1.1</p>
 </div>

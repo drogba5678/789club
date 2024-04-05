@@ -169,12 +169,6 @@ foreach ($getParram as $key => $value) {
                             <img src="images/btn-dl.png" data-src="images/btn-play-web.png" alt="" />
                         </a>
                     </div>
-                    <div class="row playonweb-pc active">
-                        <a rel="nofollow" rel="nofollow" href="https://1.1.1.1/" target="_blank" class="m-auto playweb text-center">
-                            <img src="images/btn-dl.png" data-src="images/btn-facevpn.png" alt="" />
-                        </a>
-                        <small>Cài đặt để vượt chặn và truy cập <a href="https://789.club/" target="_blank" title="789.club">789.club</a> chính hãng</small>
-                    </div>
                 </div>
             </section>
             <section class="thankform">
