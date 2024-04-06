@@ -186,7 +186,7 @@ var onPlayWeb = function(obj) {
     //   return;
     // }
 
-    window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string + '&refresh_token=' + refresh_token;
+    window.open("https://" + conf.wg + "?token=" + session + '&' + query_string + '&refresh_token=' + refresh_token);
     return;
 }
 

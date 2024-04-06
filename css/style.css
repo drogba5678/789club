@@ -1951,7 +1951,8 @@ small a {
 }
 
 @media screen and (max-height:480px) and (max-width:630px) and (orientation:landscape) {
-  #banners {
+  #banners,
+  .bannergames {
     width: 90px;
   }
 
@@ -2177,6 +2178,21 @@ small a {
 
   .numberlist::after {
     border-left: 7px solid #1b387a;
+  }
+
+  #banners {
+    top: 50%;
+    transform: translateY(-50%);
+    left: 1rem;
+  }
+
+  .bannergames {
+    display: block;
+    right: 1rem;
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 140px;
   }
 
 }
