@@ -1,22 +1,25 @@
-<?php include("partials/top.php"); ?>
+<?php include ("partials/top.php"); ?>
 <!-- DOWNLOAD -->
 <section id="main">
   <div class="container text-center">
-    <div id="android" class="row stylebtn">
-      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
+    <div id="android" class="row stylebtn stylebtn-mt pb-0">
+      <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
+        name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
         <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
       </a>
     </div>
-    <div id="ios" class="row stylebtn">
-      <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
+    <div id="ios" class="row stylebtn stylebtn-mt pb-0">
+      <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
+        name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+        class="store btn-store">
         <img src="images/btn-dl.png" data-src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
       </a>
     </div>
-    
+
   </div>
 </section>
 </main>
-<?php include("partials/content.php"); ?>
+<?php include ("partials/content.php"); ?>
 </div>
 <!-- Bootstrap core JavaScript -->
 <script>
@@ -25,7 +28,7 @@
   var isApk = false;
   var isIpa = false;
 </script>
-<?php include("partials/js.php"); ?>
+<?php include ("partials/js.php"); ?>
 </body>
 
 </html>

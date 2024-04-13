@@ -1,14 +1,14 @@
 <script>
-	var v = '4.1.2';
+	var v = '4.2.1';
 </script>
 <script src="/build/app.min.js?v=4.1.4"></script>
 <script async src="/build/lc.min.js"></script>
 <?php if (count($fbPixels) > 0) { ?>
 	<!-- Facebook Pixel Code -->
 	<script>
-		! function(f, b, e, v, n, t, s) {
+		! function (f, b, e, v, n, t, s) {
 			if (f.fbq) return;
-			n = f.fbq = function() {
+			n = f.fbq = function () {
 				n.callMethod ?
 					n.callMethod.apply(n, arguments) : n.queue.push(arguments)
 			};
@@ -31,7 +31,8 @@
 	</script>
 	<noscript>
 		<?php foreach ($fbPixels as $val) { ?>
-			<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=<?php echo $val; ?>&ev=PageView&noscript=1" />
+			<img height="1" width="1" style="display:none"
+				src="https://www.facebook.com/tr?id=<?php echo $val; ?>&ev=PageView&noscript=1" />
 		<?php } ?>
 	</noscript>
 	<!-- End Facebook Pixel Code -->
