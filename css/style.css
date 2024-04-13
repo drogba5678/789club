@@ -1302,7 +1302,7 @@ small a {
     background: url(../images/bg-mobile.jpg?v=4.1.1) top center no-repeat;
     background-size: cover;
     background-color: #1e0f08;
-    padding-bottom: 14rem;
+    padding-bottom: 0rem;
   }
 
   #form .container,
@@ -1415,7 +1415,7 @@ small a {
 
 @media (max-width: 640px) {
   body {
-    padding-bottom: 10rem;
+    padding-bottom: 0rem;
   }
 
   header {
