@@ -1422,9 +1422,9 @@ small a {
     padding-top: 10px;
   }
 
-  .slogan {
+  /* .slogan {
     display: none;
-  }
+  } */
 
   a.ios-server,
   a.playweb {
@@ -3705,6 +3705,11 @@ footer p span {
 
   .stylebtn-ipa {
     margin-bottom: -5px !important;
+  }
+
+  .slogan {
+    margin-top: 0.3rem;
+    margin-bottom: 1.2rem;
   }
 }
 
