@@ -88,7 +88,7 @@ foreach ($getParram as $key => $value) {
             <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-phone icon-phone1"
                 aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
                     src="images/btn-contact-lazy.png" data-src="images/btn-tele.png" alt=""></a>
-            <a target="_blank" href="https://www.facebook.com/789daigiaonline" class="icon-phone icon-phone2"
+            <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-phone icon-phone2"
                 aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img
                     src="images/btn-contact-lazy.png" data-src="images/btn-fb.png" alt=""></a>
             <a href="javascript:;" class="icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
