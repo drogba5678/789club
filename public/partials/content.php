@@ -54,7 +54,7 @@
                 <p class="ftlbl">THEO DÕI CHÚNG TÔI</p>
                 <p class="ftbtn">
                     <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club"></a>
-                    <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/789daigiaonline"></a>
+                    <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/gamebailasvegas.789club"></a>
                     <a class="fticon ftchat icon-livechat" href="javascript:;"></a>
                 </p>
             </div>
