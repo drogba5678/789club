@@ -5,11 +5,8 @@
                 <div class="content_seo">
                     <div class="nano">
                         <div class="nano-content">
-                            <h1>789 Club - Game Bài Đổi Thưởng Online Uy Tín</h1>
-                            <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được
-                                    trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách
-                                    chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài
-                                    khoản ngay hôm nay!</span></p>
+                            <h1>789CLUB - GAME BÀI ĐỔI THƯỞNG UY TÍN</h1>
+                            <p><span>789club là cổng game bài đổi thưởng uy tín. Lựa chọn hoàn hảo cho những ai yêu thích game bài đổi thưởng. Tham gia ngay để tận hưởng những giây phút giải trí bùng nổ và cơ hội đổi thưởng hấp dẫn.</span></p>
                         </div>
                     </div>
                 </div>
