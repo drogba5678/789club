@@ -18,18 +18,12 @@
 </head>
 
 <body id="page-top">
+    <div class="social-list">
+        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social.png" data-src="images/icon-tele.png" alt=""></a>
+        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png" data-src="images/icon-fb.png" alt=""></a>
+        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.png" alt=""></a>
+    </div>
     <article>
-        <div class="social-list">
-            <div class="bannergames">
-                <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
         <main>
             <header>
                 <div class="container">
@@ -52,7 +46,7 @@
                     <div class="row">
                         <div class="tab-content">
                             <ul class="nav nav-tabs">
-                                <li class="active"><a id="register-tab" data-toggle="tab" href="#register" class="active show"><img src="images/tab-lazy.png" data-src="images/tab-dangky.png" alt=""></a></li>
+                                <li class="active"><a id="register-tab" data-toggle="tab" href="#register" class="active show">Tham gia ngay</a></li>
                             </ul>
                             <div id="register" class="tab-pane show active fade">
                                 <form class="regFrm" role="form" id="registerForm" method="POST" action="">
@@ -74,14 +68,15 @@
                                     </div>
                                     <div class="form-group mb-0">
                                         <div class="instyle capcha_field">
-                                            <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Nhập Captcha" autocomplete="off">
+                                            <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Mã Captcha" autocomplete="off">
                                             <div class="capcha_box">
                                                 <div class="recaptcha-bg" style="background-image: url('https://789.win/get-captcha.html');"></div>
+                                                <div class="capcha_icon"><i class="fas fa-sync-alt"></i></div>
                                             </div>
                                         </div>
                                         <i class="fal fa-barcode-read"></i>
                                     </div>
-                                    <div class="form-group btn_form">
+                                    <div class="form-group btn_form mb-0">
                                         <button type="submit" class="btnsubmit m-auto">
                                             <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="" />
                                         </button>
@@ -90,148 +85,72 @@
                             </div>
                         </div>
                     </div>
-                    <div class="row playonweb-pc active btn1111">
-                        <a rel="nofollow" href="h/" target="_blank" title="" class="store playweb-server mb-1">
-                            <img src="images/btn-dl.png" data-src="images/btn-play-web.png" alt="" />
-                        </a>
-                    </div>
                     <div class="row playonweb-pc active">
-                        <a rel="nofollow" rel="nofollow" href="https://1.1.1.1/" target="_blank" class="m-auto playweb text-center">
-                            <img src="images/btn-dl.png" data-src="images/btn-facevpn.png" alt="" />
+                        <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
+                            <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="" />
                         </a>
-                        <small>Cài đặt để vượt chặn và truy cập <a href="https://789.club/" target="_blank" title="789.club">789.club</a> chính hãng</small>
                     </div>
-                </div>
-            </section>
-            <section class="thankform">
-                <div class="thanktop">
-                    <div class="thanktop_ttl">CHÚC MỪNG!</div>
-                    <div class="thanktop_lbl">Bạn đã đăng ký thành công</div>
-                </div>
-                <div class="thankinfo">
-                    <p class="thankinfo_user">Tên đăng nhập: <span id="show_user">abcxyz</span></p>
-                    <p class="thankinfo_pass">Mật khẩu: <span id="show_pass">***G</span></p>
+                    <div class="row linkchpc"><img class="w-100" src="images/link-chinh-hang-lazy.png" data-src="images/link-chinh-hang.png" alt=""></div>
                 </div>
             </section>
             <section id="main">
                 <div class="container text-center">
-                    <div id="android" class="row stylebtn mb-0 pb-0 pt-0">
-                        <a id="taiggplay" target="_blank" href="<?php echo $domaindl; ?>" rel="nofollow" name="" class="store btn-store">
-                            <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="sunwin apk" width="100%" />
-                        </a>
-                        <small>Một số phiên bản Android có thể không tương thích với CH Play, vui lòng cài đặt bản apk bên dưới nếu không tải được game</small>
-                    </div>
-                    <div id="android" class="row stylebtn pt-0">
-                        <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="" class="store playweb-server">
-                            <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="sunwin apk" width="100%" />
+                    <div id="android" class="row stylebtn">
+                        <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
+                            <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
                         </a>
                     </div>
-                    <div id="ios" class="row stylebtn  pt-0">
-                        <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="" class="store btn-store">
-                            <img src="images/btn-dl.png" data-src="images/btn-ios.png" alt="tai sunwin" width="100%" />
+                    <div id="ios" class="row stylebtn">
+                        <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
+                            <img src="images/btn-dl.png" data-src="images/btn-appstore.png" alt="tải 789 club Ios" width="100%" />
                         </a>
                     </div>
-                    <div class="row stylebtn pt-0" id="playonweb">
-                        <a href="javascript:;" onclick="onPlayWeb(this);" name="" class="store playweb">
-                            <img src="images/btn-dl.png" data-src="images/btn-play-web.png" alt="sunwin club" width="100%" />
+                    <div class="row stylebtn" id="playonweb">
+                        <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
+                            <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
                         </a>
                     </div>
+                    <div class="row linkchmb"><img style="display: inline-block;vertical-align: super;" src="images/link-chinh-hang-lazy.png" data-src="images/link-chinh-hang.png" alt=""></div>
                 </div>
             </section>
         </main>
-        <section id="seoInfo">
-            <div class="container">
-                <div class="row">
-                    <div id="info" class="col-12 d-block">
-                        <div class="content_seo">
-                            <div class="nano">
-                                <div class="nano-content">
-                                    <h1>789 Club - Game Bài Đổi Thưởng Online Uy Tín</h1>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                    <p><span>789Club là cổng game bài đổi thưởng uy tín. Đến với 789 Club người chơi sẽ được trải nghiệm không gian chơi game đổi thưởng trực tuyến với giao diện và phong cách chơi mới lạ. Ngoài ra, nhiều khuyến mãi khủng đang chờ bạn đến nhận, đăng ký tài khoản ngay hôm nay!</span></p>
-                                </div>
+        <div class="bttomses"><div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div></div>
+    </article>
+    <section id="seoInfo">
+        <div class="container">
+            <div class="row">
+                <div id="info" class="col-12 d-block">
+                    <div class="content_seo">
+                        <div class="nano">
+                            <div class="nano-content">
+                                <h1>789CLUB - GAME BÀI ĐỔI THƯỞNG UY TÍN</h1>
+                                <p><span>789club là cổng game bài đổi thưởng uy tín. Lựa chọn hoàn hảo cho những ai yêu thích game bài đổi thưởng. Tham gia ngay để tận hưởng những giây phút giải trí bùng nổ và cơ hội đổi thưởng hấp dẫn.</span></p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-        <div id="banners">
-            <div class="banners_info">
-                <div class="notis_slogan"><img src="images/title-linkchinhhang-lazy.png" data-src="images/title-linkchinhhang.png" alt=""></div>
-                <div class="notis_ttl"><img src="images/slogan-linkchinhhang-lazy.png" data-src="images/slogan-linkchinhhang.png" alt=""></div>
-                <ul class="banner-lst">
-                    <li>
-                        <div class="banner-lst-box">
-                            <div class="banner-lst-lbl">Cài đặt <a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"><img src="images/btn-vpns-lazy.png" data-src="images/btn-vpns.png" alt=""></a></div>
-                        </div>
-                        <div class="icondlapp btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"></a></div>
-                        <div class="numberlist"></div>
-                    </li>
-                    <li>
-                        <div class="banner-lst-box">
-                            <div class="banner-lst-lbl">Truy cập <a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
-                        </div>
-                        <div class="numberlist"></div>
-                    </li>
-                    <li>
-                        <div class="banner-lst-box">
-                            <div class="banner-lst-lbl">Nhận link <span>MỚI</span></div>
-                        </div>
-                        <div class="numberlist"></div>
-                    </li>
-                </ul>
-                <p class="notis_note"><span>789.club</span> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn <span class="text-unlines"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1">1.1.1.1</a></span></p>
-            </div>
         </div>
-    </article>
-    <div class="linebtm" id="linebtm"></div>
-    <footer>
-        <div class="container">
-            <div class="row pb-4 align-items-center">
-                <div class="col-12 d-lg-none col-lg-4 text-center">
-                    <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span></div>
-                </div>
-                <div class="col-6 col-lg-4 pb-lg-0 text-center">
-                    <p class="ftlbl">CHỨNG NHẬN</p>
-                    <div class="ftcn"><img src="images/chungnhan-lazy.png" data-src="images/chungnhan.png" alt=""></div>
-                </div>
-                <div class="col-12 col-lg-4 d-none d-lg-block text-center">
-                    <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span></div>
-                    <div class="ftbtnstyle"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
-                </div>
-                <div class="col-6 col-lg-4 text-center">
-                    <p class="ftlbl">THEO DÕI CHÚNG TÔI</p>
-                    <p class="ftbtn">
-                        <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club"></a>
-                        <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/789daigiaonline"></a>
-                        <a class="fticon ftchat icon-livechat" href="javascript:;"></a>
-                    </p>
-                </div>
-                <div class="col-12 d-block d-lg-none pt-4">
-                    <div class="ftbtnstyle"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
-                </div>
-            </div>
-        </div>
-        <div class="copyright">©2023 Bản Quyền Thuộc 789club</div>
-    </footer>
-    <div class="listbtn_contact">
-        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-phone icon-phone1" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"></a>
-        <a target="_blank" href="https://www.facebook.com/789daigiaonline" class="icon-phone icon-phone2" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"></a>
-        <a href="javascript:;" class="icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"></a>
-    </div>
+    </section>
     <div class="loading">
         <img src="images/loading.gif" alt="Đang tải game" width="22" height="22">
+    </div>
+    <div class="banners">
+        <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#bannergame" data-slide-to="0" class="active"></li>
+                <li data-target="#bannergame" data-slide-to="1"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="images/banner-lazy.png" data-src="images/banner2.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="banners_col"><img src="images/thumb-col-lazy.png" data-src="images/thumb-col.png" alt=""></div>
     </div>
     <div id="alertModal" class="modal fade" role="dialog">
         <div class="modal-dialog">
@@ -244,43 +163,6 @@
             </div>
         </div>
     </div>
-    <div class="notis_info catfishmb">
-        <div class="catfishmb_slogan"><img src="images/title-linkchinhhang-lazy.png" data-src="images/title-linkchinhhang.png" alt=""></div>
-        <ul class="banner-lst">
-            <li>
-                <div class="banner-lst-box">
-                    <div class="banner-lst-lbl">
-                        <div class="numberlist"></div>
-                        <div class="d-flex align-items-center">Cài đặt <div class="icondlapp btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"></a></div></div>
-                    </div>
-                    <div class="banner-lst-txt btn1111"><a href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1"><img src="images/btn-dl.png" data-src="images/btn-facevpn.png" alt=""></a></div>
-                </div>
-                
-            </li>
-            <li>
-                <div class="banner-lst-box">
-                    <div class="banner-lst-lbl">
-                        <div class="numberlist"></div>
-                        <div class="d-flex">Truy cập</div>
-                    </div>
-                    <div class="banner-lst-txt btn1111"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club"><img src="images/slogan-789-lazy.png" data-src="images/slogan-789.png" alt=""></a></div>
-                </div>
-            </li>
-            <li>
-                <div class="banner-lst-box">
-                    <div class="banner-lst-lbl">
-                        <div class="numberlist"></div>
-                        <div class="d-flex">Nhận link</div>
-                    </div>
-                    <div class="banner-lst-txt btn1111"><span>MỚI</span></div>
-                </div>
-            </li>
-        </ul>
-        <p class="notis_ttllink"><img src="images/slogan-linkchinhhang-mb-lazy.png" data-src="images/slogan-linkchinhhang-mb.png" alt=""></p>
-        <div class="notis_note"><a href="https://789.club/" target="_blank" rel="nofollow" title="789.club">789.club</a> hiện tại bị các Nhà Mạng chặn, chỉ có thể truy cập khi sử dụng phần mềm vượt chặn <p class="btn1111"><a class="text-unlines" href="https://1.1.1.1/" rel="nofollow" target="_blank" title="Cài đặt 1.1.1.1">1.1.1.1</a></p>
-        </div>
-    </div>
-    <!-- Bootstrap core JavaScript -->
     <script>
     var isCHPlay = true;
     var isAppStore = true;

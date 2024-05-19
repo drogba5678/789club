@@ -1,15 +1,26 @@
 "use strict";
-var affId = $('meta[name="affId"]').attr('content');
-var userAgent = navigator.userAgent || navigator.vendor || window.opera;
-var isIPadPro = /Macintosh/.test(userAgent) && 'ontouchend' in document;
-var session = null;
-var refresh_token = null;
-var isMobile = true;
-var autofill = false;
-
+var countClick = 1;
 $(document).ready(function() {
     lazyLoading();
-    fixCatfishBanner();
+    $(document).on('click', '.capcha_icon', function(event) {
+        event.preventDefault();
+        $(this).toggleClass('active');
+        $('.recaptcha-bg').css('background-image', 'url(/get-captcha.html?v='+countClick+')');
+        countClick++;
+    });
+    $(document).on('click', '.icondown', function(event) {
+        event.preventDefault();
+        var position = $('#seoInfo').offset().top - 50;
+        $(this).addClass('active');
+        $('body,html').animate({ scrollTop: position }, 400, 'swing');
+    });
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 50) {
+            $('.icondown').addClass('active');
+        } else {
+            $('.icondown').removeClass('active');
+        }
+    });
     var parser = new UAParser();
     parser.setUA(userAgent);
     var result = parser.getResult();
@@ -70,23 +81,18 @@ $(document).ready(function() {
     }
 
     if (/android/i.test(userAgent)) {
+        $('.linkchpc').hide();
         $('.playonweb-pc').removeClass('active');
         $('#main, #android, #playonweb').show();
         $('.tab-content #register').addClass('in active show');
-        // $('body').addClass('android_active');
         if (isApk) {
             $('#huongdan').show();
         }
-
-        $('.btn1111 a').on('click', function(e) {
-            e.preventDefault();
-            onBtn1111DownloadAndroid();
-        });
-
         return;
     }
 
     if ((/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) || isIPadPro) {
+        $('.linkchpc').hide();
         $('.playonweb-pc').removeClass('active');
         $('#main, #ios, #playonweb').show();
         $('.tab-content #register').addClass('in active show');
@@ -94,42 +100,12 @@ $(document).ready(function() {
         if (isIpa) {
             $('#huongdan').show();
         }
-
-        $('.btn1111 a').on('click', function(e) {
-            e.preventDefault();
-            onBtn1111DownloadIos();
-        });
-
         return;
     }
     $('.tab-content #register').addClass('in active show');
 
 });
 
-$(window).scroll(function(event) {
-    var offsettopFT = $('footer').offset().top;
-    var screenH = $(window).height();
-    var articleH = $('article').outerHeight();
-    var Offlinebtm = $('#linebtm').offset().top;
-    if (($(window).scrollTop() + 200 + $('#banners').outerHeight()) > Offlinebtm) {
-        $('#banners, .social-list').addClass('active');
-    } else {
-        $('#banners, .social-list').removeClass('active');
-    }
-});
-
-function fixCatfishBanner() {
-    setTimeout(function() {
-        var catfishMb = $('.catfishmb').outerHeight() - 30;
-        var screenfullH = $(window).height();
-        if ($('.catfishmb').css('display') == 'block') {
-            $('main').css('min-height', (screenfullH - catfishMb)+'px');
-            $('#seoInfo').css('padding-top', '0px');
-        } else {
-            $('main,#seoInfo').removeAttr('style');
-        }
-    }, 100);
-}
 
 var updateActions = function() {};
 var clearBGAutoFill = function() {
@@ -150,14 +126,11 @@ var clearBGAutoFill = function() {
 }
 var lazyLoading = function() {
     var $imageElements = $('body').find("[data-src]");
-
     $imageElements.each(function(index, element) {
-        // Attempt to load the images
         var url = $(element).attr('data-src') + '?v=' + v;
         var img = new Image();
         $(img).bind('load error', function() {
             $(element).attr('src', url);
-            // Add to number of images loaded and see if they are all done yet
         });
 
         img.src = url;
@@ -169,84 +142,13 @@ var onPlayWeb = function(obj) {
     if (typeof fbq !== "undefined")
         fbq('track', 'ClickPlayWeb');
 
-    // if (session == null) {
-    //   $(obj).parent().hide();
-    //   $('#main').addClass('mt-2rem');
-    //   $('.nav-tabs').addClass('tabs-active');
-    //   $('#form').addClass('choinhanh').show();
-    //   $('.adv, .dacotaikhoan, .hoac, #playonweb').hide();
-    //   $('.nav-tabs #register-tab').removeClass('show active');
-    //   $('.nav-tabs #login-tab').addClass('show active');
-    //   $('.tab-content #register').removeClass('in active show');
-    //   $('.tab-content #login').addClass('in active show');
-    //   $(".nav-tabs > li").removeClass('active');
-    //   $(".nav-tabs > li:has(> a.active)").addClass('active');
-    //   $('#username').focus();
-
-    //   return;
-    // }
-
-    window.open("https://" + conf.wg + "?token=" + session + '&' + query_string + '&refresh_token=' + refresh_token);
+    if (session != null) {
+       window.open("https://" + conf.wg + '?token=' + session + '&' + query_string + '&refresh_token=' + refresh_token); 
+    } else {
+        window.open("https://" + conf.wg + '?' + query_string + '&refresh_token=' + refresh_token);
+    }
+    
     return;
-}
-
-var onRegister = function() {
-    $.ajax({
-        url: '/register.html',
-        type: 'POST',
-        headers: {
-            'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
-        },
-        data: $('.regFrm').serialize(),
-        beforeSend: function(request) {
-            $('.loading').show();
-        },
-        dataType: 'json',
-        success: function(data, status) {
-            $('.loading').hide();
-
-            if (data.status == 200 && data.code == 0) {
-                var username = $("#usrname").val();
-                var password = $("#pwd").val();
-                session = setEncrypt($("#usrname").val(), $("#pwd").val(), 'register', data.key);
-                refresh_token = data.refresh_token;
-
-                if (typeof dataLayer !== "undefined") {
-                    dataLayer.push({ "event": "formSubmitted", "formName": "Form_Register" });
-                    dataLayer.push({ "event": "formRegister", "formName": "Form_Register" });
-                }
-
-                if (typeof _mgq !== "undefined")
-                    _mgq.push(["MgSensorInvoke", "DangKy"]);
-
-                if (typeof fbq !== "undefined")
-                    fbq('track', 'CompleteRegistration');
-
-                if ((isCHPlay && /android/i.test(userAgent)) || (isAppStore && /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) || isIPadPro) {
-                    var str = password.substr(0, password.length - 3);
-                    password = password.replace(str, str.replace(/./g, '*'));
-
-                    $('#form').hide();
-                    $('.thankform').show();
-                    $('.thankinfo_user').text('Tên đăng nhập: ' + username);
-                    $('.thankinfo_pass').text('Mật khẩu: ' + password);
-                    return;
-                } else
-                    window.location.href = "https://" + conf.wg + "?token=" + session + '&' + query_string + '&refresh_token=' + data.refresh_token;
-            }
-
-            if (data.code != 0) {
-                $('#alertModal .modal-body').html(data.message);
-                $('#alertModal').modal();
-            }
-        },
-        error: function(data, status, e) {
-
-            $('.loading').hide();
-            $('#alertModal .modal-body').html("Lỗi xảy ra trong quá trình xử lý hệ thống. Xin vui lòng thử lại!");
-            $('#alertModal').modal();
-        }
-    });
 }
 
 var showInfo = function(obj) {
@@ -270,10 +172,11 @@ var onDownloadAndroid = function() {
 
     window.location.href = "https://" + conf.dl2 + "/android.html?t=" + Date.parse(new Date);
 
-    if (isApk)
+    if (isApk){
         setTimeout(function() {
             jQuery("html, body").animate({ scrollTop: jQuery("#huongdan").offset().top }, 500);
         }, 1000);
+    }
 }
 
 var onDownloadIOS = function() {
@@ -282,16 +185,9 @@ var onDownloadIOS = function() {
 
     window.location.href = "https://" + conf.dl + "/caidat.php?t=" + Date.parse(new Date);
 
-    if (isIpa)
+    if (isIpa) {
         setTimeout(function() {
             jQuery("html, body").animate({ scrollTop: jQuery("#huongdan").offset().top }, 500);
         }, 1000);
-}
-
-var onBtn1111DownloadAndroid = function() {
-    window.location.href = "https://play.google.com/store/apps/details?id=com.cloudflare.onedotonedotonedotone";
-}
-
-var onBtn1111DownloadIos = function() {
-    window.location.href = "https://apps.apple.com/us/app/1-1-1-1-faster-internet/id1423538627";
+    }
 }

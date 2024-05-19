@@ -14,53 +14,25 @@
         </div>
     </div>
 </section>
-<div id="banners">
-    <div class="banners_info">
-        <div id="bannergs" class="carousel slide" data-ride="carousel">
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-left1.png" alt="">
-                </div>
-                <div class="carousel-item">
-                    <img class="w-100" src="images/banner-gs-lazy.png" data-src="images/banner-left2.png" alt="">
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-</article>
-<div class="linebtm" id="linebtm"></div>
-<footer>
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-12 d-lg-none col-lg-4 text-center">
-                <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
-                </div>
-                <div class="ftbtnstylemb"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
-            </div>
-            <div class="col-6 col-lg-4 pb-lg-0 text-center">
-                <p class="ftlbl">CHỨNG NHẬN</p>
-                <div class="ftcn"><img src="images/chungnhan-lazy.png" data-src="images/chungnhan.png" alt=""></div>
-            </div>
-            <div class="col-12 col-lg-4 d-none d-lg-block text-center">
-                <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
-                </div>
-                <div class="ftbtnstyle"><a class="icon-livechat" href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
-            </div>
-            <div class="col-6 col-lg-4 text-center">
-                <p class="ftlbl">THEO DÕI CHÚNG TÔI</p>
-                <p class="ftbtn">
-                    <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club"></a>
-                    <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/gamebailasvegas.789club"></a>
-                    <a class="fticon ftchat icon-livechat" href="javascript:;"></a>
-                </p>
-            </div>
-        </div>
-    </div>
-    <div class="copyright">©2024 Bản Quyền Thuộc 789club</div>
-</footer>
 <div class="loading">
     <img src="images/loading.gif" alt="Đang tải game" width="22" height="22">
+</div>
+<div class="banners">
+    <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#bannergame" data-slide-to="0" class="active"></li>
+            <li data-target="#bannergame" data-slide-to="1"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="">
+            </div>
+            <div class="carousel-item">
+                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner2.png" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="banners_col"><img src="images/thumb-col-lazy.png" data-src="images/thumb-col.png" alt=""></div>
 </div>
 <div id="alertModal" class="modal fade" role="dialog">
     <div class="modal-dialog">

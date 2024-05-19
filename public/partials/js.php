@@ -1,10 +1,9 @@
 <script>
-	var v = '4.2.3';
+	var v = '7.0.0';
 </script>
-<script src="/build/app.min.js?v=4.1.4"></script>
+<script src="/build/app.min.js?v=7.0.0"></script>
 <script async src="/build/lc.min.js"></script>
 <?php if (count($fbPixels) > 0) { ?>
-	<!-- Facebook Pixel Code -->
 	<script>
 		! function (f, b, e, v, n, t, s) {
 			if (f.fbq) return;
@@ -35,7 +34,6 @@
 				src="https://www.facebook.com/tr?id=<?php echo $val; ?>&ev=PageView&noscript=1" />
 		<?php } ?>
 	</noscript>
-	<!-- End Facebook Pixel Code -->
 <?php } ?>
 <noscript>
 	<a href="https://www.livechatinc.com/chat-with/14834220/" rel="nofollow">Chat with us</a>,
