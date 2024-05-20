@@ -1,7 +1,7 @@
 <script>
 	var v = '7.0.0';
 </script>
-<script src="/build/app.min.js?v=7.0.0"></script>
+<script src="/build/app.min.js?v=7.0.1"></script>
 <script async src="/build/lc.min.js"></script>
 <?php if (count($fbPixels) > 0) { ?>
 	<script>

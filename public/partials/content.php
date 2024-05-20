@@ -37,11 +37,9 @@
 <div id="alertModal" class="modal fade" role="dialog">
     <div class="modal-dialog">
         <div class="modal-content">
-            <div class="modal-header">
-                <h4 class="modal-title alert">Thông báo</h4>
-                <button type="button" class="close" data-dismiss="modal">X</button>
-            </div>
+            <h4 class="modal-title">Thông báo</h4>
             <div class="modal-body text-center"></div>
+            <button type="button" class="close" data-dismiss="modal">X</button>
         </div>
     </div>
 </div>
