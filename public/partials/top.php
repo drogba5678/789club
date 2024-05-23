@@ -30,7 +30,7 @@ require_once "../config/aff.php";
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <title>789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
-    <link href="/build/style.min.css?v=7.0.2" rel="stylesheet">
+    <link href="/build/style.min.css?v=7.0.3" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {
