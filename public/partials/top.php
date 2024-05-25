@@ -124,6 +124,5 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="" />
                         </a>
                     </div>
-                    <div class="row linkchpc"><img class="w-100" src="images/link-chinh-hang-lazy.png" data-src="images/link-chinh-hang.png" alt=""></div>
                 </div>
             </section>

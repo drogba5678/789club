@@ -17,7 +17,6 @@
             </a>
             <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
         </div>
-        <div class="row linkchmb"><img style="display: inline-block;vertical-align: super;" src="images/link-chinh-hang-lazy.png" data-src="images/link-chinh-hang.png" alt=""></div>
     </div>
 </section>
 </main>
