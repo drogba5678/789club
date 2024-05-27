@@ -884,11 +884,11 @@ small a {
   }
 
   header {
-    padding-top: .8rem;
+    padding-top: 1.5rem;
   }
 
   .slogan {
-    margin-bottom: .8rem;
+    margin-bottom: 1.5rem;
     margin-top: -.2rem;
   }
 
@@ -937,8 +937,8 @@ small a {
   }
 
   .playonweb-pc {
-    padding-bottom: .8rem;
-    padding-top: 1.2rem;
+    padding-bottom: 1.5rem;
+    padding-top: 2rem;
   }
 
   .icondown {
