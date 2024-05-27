@@ -827,11 +827,11 @@ small a {
   }
 
   header {
-    padding-top: 1rem;
+    padding-top: .8rem;
   }
 
   .slogan {
-    margin-bottom: 1rem;
+    margin-bottom: .8rem;
     margin-top: -.2rem;
   }
 
@@ -840,7 +840,7 @@ small a {
   }
 
   #form .nav-tabs {
-    margin-bottom: 1.2rem;
+    margin-bottom: 1rem;
   }
 
   #form .nav-tabs>li>a {
@@ -862,7 +862,12 @@ small a {
   }
 
   .form-group {
-    margin-bottom: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .error, 
+  .errors {
+    margin-bottom: -1rem;
   }
 
   .form-control {
@@ -874,11 +879,11 @@ small a {
     padding-top: 1rem;
   }
 
-/*  .playonweb-pc {
-    padding-bottom: 1.3rem;
-    padding-top: 2.2rem;
+  .playonweb-pc {
+    padding-bottom: .8rem;
+    padding-top: 1.2rem;
   }
-*/
+
   .icondown {
     width: 28px;
     height: 30px;
