@@ -824,7 +824,7 @@ small a {
   width: 100%;
   overflow: hidden;
   border-radius: 1rem;
-  border: 2px solid #78b7f2;
+  border: 2px solid #b745ff;
   margin: 0px auto;
   position: relative;
 }
@@ -1111,12 +1111,13 @@ small a {
   article {
     min-height: 89vh;
   }
+
   header {
-    padding-top: 1rem;
+    padding-top: 1.5rem;
   }
 
   .slogan {
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
   }
 
   #form {
@@ -1199,7 +1200,7 @@ small a {
   }
 
   .iframebox {
-    height: 200px !important;
+    height: 220px !important;
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {
@@ -1212,11 +1213,18 @@ small a {
 }
 
 @media (max-width:400px) {
+  header {
+    padding-top: 1.2rem;
+  }
+
+  .slogan {
+    margin-bottom: 1.2rem;
+  }
   #main {
     margin-top: .7rem;
   }
   .stylebtn {
-    padding: .5rem 0;
+    padding: .7rem 0;
   }
   .linkchmb {
     padding-top: .5rem;
