@@ -970,6 +970,10 @@ small a {
     margin-top: 7px;
   }
 
+  .iframebox {
+    height: 260px !important;
+  }
+
 }
 
 @media (max-width:1100px) {
