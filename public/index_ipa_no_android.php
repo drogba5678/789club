@@ -11,7 +11,7 @@
                 <img src="images/btn-dl.png" data-src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
             </a>
         </div>
-        <div class="linkchtext showtextsp">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span>789.WIN</span></div>
+        <div class="linkchtext showtextsp">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span><?php echo $conf['cc']; ?></span></div>
     </div>
 </section>
 </main>
