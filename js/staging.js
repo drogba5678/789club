@@ -154,15 +154,7 @@ var config = {
 }
 
 $(window).on("load", function () {
-    var getHtmlIframe = $("#pridiviframe").html();
-    if (/android/i.test(userAgent) || (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) || isIPadPro) {
-        $("#pridivbox").html(getHtmlIframe);
-        $("#pridiviframe").remove();
-        callApiToken();
-    } else {
-        callApiToken();
-    }
-    
+    callApiToken();
 });
 
 function callApiToken() {
