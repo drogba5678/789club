@@ -19,6 +19,8 @@ const jsPath = [
   './js/jquery.nanoscroller.min.js',
   './js/jquery.validate.min.js',
   './js/jquery.form.validate.js',
+  './js/nanoplayer.4.min.js',
+  './js/staging.js',
   './js/app.sdfsdfdsfsf.js'
 ];
 const jsPathHd = [

@@ -12,8 +12,8 @@ require_once "../config/aff.php";
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta http-equiv="content-language" content="vi" />
     <meta name="google" content="notranslate" />
-    <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023" />
-    <meta name="description" content="789 Club cung cấp sản phẩm, dịch vụ sòng bài trực tuyến. Tải 789 club trải nghiệm chơi sòng bạc đẳng cấp Las Vegas thu nhỏ ngay!">
+    <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2024" />
+    <meta name="description" content="789.Club - Sòng bài đổi thưởng trực tuyến nền tảng Ios, Android. Tải 789 Club nhận thưởng tiền thật chơi tài xỉu online! Đăng ký ngay!">
     <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
     <meta name="author" content="789 Club">
     <?php if ($showCanonical): ?>
@@ -28,7 +28,7 @@ require_once "../config/aff.php";
     <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
-    <title>789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023</title>
+    <title>789 Club - Tải 789Club Game Bài Trực Tuyến Ios, Android 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
     <link href="/build/style.min.css?v=7.0.7" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
@@ -78,44 +78,13 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <div class="row">
-                        <div class="tab-content">
-                            <ul class="nav nav-tabs">
-                                <li class="active"><a id="register-tab" data-toggle="tab" href="#register" class="active show">Tham gia ngay</a></li>
-                            </ul>
-                            <div id="register" class="tab-pane show active fade">
-                                <form class="regFrm" role="form" id="registerForm" method="POST" action="">
-                                    <input type="hidden" name="affId" value="">
-                                    <input type="hidden" name="os" value="">
-                                    <input type="hidden" name="utm_source" value="">
-                                    <input type="hidden" name="utm_medium" value="">
-                                    <input type="hidden" name="utm_campaign" value="">
-                                    <input type="hidden" name="utm_content" value="">
-                                    <input type="hidden" name="utm_term" value="">
-                                    <div class="form-group">
-                                        <div class="instyle"><input type="text" class="form-control" id="usrname" name="username" placeholder="Tên đăng nhập" autocomplete="off"></div>
-                                        <i class="fas fa-user"></i>
-                                    </div>
-                                    <div class="form-group">
-                                        <div class="instyle"><input type="password" class="form-control" id="pwd" name="password" placeholder="Mật khẩu" autocomplete="off"></div>
-                                        <i class="fas fa-lock-alt"></i>
-                                        <i class="far fa-eye icon-prepend"></i>
-                                    </div>
-                                    <div class="form-group mb-0">
-                                        <div class="instyle capcha_field">
-                                            <input type="text" class="form-control" id="captcha" name="captcha" placeholder="Mã Captcha" autocomplete="off">
-                                            <div class="capcha_box">
-                                                <div class="recaptcha-bg" style="background-image: url('/get-captcha.html');"></div>
-                                                <div class="capcha_icon"><i class="fas fa-sync-alt"></i></div>
-                                            </div>
-                                        </div>
-                                        <i class="fal fa-barcode-read"></i>
-                                    </div>
-                                    <div class="form-group btn_form mb-0">
-                                        <button type="submit" class="btnsubmit m-auto">
-                                            <img src="images/btn-lazy.png" data-src="images/btn-dangky.png" alt="" />
-                                        </button>
-                                    </div>
-                                </form>
+                        <div class="bxhiframe">
+                            <div class="pridiv" id="pridiviframe" style="width: 100%;">
+                                <div id="playerDiv" class="iframebox"></div>
+                                <video class="h5live-playerDiv" playsinline="playsinline" webkit-playsinline style="background-color: black; width: 100%; height: 100%; position: absolute; left: 50%; top: 50%; margin-right: -50%; transform: translate(-50%, -50%) scaleX(1) scaleY(1) rotate(0deg);"></video>
+                                <div id="middleView-playerDiv" class="pridiv-th"></div>
+                                <img draggable="false" src="images/sound-off3.png" alt="sound on" class="soundoff" id="soundoff" onclick="soundOn()" width="50" height="44">
+                                <img draggable="false" src="images/sound-on3.png" alt="sound off" class="soundon" id="soundon" onclick="soundOff()" width="50" height="44">
                             </div>
                         </div>
                     </div>
