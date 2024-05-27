@@ -1112,7 +1112,7 @@ small a {
     min-height: 89vh;
   }
   header {
-    padding-top: .5rem;
+    padding-top: 1rem;
   }
 
   .slogan {
@@ -1199,7 +1199,7 @@ small a {
   }
 
   .iframebox {
-    height: 180px !important;
+    height: 200px !important;
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {
@@ -1222,14 +1222,12 @@ small a {
     padding-top: .5rem;
   }
   .iframebox {
-    height: 220px !important;
+    height: 180px !important;
   }
 }
 
 @media (max-width:374px) {
-  .iframebox {
-    height: 190px !important;
-  }
+  
 }
 
 @media (max-width:360px) {
