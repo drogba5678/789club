@@ -983,6 +983,10 @@ small a {
     right: 2rem;
   }
 
+  .iframebox {
+    height: 255px !important;
+  }
+
 }
 
 @media (max-width:1000px) {
@@ -1194,6 +1198,10 @@ small a {
     margin-bottom: -.4rem;
   }
 
+  .iframebox {
+    height: 180px !important;
+  }
+
   #alertModal .modal-dialog .modal-content .modal-body {
     font-size: 14px;
   }
@@ -1213,9 +1221,15 @@ small a {
   .linkchmb {
     padding-top: .5rem;
   }
+  .iframebox {
+    height: 220px !important;
+  }
 }
 
 @media (max-width:374px) {
+  .iframebox {
+    height: 190px !important;
+  }
 }
 
 @media (max-width:360px) {
@@ -1225,6 +1239,9 @@ small a {
 
   .linkchtext span {
     font-size: 10px;
+  }
+  .iframebox {
+    height: 180px !important;
   }
 }
 
@@ -1338,6 +1355,10 @@ small a {
   }
   .linkchmb {
     padding-top: .5rem;
+  }
+
+  .iframebox {
+    height: 150px !important;
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {
