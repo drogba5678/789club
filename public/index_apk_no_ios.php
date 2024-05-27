@@ -16,6 +16,7 @@
                 <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
             </a>
         </div>
+        <div class="linkchtext showtextsp">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span>789.WIN</span></div>
     </div>
 </section>
 </main>

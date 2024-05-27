@@ -59,6 +59,23 @@ h3 {
   width: 100%;
 }
 
+.linkchtext {
+  color: #e0b3ff;
+  text-align: center;
+  width: 100%;
+  font-size: 13px;
+}
+
+.linkchtext span {
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.showtextsp {
+  display: none;
+}
+
 header .container,
 #form .container,
 #main .container {
@@ -81,7 +98,7 @@ main {
 }
 
 header {
-  padding-top: 1.5rem;
+  padding-top: 1rem;
 }
 
 .logo {
@@ -91,7 +108,7 @@ header {
 
 .slogan {
   width: 61%;
-  margin: -.5rem auto 2rem;
+  margin: -.5rem auto 1rem;
 }
 
 #form .tab-content {
@@ -370,8 +387,8 @@ img {
 }
 
 .playonweb-pc {
-  padding-bottom: 1.4rem;
-  padding-top: 2.5rem;
+  padding-bottom: 1rem;
+  padding-top: 1.5rem;
   display: none;
 }
 
@@ -386,8 +403,8 @@ img {
 
 .icondown {
   display: inline-block;
-  width: 37px;
-  height: 45px;
+  width: 30px;
+  height: 38px;
   animation: downAnimation .4s linear infinite;
   cursor: pointer;
 }
@@ -1004,6 +1021,22 @@ small a {
   .icondown {
     width: 28px;
     height: 30px;
+  }
+
+  .showtextpc {
+    display: none;
+  }
+
+  .showtextsp {
+    display: block;
+  }
+
+  .linkchtext {
+    font-size: 10px;
+  }
+
+  .linkchtext span {
+    font-size: 12px;
   }
 
 }

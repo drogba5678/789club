@@ -17,6 +17,7 @@
             </a>
             <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
         </div>
+        <div class="linkchtext showtextsp">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span>789.WIN</span></div>
     </div>
 </section>
 </main>

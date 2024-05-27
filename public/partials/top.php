@@ -30,7 +30,7 @@ require_once "../config/aff.php";
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <title>789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2023</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
-    <link href="/build/style.min.css?v=7.0.3" rel="stylesheet">
+    <link href="/build/style.min.css?v=7.0.4" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -124,5 +124,6 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="" />
                         </a>
                     </div>
+                    <div class="linkchtext showtextpc">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span>789.WIN</span></div>
                 </div>
             </section>
