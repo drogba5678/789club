@@ -1395,7 +1395,7 @@ small a {
   }
 
   .iframebox {
-    height: 140px !important;
+    height: 100px !important;
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {
