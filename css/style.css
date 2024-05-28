@@ -762,6 +762,7 @@ small a {
 #seoInfo #info figure img {
   max-width: 100%;
 }
+
 .modal-dialog {
   -webkit-transform: translate(0, -50%) !important;
   -o-transform: translate(0, -50%) !important;
@@ -922,7 +923,7 @@ small a {
     margin-bottom: 1rem;
   }
 
-  .error, 
+  .error,
   .errors {
     margin-bottom: -1rem;
   }
@@ -1197,7 +1198,7 @@ small a {
     width: 58%;
   }
 
-  .error, 
+  .error,
   .errors {
     font-size: 10px;
     margin-bottom: -.4rem;
@@ -1219,9 +1220,11 @@ small a {
     background-size: 100% auto;
     background-color: #120122;
   }
+
   #seoInfo {
     padding-top: 1.5rem;
   }
+
 }
 
 @media (max-width:400px) {
@@ -1232,22 +1235,26 @@ small a {
   .slogan {
     margin-bottom: 1.2rem;
   }
+
   #main {
     margin-top: .7rem;
   }
+
   .stylebtn {
     padding: .7rem 0;
   }
+
   .linkchmb {
     padding-top: .5rem;
   }
+
   .iframebox {
     height: 180px !important;
   }
+
 }
 
 @media (max-width:374px) {
-  
 }
 
 @media (max-width:360px) {
@@ -1258,9 +1265,11 @@ small a {
   .linkchtext span {
     font-size: 10px;
   }
+
   .iframebox {
     height: 180px !important;
   }
+
 }
 
 @media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:landscape) {
@@ -1272,16 +1281,20 @@ small a {
   header .container {
     max-width: 350px;
   }
+
   header {
     padding-top: 5px;
   }
+
   .logo {
     width: 20%;
   }
+
   .slogan {
     margin-bottom: .5rem;
     width: 50%;
   }
+
   #form {
     padding: 0 7px;
   }
@@ -1359,7 +1372,7 @@ small a {
     width: 58%;
   }
 
-  .error, 
+  .error,
   .errors {
     font-size: 8px;
     margin-bottom: -.4rem;
@@ -1368,9 +1381,11 @@ small a {
   #main {
     margin-top: .2rem;
   }
+
   .stylebtn {
     padding: .5rem 0;
   }
+
   .linkchmb {
     padding-top: .5rem;
   }
@@ -1386,32 +1401,38 @@ small a {
   #alertModal .modal-dialog .modal-content .modal-body {
     font-size: 14px;
   }
+
 }
+
 @media only screen and (max-height:360px) and (orientation:landscape) {
   header {
     padding-top: 0;
   }
+
   .slogan {
     margin-bottom: 2px;
   }
-  #form .container, #main .container, header .container {
-    max-width: 300px;
-  }
+
   #form .tab-content {
     padding-top: 1.1rem;
   }
+
   .form-group {
     margin-bottom: .5rem;
   }
-  .error, 
+
+  .error,
   .errors {
     margin-bottom: -.3rem;
   }
+
   .form-control,
   .form-group>i {
     height: 28px;
   }
+
   .btnsubmit {
     width: 80%;
   }
+
 }
