@@ -1435,4 +1435,25 @@ small a {
     width: 80%;
   }
 
+  .bxhiframe {
+    max-width: 200px;
+  }
+
+  .btn-store {
+    width: 49%;
+  }
+
+  .playweb,
+  .playweb-server {
+    width: 39%;
+  }
+
+  .linkchtext {
+    font-size: 8px;
+  }
+
+  .linkchtext span {
+    font-size: 10px;
+  }
+
 }
