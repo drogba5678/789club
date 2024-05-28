@@ -26,7 +26,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Montserrat", sans-serif;
-  background: url("../images/bg-left.png?v=7.0.0") bottom left no-repeat fixed, url("../images/bg.jpg?v=7.0.0") top center no-repeat fixed;
+  background: url("../images/bg-left.png?v=7.0.1") bottom left no-repeat fixed, url("../images/bg.jpg?v=7.0.1") top center no-repeat fixed;
   background-size: auto 65%, cover;
   background-color: #1f082f;
   color: #fff;
@@ -114,7 +114,7 @@ header {
 #form .tab-content {
   width: 100%;
   padding: 2.5rem 0 1.5rem 0;
-  background: url(../images/bg-form.png?v=7.0.0) top center no-repeat;
+  background: url(../images/bg-form.png?v=7.0.1) top center no-repeat;
   background-size: 100% 100%;
   margin: 0 auto;
 }
@@ -196,7 +196,7 @@ form {
 
 .form-control {
   height: 49px;
-  background: url(../images/bg-input.png?v=7.0.0) top left !important;
+  background: url(../images/bg-input.png?v=7.0.1) top left !important;
   background-size: 100% 100% !important;
   border: none !important;
   outline: none !important;
@@ -218,7 +218,7 @@ form {
   width: 52%;
   padding-left: 63px;
   padding-right: 10px;
-  background: url(../images/bg-input2.png?v=7.0.0) top left !important;
+  background: url(../images/bg-input2.png?v=7.0.1) top left !important;
   background-size: 100% 100% !important;
 }
 
@@ -995,7 +995,7 @@ small a {
 
 @media (max-width:1000px) {
   body {
-    background: url(../images/bg-mobile.jpg?v=7.0.0) top center no-repeat fixed;
+    background: url(../images/bg-mobile.jpg?v=7.0.1) top center no-repeat fixed;
     background-size: cover;
     background-color: #100120;
   }
@@ -1214,6 +1214,9 @@ small a {
 }
 
 @media (max-width:480px) {
+  #seoInfo {
+    padding-top: 1.5rem;
+  }
 }
 
 @media (max-width:400px) {
@@ -1262,7 +1265,7 @@ small a {
   #form .container,
   #main .container,
   header .container {
-    max-width: 350px;
+    max-width: 300px;
   }
   header {
     padding-top: 5px;
@@ -1338,12 +1341,12 @@ small a {
   }
 
   .btn-store {
-    width: 89%;
+    width: 69%;
   }
 
   .playweb,
   .playweb-server {
-    width: 69%;
+    width: 59%;
   }
 
   .linkchmb {
@@ -1358,13 +1361,17 @@ small a {
   }
 
   #main {
-    margin-top: .7rem;
+    margin-top: .2rem;
   }
   .stylebtn {
     padding: .5rem 0;
   }
   .linkchmb {
     padding-top: .5rem;
+  }
+
+  .bxhiframe {
+    max-width: 300px;
   }
 
   .iframebox {
