@@ -13,7 +13,7 @@ require_once "../config/aff.php";
     <meta http-equiv="content-language" content="vi" />
     <meta name="google" content="notranslate" />
     <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2024" />
-    <meta name="description" content="789.Club - Sòng bài đổi thưởng trực tuyến nền tảng Ios, Android. Tải 789 Club nhận thưởng tiền thật chơi tài xỉu online! Đăng ký ngay!">
+    <meta name="description" content="789 Club - Cổng game bài đổi thưởng đa dạng thể loại game và thú vị. Tải tài xỉu 789Club IOS, Android, Apk du nhập thế giới game đổi thưởng sôi động nhất Việt Nam!">
     <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
     <meta name="author" content="789 Club">
     <?php if ($showCanonical): ?>
