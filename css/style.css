@@ -834,14 +834,14 @@ small a {
   border: none;
   width: 100% !important;
   outline: none;
-  background: url(../images/bgiframes.jpg?v=4.1.1) top center no-repeat;
+  background: url(../images/bgiframes.jpg?v=7.0.4) top center no-repeat;
   background-size: cover;
   overflow: hidden;
   height: 326px !important;
 }
 
 .stagingiframe .iframebox {
-  background: url(../images/bgiframes.jpg?v=4.1.1) center no-repeat;
+  background: url(../images/bgiframes.jpg?v=7.0.4) center no-repeat;
   background-size: cover;
 }
 
@@ -852,7 +852,7 @@ small a {
 }
 
 .pridiv-th {
-  background: url(../images/bgiframes.jpg?v=4.1.1) top center no-repeat;
+  background: url(../images/bgiframes.jpg?v=7.0.4) top center no-repeat;
   background-size: cover;
   position: absolute;
   top: 0;
@@ -867,7 +867,7 @@ small a {
 }
 
 .stagingiframe .pridiv-th {
-  background: url(../images/bgiframes.jpg?v=4.1.1) center no-repeat;
+  background: url(../images/bgiframes.jpg?v=7.0.4) center no-repeat;
   background-size: cover;
 }
 
@@ -877,17 +877,162 @@ small a {
   height: 72px;
 }
 
+footer {
+  background: #1e0329;
+  padding: 2rem 0 10px;
+  line-height: 1.6;
+  font-size: 14px;
+  position: relative;
+  z-index: 100;
+}
+
+footer .container {
+  max-width: 1100px;
+}
+
+.ftcn {
+  display: block;
+  width: 40%;
+  margin: 0px auto;
+}
+
+.ftdes,
+.logoft {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.logoft {
+  width: 30%;
+  height: auto;
+  margin: 0px auto;
+}
+
+.ftbtnstyle {
+  text-align: center;
+  padding-top: 0;
+}
+
+footer .ftbtnstyle a {
+  display: block !important;
+  background: linear-gradient(to bottom, rgba(114, 190, 255, 1) 0%, rgba(182, 220, 255, 1) 50%, rgba(99, 163, 255, 1) 100%);
+  color: #000;
+  text-transform: uppercase;
+  text-align: center;
+  border-radius: 30px;
+  border: 2px solid #4eadfe;
+  padding: 10px;
+  width: 100%;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0 auto;
+  text-decoration: none;
+  max-width: 300px;
+  height: auto;
+  text-shadow: 1px 1px 0 #c7e3ff, 1px -1px 0 #c7e3ff, -1px 1px 0 #c7e3ff, -1px -1px 0 #c7e3ff, 1px 0px 0 #c7e3ff, 0px 1px 0 #c7e3ff, -1px 0px 0 #c7e3ff, 0px -1px 0 #c7e3ff;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #5d2f7c;
+  padding-top: 10px;
+  margin-top: 1rem;
+}
+
+footer p {
+  margin-bottom: 0;
+  line-height: 1.1;
+}
+
+footer p a,
+footer p span {
+  color: #ffe9a4;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+footer p a:hover {
+  color: #ffe9a4;
+}
+
+footer p span {
+  margin: 0 1%;
+}
+
+.ftlbl {
+  text-transform: uppercase;
+  font-size: 16px;
+  padding-bottom: 0.8rem;
+  color: #e0b3ff;
+  font-weight: 700;
+}
+
+.ftbtnstylemb {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.ftbtnstylemb a {
+  color: #e0b3ff;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.ftbtn {
+  padding-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.text-unlines {
+  text-decoration: underline;
+}
+
+.ftbtn .fticon {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-top: 0 !important;
+  position: unset;
+  margin: 0 1%;
+  text-decoration: none;
+}
+
+.ftbtn .ftchat {
+  background-image: url(../images/icon-chat.png?v=7.0.4);
+}
+
+.ftbtn .ftfb {
+  background-image: url(../images/icon-fb.png?v=7.0.4);
+}
+
+.ftbtn .fttele {
+  background-image: url(../images/icon-tele.png?v=7.0.4);
+}
+
 @media (min-height:890px) {
   header {
     padding-top: 2%;
   }
+
   .slogan {
     margin-bottom: 7%;
   }
+
   .playonweb-pc {
     padding-bottom: 6%;
     padding-top: 9%;
   }
+
 }
 
 @media (max-height:780px) {
@@ -1123,6 +1268,24 @@ small a {
     font-size: 12px;
   }
 
+  .logoft {
+    justify-content: center;
+    margin: 0 auto;
+    width: 30%;
+  }
+
+  .linebtm {
+    padding: 2rem 0;
+  }
+
+  .ftlbl {
+    font-size: 15px;
+  }
+
+  .ftcn {
+    width: 60%;
+  }
+
 }
 
 @media (max-width:640px) {
@@ -1219,6 +1382,19 @@ small a {
 
   .iframebox {
     height: 220px !important;
+  }
+
+  footer {
+    padding: 1rem 0;
+    font-size: 11px;
+  }
+
+  .ftlbl {
+    font-size: 13px;
+  }
+
+  .ftcn {
+    width: 80%;
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {

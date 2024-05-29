@@ -102,10 +102,10 @@ $(document).ready(function() {
         }
         return;
     }
+
     $('.tab-content #register').addClass('in active show');
 
 });
-
 
 var updateActions = function() {};
 var clearBGAutoFill = function() {
@@ -124,6 +124,7 @@ var clearBGAutoFill = function() {
         setTimeout(clearBGAutoFill, 50);
     }
 }
+
 var lazyLoading = function() {
     var $imageElements = $('body').find("[data-src]");
     $imageElements.each(function(index, element) {
