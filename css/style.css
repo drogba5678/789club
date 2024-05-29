@@ -877,6 +877,19 @@ small a {
   height: 72px;
 }
 
+@media (max-height:900px) {
+  header {
+    padding-top: 2%;
+  }
+  .slogan {
+    margin-bottom: 7%;
+  }
+  .playonweb-pc {
+    padding-bottom: 6%;
+    padding-top: 9%;
+  }
+}
+
 @media (max-height:780px) {
   #form .container,
   #main .container,
