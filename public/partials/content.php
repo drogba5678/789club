@@ -13,7 +13,7 @@
                             <h2><span style="font-weight: 400;">ĐA DẠNG GAME BÀI ĐỔI THƯỞNG</span></h2>
                             <p><span style="font-weight: 400;">789club - Kho tàng trò chơi đổi thưởng phong phú, đa dạng, từ game bài đến xí ngầu, xóc đĩa hấp dẫn, mang đến trải nghiệm giải trí tuyệt vời cho mọi game thủ.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789-club-game-bai-doi-thuong.png" alt="789 club game bài đổi thưởng">
+                                <img src="images/seo/789club-voi-da-dang-gam-doi-thuong.png" alt="789club với đa dạng game đổi thưởng">
                             </figure>
                             <h2><span style="font-weight: 400;">Giao diện thân thiện và dễ sử dụng</span></h2>
                             <p><span style="font-weight: 400;">789club được thiết kế với giao diện đẹp mắt, thân thiện và dễ sử dụng. Ngay từ khi truy cập vào trang web, bạn sẽ dễ dàng điều hướng và tìm thấy những trò chơi mà bạn quan tâm.</span></p>
@@ -22,7 +22,7 @@
                             <p><span style="font-weight: 400;">789club cam kết đảm bảo tính bảo mật và an toàn cho người chơi. Tất cả thông tin cá nhân và giao dịch của bạn đều được bảo vệ một cách tuyệt đối.</span></p>
                             <p><span style="font-weight: 400;">Hệ thống bảo mật tiên tiến và các biện pháp bảo toàn thông tin nghiêm ngặt được áp dụng để đảm bảo rằng thông tin của bạn không bị rò rỉ hoặc đánh cắp.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789club-uy-tin-va-chat-luong.png" alt="789club uy tín và chất lượng">
+                                <img src="images/seo/789club-luon-uy-tin-minh-bach.png" alt="789 club luôn uy tín minh bạch">
                             </figure>
                             <h2><span style="font-weight: 400;">Hỗ trợ khách hàng 24/7</span></h2>
                             <p><span style="font-weight: 400;">789club cung cấp dịch vụ hỗ trợ khách hàng 24/7, giúp bạn giải đáp mọi thắc mắc và giải quyết các vấn đề kỹ thuật một cách nhanh chóng.</span>
