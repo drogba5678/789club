@@ -877,7 +877,7 @@ small a {
   height: 72px;
 }
 
-@media (max-height:900px) {
+@media (min-height:890px) {
   header {
     padding-top: 2%;
   }
