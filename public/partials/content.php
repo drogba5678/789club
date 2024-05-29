@@ -47,10 +47,10 @@
         </ol>
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="">
+                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="Tài xỉu 789club">
             </div>
             <div class="carousel-item">
-                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner2.png" alt="">
+                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner2.png" alt="Xóc đĩa 789club">
             </div>
         </div>
     </div>

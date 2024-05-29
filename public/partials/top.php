@@ -90,7 +90,7 @@ require_once "../config/aff.php";
                     </div>
                     <div class="row playonweb-pc active">
                         <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
-                            <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="" />
+                            <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
                         </a>
                     </div>
                     <div class="linkchtext showtextpc">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span><?php echo $conf['cc']; ?></span></div>
