@@ -8,7 +8,7 @@
                             <h1>789CLUB - GAME BÀI ĐỔI THƯỞNG UY TÍN</h1>
                             <p><span style="font-weight: 400;">789club - Nơi bạn có thể thỏa sức đam mê với các trò chơi bài đổi thưởng hấp dẫn và đa dạng nhất. Với hệ thống game bài phong phú, tính năng độc đáo cùng đội ngũ CSKH chuyên nghiệp, nhiệt tình, 789club cam kết mang đến cho bạn những trải nghiệm giải trí tuyệt vời và an toàn nhất.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/game-bai-789club.png" alt="game bài 789club">
+                                <img src="images/seo/game-bai-789club.png?v=1" alt="game bài 789club">
                             </figure>
                             <h2><span style="font-weight: 400;">ĐA DẠNG GAME BÀI ĐỔI THƯỞNG</span></h2>
                             <p><span style="font-weight: 400;">789club - Kho tàng trò chơi đổi thưởng phong phú, đa dạng, từ game bài đến xí ngầu, xóc đĩa hấp dẫn, mang đến trải nghiệm giải trí tuyệt vời cho mọi game thủ.</span></p>
