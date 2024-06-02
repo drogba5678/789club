@@ -30,7 +30,7 @@ require_once "../config/aff.php";
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <title>789 Club - Tải 789Club Game Bài Trực Tuyến Ios, Android 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
-    <link href="/build/style.min.css?v=7.2.5" rel="stylesheet">
+    <link href="/build/style.min.css?v=7.2.6" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -93,6 +93,6 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
                         </a>
                     </div>
-                    <div class="linkchtext showtextpc">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span><?php echo $conf['cc']; ?></span></div>
+                    <div class="linkchtext showtextpc">Vui lòng truy cập <span>789.club</span> để nhận Link chính hãng.<br/><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Truy cập <a href="https://789.club/">789.club</a> để kiểm tra.</div>
                 </div>
             </section>

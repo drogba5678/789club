@@ -11,7 +11,7 @@
                 <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
             </a>
         </div>
-        <div class="linkchtext showtextsp">Hiện nay có rất nhiều Trang Giả Mạo thương hiệu <span>789.CLUB</span><br/>Mong Quý khách tự trang bị kiến thức để phòng chống<br/>Tên miền mới nhất <span><?php echo $conf['cc']; ?></span></div>
+        <div class="linkchtext showtextsp">Vui lòng truy cập <span>789.club</span> để nhận Link chính hãng.<br/><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Truy cập <a href="https://789.club/">789.club</a> để kiểm tra.</div>
     </div>
 </section>
 </main>

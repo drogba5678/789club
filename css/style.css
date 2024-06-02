@@ -66,10 +66,15 @@ h3 {
   font-size: 13px;
 }
 
-.linkchtext span {
+.linkchtext span,
+.linkchtext a {
   text-transform: uppercase;
   font-size: 14px;
   font-weight: 700;
+}
+
+.linkchtext a {
+  text-decoration: none;
 }
 
 .showtextsp {
@@ -1264,7 +1269,8 @@ footer p span {
     font-size: 10px;
   }
 
-  .linkchtext span {
+  .linkchtext span,
+  .linkchtext a {
     font-size: 12px;
   }
 
@@ -1451,7 +1457,8 @@ footer p span {
     font-size: 9px;
   }
 
-  .linkchtext span {
+  .linkchtext span,
+  .linkchtext a {
     font-size: 10px;
   }
 
@@ -1641,7 +1648,8 @@ footer p span {
     font-size: 8px;
   }
 
-  .linkchtext span {
+  .linkchtext span,
+  .linkchtext a {
     font-size: 10px;
   }
 
