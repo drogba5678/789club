@@ -11,7 +11,6 @@
                 <img src="images/btn-dl.png" data-src="images/btn-appstore.png" alt="tải 789 club Ios" width="100%" />
             </a>
         </div>
-        
     </div>
 </section>
 </main>

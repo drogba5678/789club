@@ -17,7 +17,6 @@
             </a>
             <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
         </div>
-        
     </div>
 </section>
 </main>

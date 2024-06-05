@@ -16,7 +16,6 @@
                 <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
             </a>
         </div>
-        
     </div>
 </section>
 </main>
