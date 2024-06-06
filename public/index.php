@@ -30,6 +30,4 @@
     var isIpa = false;
 </script>
 <?php include ("partials/js.php"); ?>
-</body>
-
-</html>
+</body></html>
