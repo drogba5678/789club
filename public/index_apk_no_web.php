@@ -17,6 +17,7 @@
             </a>
             <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
         </div>
+        <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
     </div>
 </section>
 </main>

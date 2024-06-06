@@ -93,5 +93,6 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
                         </a>
                     </div>
+                    <div class="linkchtext showtextpc"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
                 </div>
             </section>
