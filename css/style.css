@@ -64,6 +64,7 @@ h3 {
   text-align: center;
   width: 100%;
   font-size: 13px;
+  margin-bottom: 1.5rem;
 }
 
 .linkchtext span,
@@ -1034,6 +1035,10 @@ footer p span {
     margin-bottom: 7%;
   }
 
+  .linkchtext {
+    margin-bottom: 7%;
+  }
+
   .playonweb-pc {
     padding-bottom: 6%;
     padding-top: 9%;
@@ -1432,6 +1437,10 @@ footer p span {
     margin-bottom: 1.2rem;
   }
 
+  .linkchtext {
+    margin-bottom: 1.2rem;
+  }
+
   #main {
     margin-top: .7rem;
   }
@@ -1490,6 +1499,10 @@ footer p span {
   .slogan {
     margin-bottom: .5rem;
     width: 50%;
+  }
+
+  .linkchtext {
+    margin-bottom: .5rem;
   }
 
   #form {
@@ -1607,6 +1620,10 @@ footer p span {
   }
 
   .slogan {
+    margin-bottom: 2px;
+  }
+
+  .linkchtext {
     margin-bottom: 2px;
   }
 
