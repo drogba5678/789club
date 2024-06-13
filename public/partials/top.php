@@ -77,8 +77,8 @@ require_once "../config/aff.php";
             </header>
             <section id="form">
                 <div class="container">
-                    <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
-                    <div class="linkchtext showtextpc"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
+                    <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
+                    <div class="linkchtext showtextpc"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
                     <div class="row">
                         <div class="bxhiframe">
                             <div class="pridiv" id="pridiviframe" style="width: 100%;">
