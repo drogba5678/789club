@@ -78,6 +78,7 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
+                    <div class="linkchtext showtextpc"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
                     <div class="row">
                         <div class="bxhiframe">
                             <div class="pridiv" id="pridiviframe" style="width: 100%;">
@@ -94,6 +95,5 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
                         </a>
                     </div>
-                    <div class="linkchtext showtextpc"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
                 </div>
             </section>
