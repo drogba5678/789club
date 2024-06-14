@@ -93,7 +93,7 @@ require_once "../config/aff.php";
                         miền Chính Hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a><br />Cảm
                         ơn Quý Khách.</div>
                     <div class="linkchtext showtextpc"><a
-                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a>là tên miền mới nhất của
+                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> là tên miền mới nhất của
                         <span class="font-weight-normal">789CLUB</span><br />Quý khách truy cập tên miền Chính Hãng
                         <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a><br />Cảm ơn Quý Khách.
                     </div>
