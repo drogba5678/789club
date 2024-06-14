@@ -8,12 +8,14 @@ require_once "../config/aff.php";
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=1, user-scalable=no">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=1, user-scalable=no">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta http-equiv="content-language" content="vi" />
     <meta name="google" content="notranslate" />
     <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2024" />
-    <meta name="description" content="789 Club - Cổng game bài đổi thưởng đa dạng thể loại game và thú vị. Tải tài xỉu 789Club IOS, Android, Apk du nhập thế giới game đổi thưởng sôi động nhất Việt Nam!">
+    <meta name="description"
+        content="789 Club - Cổng game bài đổi thưởng đa dạng thể loại game và thú vị. Tải tài xỉu 789Club IOS, Android, Apk du nhập thế giới game đổi thưởng sôi động nhất Việt Nam!">
     <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
     <meta name="author" content="789 Club">
     <?php if ($showCanonical): ?>
@@ -29,7 +31,8 @@ require_once "../config/aff.php";
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <title>789 Club - Tải 789Club Game Bài Trực Tuyến Ios, Android 2024</title>
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet"
+        type="text/css">
     <link href="/build/style.min.css?v=7.2.8" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
@@ -51,11 +54,17 @@ require_once "../config/aff.php";
 </head>
 
 <body id="page-top">
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
-        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social.png" data-src="images/icon-tele.png" alt=""></a>
-        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png" data-src="images/icon-fb.png" alt=""></a>
-        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.png" alt=""></a>
+        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
+            aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
+                src="images/icon-social.png" data-src="images/icon-tele.png" alt=""></a>
+        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
+            aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png"
+                data-src="images/icon-fb.png" alt=""></a>
+        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club"
+            title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.png" alt=""></a>
     </div>
     <article>
         <main>
@@ -70,23 +79,35 @@ require_once "../config/aff.php";
                     </div>
                     <div class="row">
                         <div class="col-12">
-                            <div class="slogan"><img src="images/slogan-lazy.png" data-src="images/slogan.png" alt=""></div>
+                            <div class="slogan"><img src="images/slogan-lazy.png" data-src="images/slogan.png" alt="">
+                            </div>
                         </div>
                     </div>
                 </div>
             </header>
             <section id="form">
                 <div class="container">
-                    <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span class="font-weight-normal">789CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
-                    <div class="linkchtext showtextpc"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span class="font-weight-normal">789CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div>
+                    <div class="linkchtext showtextsp"><a
+                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> là tên
+                        miền mới nhất của <span class="font-weight-normal">789CLUB</span><br />Quý khách truy cập tên
+                        miền Chính Hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a><br />Cảm
+                        ơn Quý Khách.</div>
+                    <div class="linkchtext showtextpc"><a
+                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a>là tên miền mới nhất của
+                        <span class="font-weight-normal">789CLUB</span><br />Quý khách truy cập tên miền Chính Hãng
+                        <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a><br />Cảm ơn Quý Khách.
+                    </div>
                     <div class="row">
                         <div class="bxhiframe">
                             <div class="pridiv" id="pridiviframe" style="width: 100%;">
                                 <div id="playerDiv" class="iframebox"></div>
-                                <video class="h5live-playerDiv" playsinline="playsinline" webkit-playsinline style="background-color: black; width: 100%; height: 100%; position: absolute; left: 50%; top: 50%; margin-right: -50%; transform: translate(-50%, -50%) scaleX(1) scaleY(1) rotate(0deg);"></video>
+                                <video class="h5live-playerDiv" playsinline="playsinline" webkit-playsinline
+                                    style="background-color: black; width: 100%; height: 100%; position: absolute; left: 50%; top: 50%; margin-right: -50%; transform: translate(-50%, -50%) scaleX(1) scaleY(1) rotate(0deg);"></video>
                                 <div id="middleView-playerDiv" class="pridiv-th"></div>
-                                <img draggable="false" src="images/sound-off3.png" alt="sound on" class="soundoff" id="soundoff" onclick="soundOn()" width="50" height="44">
-                                <img draggable="false" src="images/sound-on3.png" alt="sound off" class="soundon" id="soundon" onclick="soundOff()" width="50" height="44">
+                                <img draggable="false" src="images/sound-off3.png" alt="sound on" class="soundoff"
+                                    id="soundoff" onclick="soundOn()" width="50" height="44">
+                                <img draggable="false" src="images/sound-on3.png" alt="sound off" class="soundon"
+                                    id="soundon" onclick="soundOff()" width="50" height="44">
                             </div>
                         </div>
                     </div>
