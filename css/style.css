@@ -64,14 +64,14 @@ h3 {
   color: #e0b3ff;
   text-align: center;
   width: 100%;
-  font-size: 13px;
+  font-size: 16px;
   margin-bottom: 1.5rem;
 }
 
 .linkchtext span,
 .linkchtext a {
   text-transform: uppercase;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -1305,12 +1305,12 @@ footer p span {
   }
 
   .linkchtext {
-    font-size: 10px;
+    font-size: 13px;
   }
 
   .linkchtext span,
   .linkchtext a {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .logoft {
