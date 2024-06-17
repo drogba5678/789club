@@ -88,12 +88,12 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <div class="linkchtext showtextsp"><a
-                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> ngắn gọn, dễ nhớ<br />
-                            Quý khách truy cập tên miền chính hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a>
+                            href="https://789.club/"><span><?php echo $conf['cc']; ?></span></a> ngắn gọn, dễ nhớ<br />
+                            Quý khách truy cập tên miền chính hãng <a href="https://789.club/"><span><?php echo $conf['cc']; ?></span></a>
                     </div>
                     <div class="linkchtext showtextpc"><a
-                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> ngắn gọn, dễ nhớ<br />
-                            Quý khách truy cập tên miền chính hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a>
+                            href="https://789.club/"><span><?php echo $conf['cc']; ?></span></a> ngắn gọn, dễ nhớ<br />
+                            Quý khách truy cập tên miền chính hãng <a href="https://789.club/"><span><?php echo $conf['cc']; ?></span></a>
                     </div>
                     <div class="row">
                         <div class="bxhiframe">
