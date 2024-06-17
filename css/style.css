@@ -61,23 +61,23 @@ h3 {
 }
 
 .linkchtext {
-  color: #e0b3ff;
+  color: #fff;
   text-align: center;
   width: 100%;
-  font-size: 16px;
+  font-size: 18px;
   margin-bottom: 1.5rem;
 }
 
 .linkchtext span,
 .linkchtext a {
   text-transform: uppercase;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
 }
 
 .linkchtext a {
   text-decoration: none;
-  color: #e0b3ff;
+  color: #fff;
 }
 
 .showtextsp {
@@ -110,12 +110,12 @@ header {
 }
 
 .logo {
-  width: 26%;
+  width: 23%;
   margin: 0 auto;
 }
 
 .slogan {
-  width: 61%;
+  width: 50%;
   margin: -0.5rem auto 1.5rem;
 }
 
@@ -1068,11 +1068,11 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 7%;
+    margin-bottom: 4%;
   }
 
   .linkchtext {
-    margin-bottom: 7%;
+    margin-bottom: 4%;
   }
 
   .playonweb-pc {

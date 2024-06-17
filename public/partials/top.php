@@ -111,7 +111,7 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
                         </a>
                     </div>
-                    <div class="linkchtext showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
-                    Quý khách truy cập tên miền <a href="https://789.club/"><span>789.CLUB</span></a><br/>Cảm ơn Quý Khách.</div> 
+                    <div class="linkchtext linkchtext-ft showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
+                    Quý khách truy cập tên miền <a href="https://789.club/"><span>789.CLUB</span></a></div> 
                 </div>
             </section>
