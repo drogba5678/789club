@@ -75,6 +75,15 @@ h3 {
   font-weight: 700;
 }
 
+.linkchtext.linkchtext-ft{
+  font-size: 14px;
+}
+
+.linkchtext.linkchtext-ft span,
+.linkchtext.linkchtext-ft a {
+  font-size: 16px;
+}
+
 .linkchtext a {
   text-decoration: none;
   color: #fff;
@@ -1311,6 +1320,15 @@ footer p span {
   .linkchtext span,
   .linkchtext a {
     font-size: 14px;
+  }
+
+  .linkchtext.linkchtext-ft{
+    font-size: 11px;
+  }
+  
+  .linkchtext.linkchtext-ft span,
+  .linkchtext.linkchtext-ft a {
+    font-size: 12px;
   }
 
   .logoft {
