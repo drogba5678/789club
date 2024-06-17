@@ -33,7 +33,7 @@ require_once "../config/aff.php";
     <title>789 Club - Tải 789Club Game Bài Trực Tuyến Ios, Android 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet"
         type="text/css">
-    <link href="/build/style.min.css?v=7.2.14" rel="stylesheet">
+    <link href="/build/style.min.css?v=7.2.15" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -88,12 +88,9 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <div class="linkchtext showtextsp"><a
-                            href="https://789.club/"><span>789.CLUB</span></a> ngắn gọn, dễ nhớ<br />
-                            Quý khách truy cập tên miền chính hãng <a href="https://789.club/"><span>789.CLUB</span></a>
+                            href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
                     </div>
-                    <div class="linkchtext showtextpc"><a
-                            href="https://789.club/"><span>789.CLUB</span></a> ngắn gọn, dễ nhớ<br />
-                            Quý khách truy cập tên miền chính hãng <a href="https://789.club/"><span>789.CLUB</span></a>
+                    <div class="linkchtext showtextpc"><a href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="row">
                         <div class="bxhiframe">
@@ -114,5 +111,7 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
                         </a>
                     </div>
+                    <div class="linkchtext showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
+                    Quý khách truy cập tên miền <a href="https://789.club/"><span>789.CLUB</span></a><br/>Cảm ơn Quý Khách.</div> 
                 </div>
             </section>
