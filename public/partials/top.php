@@ -88,14 +88,12 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <div class="linkchtext showtextsp"><a
-                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> là tên
-                        miền mới nhất của <span class="font-weight-normal">789CLUB</span><br />Quý khách truy cập tên
-                        miền Chính Hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a><br />Cảm
-                        ơn Quý Khách.</div>
+                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> ngắn gọn, dễ nhớ<br />
+                            Quý khách truy cập tên miền chính hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a>
+                    </div>
                     <div class="linkchtext showtextpc"><a
-                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> là tên miền mới nhất của
-                        <span class="font-weight-normal">789CLUB</span><br />Quý khách truy cập tên miền Chính Hãng
-                        <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a><br />Cảm ơn Quý Khách.
+                            href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a> ngắn gọn, dễ nhớ<br />
+                            Quý khách truy cập tên miền chính hãng <a href="https://789.win/"><span><?php echo $conf['cc']; ?></span></a>
                     </div>
                     <div class="row">
                         <div class="bxhiframe">
