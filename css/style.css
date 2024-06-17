@@ -76,12 +76,12 @@ h3 {
 }
 
 .linkchtext.linkchtext-ft{
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .linkchtext.linkchtext-ft span,
 .linkchtext.linkchtext-ft a {
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .linkchtext a {
@@ -1077,7 +1077,7 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 4%;
+    margin-bottom: 2%;
   }
 
   .linkchtext {
@@ -1323,12 +1323,12 @@ footer p span {
   }
 
   .linkchtext.linkchtext-ft{
-    font-size: 11px;
+    font-size: 12px;
   }
   
   .linkchtext.linkchtext-ft span,
   .linkchtext.linkchtext-ft a {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .logoft {
@@ -1360,7 +1360,7 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
   }
 
   #form {
@@ -1482,7 +1482,7 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 1.2rem;
+    margin-bottom: 0.5rem;
   }
 
   .linkchtext {
@@ -1517,6 +1517,15 @@ footer p span {
   .linkchtext span,
   .linkchtext a {
     font-size: 10px;
+  }
+
+  .linkchtext.linkchtext-ft{
+    font-size: 8px;
+  }
+  
+  .linkchtext.linkchtext-ft span,
+  .linkchtext.linkchtext-ft a {
+    font-size: 9px;
   }
 
   .iframebox {
