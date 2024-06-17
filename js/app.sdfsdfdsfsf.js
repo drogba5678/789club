@@ -81,7 +81,6 @@ $(document).ready(function() {
     }
 
     if (/android/i.test(userAgent)) {
-        $('.linkchpc, .showtextpc').hide();
         $('.playonweb-pc').removeClass('active');
         $('#main, #android, #playonweb').show();
         $('.tab-content #register').addClass('in active show');
@@ -92,7 +91,6 @@ $(document).ready(function() {
     }
 
     if ((/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) || isIPadPro) {
-        $('.linkchpc, .showtextpc').hide();
         $('.playonweb-pc').removeClass('active');
         $('#main, #ios, #playonweb').show();
         $('.tab-content #register').addClass('in active show');

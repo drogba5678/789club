@@ -33,7 +33,7 @@ require_once "../config/aff.php";
     <title>789 Club - Tải 789Club Game Bài Trực Tuyến Ios, Android 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet"
         type="text/css">
-    <link href="/build/style.min.css?v=7.2.18" rel="stylesheet">
+    <link href="/build/style.min.css?v=7.2.19" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -90,7 +90,8 @@ require_once "../config/aff.php";
                     <div class="linkchtext showtextsp"><a
                             href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
                     </div>
-                    <div class="linkchtext showtextpc"><a href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
+                    <div class="linkchtext showtextpc"><a 
+                            href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="row">
                         <div class="bxhiframe">
