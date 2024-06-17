@@ -27,7 +27,7 @@ body {
   padding: 0;
   font-family: "Montserrat", sans-serif;
   background: url("../images/bg-left.png?v=7.0.4") bottom left no-repeat fixed,
-    url("../images/bg.jpg?v=7.0.4") top center no-repeat fixed;
+    url("../images/bg.png?v=7.0.4") top center no-repeat fixed;
   background-size: auto 58%, 100% auto;
   background-color: #1e0329;
   color: #fff;
@@ -1207,7 +1207,7 @@ footer p span {
 
 @media (max-width: 1000px) {
   body {
-    background: url(../images/bg-mobile.jpg?v=7.0.4) top center no-repeat fixed;
+    background: url(../images/bg-mobile.png?v=7.0.4) top center no-repeat fixed;
     background-size: cover;
     background-color: #100120;
   }
@@ -1466,7 +1466,7 @@ footer p span {
 
 @media (max-width: 480px) {
   body {
-    background: url(../images/bg-mobile.jpg?v=7.0.4) top center no-repeat;
+    background: url(../images/bg-mobile.png?v=7.0.4) top center no-repeat;
     background-size: 100% auto;
     background-color: #120122;
   }
