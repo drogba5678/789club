@@ -113,6 +113,6 @@ require_once "../config/aff.php";
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
-                    Quý khách truy cập tên miền <a href="https://789.club/"><span>789.CLUB</span></a></div> 
+                    Quý khách truy cập đúng tên miền <a href="https://789.club/"><span>789.CLUB</span></a></div> 
                 </div>
             </section>
