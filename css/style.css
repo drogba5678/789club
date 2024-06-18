@@ -85,7 +85,7 @@ h3 {
 }
 
 .linkchtext a {
-  text-decoration: uppercase;
+  text-decoration: underline;
   color: #fff;
 }
 
