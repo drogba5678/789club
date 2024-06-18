@@ -16,9 +16,10 @@
                 <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
             </a>
         </div> 
-        <!-- <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div> -->
         <div class="linkchtext linkchtext-ft showtextsp">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
         Quý khách truy cập đúng tên miền <a href="https://789.club/"><span>789.CLUB</span></a></div> 
+        <!-- <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div> -->
+
     </div>
 </section>
 </main>
