@@ -46,7 +46,7 @@
             </div>
             <div class="col-6 col-lg-4 pb-lg-0 text-center">
                 <p class="ftlbl">CHỨNG NHẬN</p>
-                <div class="ftcn"><img src="images/chungnhan-lazy.png" data-src="images/chungnhan.png" alt=""></div>
+                <div class="ftcn"><a target="_blank" href="https://www.dmca.com/r/g958dy2"><img src="images/chungnhan-lazy.png" data-src="images/chungnhan.png" alt=""></a></div>
             </div>
             <div class="col-12 col-lg-4 d-none d-lg-block text-center">
                 <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
