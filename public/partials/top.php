@@ -13,7 +13,7 @@ require_once "../config/aff.php";
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta http-equiv="content-language" content="vi" />
     <meta name="google" content="notranslate" />
-    <meta name="title" content="789 Club - Tải Game Bài Đổi Thưởng 789 Cho Ios, Android 2024" />
+    <meta name="title" content="789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024" />
     <meta name="description"
         content="789 Club - Cổng game bài đổi thưởng đa dạng thể loại game và thú vị. Tải tài xỉu 789Club IOS, Android, Apk du nhập thế giới game đổi thưởng sôi động nhất Việt Nam!">
     <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
@@ -30,7 +30,8 @@ require_once "../config/aff.php";
     <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
-    <title>789 Club - Tải 789Club Game Bài Trực Tuyến Ios, Android 2024</title>
+    <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
+    <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet"
         type="text/css">
     <link href="/build/style.min.css?v=7.2.25" rel="stylesheet">
