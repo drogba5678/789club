@@ -21,7 +21,6 @@
        <!-- <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div> -->
        
     </div>
-    <div></div>
 </section>
 </main>
     <div class="bttomses"><div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div></div>
