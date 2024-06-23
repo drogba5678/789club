@@ -1,8 +1,8 @@
 <?php include ("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <div id="ios" class="row stylebtn">
-            <a id="taiios" href="javascript:;" onclick="onDownloadIOS()" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
+    <div id="ios" class="row stylebtn">
+            <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
                 <img src="images/btn-dl.png" data-src="images/btn-appstore.png" alt="tải 789 club Ios" width="100%" />
             </a>
         </div>
@@ -11,7 +11,7 @@
                 <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
             </a>
         </div>
-        <div class="row stylebtn btnplayweb" id="playonweb">
+        <div class="row stylebtn" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
                 <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
             </a>
