@@ -526,7 +526,9 @@ img {
 
 #ios,
 #android,
-#playonweb,
+#playonweb {
+  display: none;
+}
 .hoac {
   display: block;
   margin: 0 auto;
