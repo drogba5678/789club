@@ -528,7 +528,7 @@ img {
 #android,
 #playonweb,
 .hoac {
-  display: none;
+  display: block;
   margin: 0 auto;
 }
 
