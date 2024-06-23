@@ -1428,7 +1428,11 @@ footer p span {
   }
 
   .btnplayweb > .btn-store {
-    width: 79%;
+    width: 60%;
+  }
+
+  .stylebtn.btnplayweb {
+    padding-bottom: 1rem 0 2rem;
   }
 
   .playweb,
