@@ -3,7 +3,7 @@
     <div class="container text-center">
         <div id="ios" class="row stylebtn">
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS()" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
-                <img src="images/btn-dl.png" data-src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
+                <img src="images/btn-dl.png" data-src="images/btn-appstore.png" alt="tải 789 club Ios" width="100%" />
             </a>
         </div>
         <div id="android" class="row stylebtn">

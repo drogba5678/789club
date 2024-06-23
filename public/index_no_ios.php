@@ -3,7 +3,7 @@
     <div class="container text-center">
         <div id="android" class="row stylebtn">
             <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-                <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
+                <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
             </a>
         </div>
         <div></div>
