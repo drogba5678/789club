@@ -88,11 +88,15 @@ require_once "../config/aff.php";
             </header>
             <section id="form">
                 <div class="container">
-                    <div class="linkchtext showtextsp"><a
-                            href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
+                    <div class="linkchtext showtextsp">
+                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>">
+                            <span><?php echo $conf['cc']; ?></span>
+                        </a> là địa chỉ Chính Hãng duy nhất
                     </div>
-                    <div class="linkchtext showtextpc"><a 
-                            href="https://789.club/"><span>789.CLUB</span></a> là địa chỉ Chính Hãng duy nhất
+                    <div class="linkchtext showtextpc">
+                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>">
+                            <span><?php echo $conf['cc']; ?></span>
+                        </a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="row">
                         <div class="bxhiframe">
@@ -114,6 +118,6 @@ require_once "../config/aff.php";
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
-                    Quý khách truy cập đúng tên miền <a href="https://789.club/"><span>789.CLUB</span></a></div> 
+                    Quý khách truy cập đúng tên miền <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><span><?php echo $conf['cc']; ?></span></a></div> 
                 </div>
             </section>
