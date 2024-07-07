@@ -1192,13 +1192,13 @@ footer p span {
   }
 
   .iframebox {
-    height: 240px !important;
+    height: 270px !important;
   }
   .linkchtext {
     margin-bottom: 1.5rem;
   }
   .pridiv {
-    max-height: 240px;
+    max-height: 270px;
   }
 }
 
@@ -1523,14 +1523,6 @@ footer p span {
 
   .linkchmb {
     padding-top: 0.5rem;
-  }
-
-  .iframebox {
-    height: 180px !important;
-  }
-
-  .pridiv {
-    max-height: 180px;
   }
 }
 
