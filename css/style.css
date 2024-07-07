@@ -1524,6 +1524,14 @@ footer p span {
   .linkchmb {
     padding-top: 0.5rem;
   }
+
+  .iframebox {
+    height: 200px !important;
+  }
+
+  .pridiv {
+    max-height: 200px;
+  }
 }
 
 @media (max-width: 374px) {
