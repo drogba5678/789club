@@ -65,7 +65,7 @@ h3 {
   text-align: center;
   width: 100%;
   font-size: 18px;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .linkchtext span,
@@ -115,7 +115,7 @@ main {
 }
 
 header {
-  padding-top: 1.5rem;
+  padding-top: 1rem;
 }
 
 .logo {
@@ -125,7 +125,7 @@ header {
 
 .slogan {
   width: 50%;
-  margin: -0.5rem auto 1.5rem;
+  margin: -0.5rem auto 1rem;
 }
 
 #form .tab-content {
@@ -424,7 +424,7 @@ img {
 
 .playonweb-pc {
   padding-bottom: 1.5rem;
-  padding-top: 2.5rem;
+  padding-top: 2rem;
   display: none;
 }
 
@@ -888,6 +888,10 @@ small a {
   height: 326px !important;
 }
 
+.pridiv {
+  max-height: 326px;
+}
+
 .stagingiframe .iframebox {
   background: url(../images/bgiframes.jpg?v=7.0.4) center no-repeat;
   background-size: cover;
@@ -1101,11 +1105,11 @@ footer p span {
   }
 
   header {
-    padding-top: 1.5rem;
+    padding-top: 1rem;
   }
 
   .slogan {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
     margin-top: -0.2rem;
   }
 
@@ -1188,7 +1192,13 @@ footer p span {
   }
 
   .iframebox {
-    height: 260px !important;
+    height: 240px !important;
+  }
+  .linkchtext {
+    margin-bottom: .5rem;
+  }
+  .pridiv {
+    max-height: 240px;
   }
 }
 
@@ -1205,6 +1215,9 @@ footer p span {
 
   .iframebox {
     height: 255px !important;
+  }
+  .pridiv {
+    max-height: 255px;
   }
 }
 
@@ -1449,6 +1462,10 @@ footer p span {
     height: 220px !important;
   }
 
+  .pridiv {
+    max-height: 220px;
+  }
+
   footer {
     padding: 1rem 0;
     font-size: 11px;
@@ -1507,6 +1524,10 @@ footer p span {
   .iframebox {
     height: 180px !important;
   }
+
+  .pridiv {
+    max-height: 180px;
+  }
 }
 
 @media (max-width: 374px) {
@@ -1533,6 +1554,9 @@ footer p span {
 
   .iframebox {
     height: 180px !important;
+  }
+  .pridiv {
+    max-height: 180px;
   }
 }
 
@@ -1666,6 +1690,10 @@ footer p span {
     height: 100px !important;
   }
 
+  .pridiv {
+    max-height: 100px;
+  }
+
   #alertModal .modal-dialog .modal-content .modal-body {
     font-size: 14px;
   }
@@ -1730,5 +1758,8 @@ footer p span {
 
   .iframebox {
     height: 80px !important;
+  }
+  .pridiv {
+    max-height: 80px;
   }
 }
