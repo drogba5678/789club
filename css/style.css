@@ -1195,7 +1195,7 @@ footer p span {
     height: 240px !important;
   }
   .linkchtext {
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
   }
   .pridiv {
     max-height: 240px;
@@ -1464,6 +1464,10 @@ footer p span {
 
   .pridiv {
     max-height: 220px;
+  }
+
+  .linkchtext {
+    margin-bottom: 1.2rem;
   }
 
   footer {
