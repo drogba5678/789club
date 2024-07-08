@@ -26,8 +26,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Montserrat", sans-serif;
-  background: url("../images/bg-left.png?v=7.0.4") bottom left no-repeat fixed,
-    url("../images/bg.png?v=7.0.4") top center no-repeat fixed;
+  background: url("../images/bg-left.png?v=7.0.4") bottom left no-repeat fixed, url("../images/bg.png?v=7.0.4") top center no-repeat fixed;
   background-size: auto 58%, 100% auto;
   background-color: #1e0329;
   color: #fff;
@@ -75,7 +74,7 @@ h3 {
   font-weight: 700;
 }
 
-.linkchtext.linkchtext-ft{
+.linkchtext.linkchtext-ft {
   font-size: 17px;
 }
 
@@ -168,9 +167,7 @@ header {
   justify-content: center;
   font-family: "SFUHelveticaBlack";
   font-size: 19px;
-  text-shadow: 3px 3px 0 #8300ce, 3px -3px 0 #8300ce, -3px 3px 0 #8300ce,
-    -3px -3px 0 #8300ce, 3px 0px 0 #8300ce, 0px 3px 0 #8300ce,
-    -3px 0px 0 #8300ce, 0px -3px 0 #8300ce;
+  text-shadow: 3px 3px 0 #8300ce, 3px -3px 0 #8300ce, -3px 3px 0 #8300ce, -3px -3px 0 #8300ce, 3px 0px 0 #8300ce, 0px 3px 0 #8300ce, -3px 0px 0 #8300ce, 0px -3px 0 #8300ce;
 }
 
 form {
@@ -197,16 +194,7 @@ form {
   align-items: center;
   justify-content: center;
   color: #f3b145;
-  background: linear-gradient(
-    to bottom,
-    #fefed8 0,
-    #ffff75 30%,
-    #f3b145 35%,
-    #f7c72d 45%,
-    #fff 50%,
-    #f2e381 60%,
-    #fef4b6 100%
-  );
+  background: linear-gradient(to bottom, #fefed8 0, #ffff75 30%, #f3b145 35%, #f7c72d 45%, #fff 50%, #f2e381 60%, #fef4b6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -282,16 +270,7 @@ form {
 }
 
 .capcha_icon i {
-  background: linear-gradient(
-    to bottom,
-    #fefed8 0,
-    #ffff75 30%,
-    #f3b145 35%,
-    #f7c72d 45%,
-    #fff 50%,
-    #f2e381 60%,
-    #fef4b6 100%
-  );
+  background: linear-gradient(to bottom, #fefed8 0, #ffff75 30%, #f3b145 35%, #f7c72d 45%, #fff 50%, #f2e381 60%, #fef4b6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -368,6 +347,7 @@ input:-webkit-autofill:active {
     background-color: transparent !important;
     border: 1px solid #d59e6b !important;
   }
+
 }
 
 input:-webkit-autofill {
@@ -522,6 +502,7 @@ img {
     -webkit-filter: brightness(2);
     filter: brightness(2);
   }
+
 }
 
 #ios,
@@ -529,6 +510,7 @@ img {
 #playonweb {
   display: none;
 }
+
 .hoac {
   display: block;
   margin: 0 auto;
@@ -589,6 +571,7 @@ small a {
     -webkit-filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
     filter: drop-shadow(2px 4px 7px #f6ce75) brightness(1.3);
   }
+
 }
 
 #huongdan {
@@ -690,13 +673,7 @@ small a {
 
 #seoInfo a {
   color: #fff;
-  background: linear-gradient(
-    to bottom,
-    rgba(254, 255, 170, 1) 0%,
-    rgba(250, 255, 219, 1) 29%,
-    rgba(255, 187, 67, 1) 80%,
-    rgba(254, 222, 94, 1) 100%
-  );
+  background: linear-gradient(to bottom, rgba(254, 255, 170, 1) 0%, rgba(250, 255, 219, 1) 29%, rgba(255, 187, 67, 1) 80%, rgba(254, 222, 94, 1) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -816,12 +793,7 @@ small a {
 
 .modal-backdrop.show {
   opacity: 1;
-  background: linear-gradient(
-    to right,
-    rgba(33, 6, 87, 0.78) 0%,
-    rgba(13, 59, 140, 0.78) 50%,
-    rgba(33, 6, 87, 0.78) 100%
-  );
+  background: linear-gradient(to right, rgba(33, 6, 87, 0.78) 0%, rgba(13, 59, 140, 0.78) 50%, rgba(33, 6, 87, 0.78) 100%);
 }
 
 .modal .modal-dialog {
@@ -968,12 +940,7 @@ footer .container {
 
 footer .ftbtnstyle a {
   display: block !important;
-  background: linear-gradient(
-    to bottom,
-    rgba(114, 190, 255, 1) 0%,
-    rgba(182, 220, 255, 1) 50%,
-    rgba(99, 163, 255, 1) 100%
-  );
+  background: linear-gradient(to bottom, rgba(114, 190, 255, 1) 0%, rgba(182, 220, 255, 1) 50%, rgba(99, 163, 255, 1) 100%);
   color: #000;
   text-transform: uppercase;
   text-align: center;
@@ -987,9 +954,7 @@ footer .ftbtnstyle a {
   text-decoration: none;
   max-width: 300px;
   height: auto;
-  text-shadow: 1px 1px 0 #c7e3ff, 1px -1px 0 #c7e3ff, -1px 1px 0 #c7e3ff,
-    -1px -1px 0 #c7e3ff, 1px 0px 0 #c7e3ff, 0px 1px 0 #c7e3ff,
-    -1px 0px 0 #c7e3ff, 0px -1px 0 #c7e3ff;
+  text-shadow: 1px 1px 0 #c7e3ff, 1px -1px 0 #c7e3ff, -1px 1px 0 #c7e3ff, -1px -1px 0 #c7e3ff, 1px 0px 0 #c7e3ff, 0px 1px 0 #c7e3ff, -1px 0px 0 #c7e3ff, 0px -1px 0 #c7e3ff;
 }
 
 .copyright {
@@ -1078,7 +1043,7 @@ footer p span {
   background-image: url(../images/icon-tele.png?v=7.0.4);
 }
 
-@media (min-height: 890px) {
+@media (min-height:890px) {
   header {
     padding-top: 2%;
   }
@@ -1095,9 +1060,10 @@ footer p span {
     padding-bottom: 6%;
     padding-top: 9%;
   }
+
 }
 
-@media (max-height: 780px) {
+@media (max-height:780px) {
   #form .container,
   #main .container,
   header .container {
@@ -1194,15 +1160,18 @@ footer p span {
   .iframebox {
     height: 270px !important;
   }
+
   .linkchtext {
     margin-bottom: 1.5rem;
   }
+
   .pridiv {
     max-height: 270px;
   }
+
 }
 
-@media (max-width: 1100px) {
+@media (max-width:1100px) {
   #form .container,
   #main .container,
   header .container {
@@ -1216,12 +1185,14 @@ footer p span {
   .iframebox {
     height: 255px !important;
   }
+
   .pridiv {
     max-height: 255px;
   }
+
 }
 
-@media (max-width: 1000px) {
+@media (max-width:1000px) {
   body {
     background: url(../images/bg-mobile.png?v=7.0.4) top center no-repeat fixed;
     background-size: cover;
@@ -1338,10 +1309,10 @@ footer p span {
     font-size: 14px;
   }
 
-  .linkchtext.linkchtext-ft{
+  .linkchtext.linkchtext-ft {
     font-size: 12px;
   }
-  
+
   .linkchtext.linkchtext-ft span,
   .linkchtext.linkchtext-ft a {
     font-size: 13px;
@@ -1364,11 +1335,12 @@ footer p span {
   .ftcn {
     width: 60%;
   }
+
 }
 
-@media (max-width: 640px) {
+@media (max-width:640px) {
   article {
-    min-height:89vh;
+    min-height: 89vh;
   }
 
   header {
@@ -1478,6 +1450,14 @@ footer p span {
     margin-bottom: 1.2rem;
   }
 
+  .stylemain .stylebtn {
+    padding: 1.5rem 0;
+  }
+
+  .stylemain .linkchtext {
+    margin-bottom: 1.5rem;
+  }
+
   footer {
     padding: 1rem 0;
     font-size: 11px;
@@ -1494,9 +1474,10 @@ footer p span {
   #alertModal .modal-dialog .modal-content .modal-body {
     font-size: 14px;
   }
+
 }
 
-@media (max-width: 480px) {
+@media (max-width:480px) {
   body {
     background: url(../images/bg-mobile.png?v=7.0.4) top center no-repeat;
     background-size: 100% auto;
@@ -1506,9 +1487,10 @@ footer p span {
   #seoInfo {
     padding-top: 1.5rem;
   }
+
 }
 
-@media (max-width: 400px) {
+@media (max-width:400px) {
   header {
     padding-top: 1.2rem;
   }
@@ -1540,20 +1522,29 @@ footer p span {
   .pridiv {
     max-height: 210px;
   }
-  
+
   .stylemain .iframebox {
-    height: 260px !important;
+    height: 240px !important;
   }
 
   .stylemain .pridiv {
-    max-height: 260px;
+    max-height: 240px;
   }
+
+  .stylemain .stylebtn {
+    padding: 1.5rem 0;
+  }
+
+  .stylemain .linkchtext {
+    margin-bottom: 1.5rem;
+  }
+
 }
 
-@media (max-width: 374px) {
+@media (max-width:374px) {
 }
 
-@media (max-width: 360px) {
+@media (max-width:360px) {
   .linkchtext {
     font-size: 9px;
   }
@@ -1563,10 +1554,10 @@ footer p span {
     font-size: 10px;
   }
 
-  .linkchtext.linkchtext-ft{
+  .linkchtext.linkchtext-ft {
     font-size: 8px;
   }
-  
+
   .linkchtext.linkchtext-ft span,
   .linkchtext.linkchtext-ft a {
     font-size: 9px;
@@ -1575,15 +1566,17 @@ footer p span {
   .iframebox {
     height: 180px !important;
   }
+
   .pridiv {
     max-height: 180px;
   }
+
 }
 
-@media only screen and (min-device-width: 768px) and (max-device-width: 1024px) and (orientation: landscape) {
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:landscape) {
 }
 
-@media only screen and (max-height: 480px) and (orientation: landscape) {
+@media only screen and (max-height:480px) and (orientation:landscape) {
   #form .container,
   #main .container,
   header .container {
@@ -1717,9 +1710,10 @@ footer p span {
   #alertModal .modal-dialog .modal-content .modal-body {
     font-size: 14px;
   }
+
 }
 
-@media only screen and (max-height: 360px) and (orientation: landscape) {
+@media only screen and (max-height:360px) and (orientation:landscape) {
   header {
     padding-top: 0;
   }
@@ -1779,7 +1773,9 @@ footer p span {
   .iframebox {
     height: 80px !important;
   }
+
   .pridiv {
     max-height: 80px;
   }
+
 }
