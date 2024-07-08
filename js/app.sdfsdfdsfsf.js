@@ -86,6 +86,8 @@ $(document).ready(function() {
         $('.tab-content #register').addClass('in active show');
         if (isApk) {
             $('#huongdan').show();
+        } if (isAndroid) {
+            $('body').addClass('stylemain');
         }
         return;
     }
@@ -97,6 +99,8 @@ $(document).ready(function() {
 
         if (isIpa) {
             $('#huongdan').show();
+        } if (isIos) {
+            $('body').addClass('stylemain');
         }
         return;
     }

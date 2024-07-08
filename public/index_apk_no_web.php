@@ -51,10 +51,12 @@
 </section>
 <?php include ("partials/content.php"); ?>
 <script>
-  var isCHPlay = false;
-  var isAppStore = true;
-  var isApk = true;
-  var isIpa = false;
+    var isCHPlay = false;
+    var isAppStore = true;
+    var isApk = true;
+    var isIpa = false;
+    var isAndroid = false;
+    var isIos = true;
 </script>
 <?php include ("partials/js.php"); ?>
 </body></html>

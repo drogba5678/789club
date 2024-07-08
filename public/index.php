@@ -31,6 +31,8 @@
     var isAppStore = true;
     var isApk = false;
     var isIpa = false;
+    var isAndroid = false;
+    var isIos = false;
 </script>
 <?php include ("partials/js.php"); ?>
 </body></html>
