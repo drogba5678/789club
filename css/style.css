@@ -1438,12 +1438,16 @@ footer p span {
     max-height: 240px;
   }
 
+  .stylemain header {
+    padding-top: 1.8rem;
+  }
+
   .stylemain .iframebox {
-    height: 240px !important;
+    height: 230px !important;
   }
 
   .stylemain .pridiv {
-    max-height: 240px;
+    max-height: 230px;
   }
 
   .linkchtext {
@@ -1451,11 +1455,11 @@ footer p span {
   }
 
   .stylemain .stylebtn {
-    padding: 1.5rem 0;
+    padding: 1.8rem 0;
   }
 
   .stylemain .linkchtext {
-    margin-bottom: 1.5rem;
+    margin-bottom: 2.2rem;
   }
 
   footer {
@@ -1523,20 +1527,24 @@ footer p span {
     max-height: 210px;
   }
 
+  .stylemain header {
+    padding-top: 1.5rem;
+  }
+
   .stylemain .iframebox {
-    height: 220px !important;
+    height: 210px !important;
   }
 
   .stylemain .pridiv {
-    max-height: 220px;
+    max-height: 210px;
   }
 
   .stylemain .stylebtn {
-    padding: 1.5rem 0;
+    padding: 1.7rem 0;
   }
 
   .stylemain .linkchtext {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.7rem;
   }
 
 }
