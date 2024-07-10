@@ -1563,7 +1563,7 @@ footer p span {
   }
 
   .linkchtext.linkchtext-ft {
-    font-size: 8px;
+    font-size: 11px;
   }
 
   .linkchtext.linkchtext-ft span,
@@ -1577,10 +1577,6 @@ footer p span {
 
   .pridiv {
     max-height: 180px;
-  }
-
-  .linkchtext.linkchtext-ft {
-    font-size: 12px;
   }
 
 }
