@@ -64,7 +64,7 @@ h3 {
   text-align: center;
   width: 100%;
   font-size: 18px;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .linkchtext span,
@@ -114,7 +114,7 @@ main {
 }
 
 header {
-  padding-top: 1rem;
+  padding-top: 1.5rem;
 }
 
 .logo {
@@ -124,7 +124,7 @@ header {
 
 .slogan {
   width: 50%;
-  margin: -0.5rem auto 1rem;
+  margin: -0.5rem auto 0;
 }
 
 #form .tab-content {
@@ -404,7 +404,7 @@ img {
 
 .playonweb-pc {
   padding-bottom: 1.5rem;
-  padding-top: 2rem;
+  padding-top: 2.8rem;
   display: none;
 }
 
@@ -1348,7 +1348,7 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 1rem;
+    margin-bottom: 3px;
   }
 
   #form {
@@ -1459,7 +1459,7 @@ footer p span {
   }
 
   .stylemain .linkchtext {
-    margin-bottom: 2.2rem;
+    margin-bottom: 2.5rem;
   }
 
   footer {
@@ -1499,16 +1499,12 @@ footer p span {
     padding-top: 1.2rem;
   }
 
-  .slogan {
-    margin-bottom: 0.5rem;
-  }
-
   .linkchtext {
     margin-bottom: 1.2rem;
   }
 
   #main {
-    margin-top: 0.7rem;
+    margin-top: 1rem;
   }
 
   .stylebtn {
@@ -1544,7 +1540,7 @@ footer p span {
   }
 
   .stylemain .linkchtext {
-    margin-bottom: 1.7rem;
+    margin-bottom: 2.5rem;
   }
 
 }
