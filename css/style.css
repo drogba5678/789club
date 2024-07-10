@@ -1075,7 +1075,7 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 1rem;
+    margin-bottom: 3px;
     margin-top: -0.2rem;
   }
 
@@ -1125,7 +1125,7 @@ footer p span {
 
   .playonweb-pc {
     padding-bottom: 1.5rem;
-    padding-top: 2rem;
+    padding-top: 2.5rem;
   }
 
   .icondown {
@@ -1162,11 +1162,15 @@ footer p span {
   }
 
   .linkchtext {
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
   }
 
   .pridiv {
     max-height: 270px;
+  }
+
+  .linkchtext.linkchtext-ft {
+    margin-bottom: 0;
   }
 
 }
