@@ -1464,6 +1464,7 @@ footer p span {
 
   .linkchtext.linkchtext-ft {
     font-size: 15px;
+    margin-bottom: 10px !important;
   }
 
   footer {
