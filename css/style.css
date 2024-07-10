@@ -1462,6 +1462,10 @@ footer p span {
     margin-bottom: 2.5rem;
   }
 
+  .linkchtext.linkchtext-ft {
+    font-size: 14px;
+  }
+
   footer {
     padding: 1rem 0;
     font-size: 11px;
@@ -1573,6 +1577,10 @@ footer p span {
 
   .pridiv {
     max-height: 180px;
+  }
+
+  .linkchtext.linkchtext-ft {
+    font-size: 12px;
   }
 
 }
