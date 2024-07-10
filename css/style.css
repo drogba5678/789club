@@ -1463,7 +1463,7 @@ footer p span {
   }
 
   .linkchtext.linkchtext-ft {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   footer {
@@ -1545,6 +1545,9 @@ footer p span {
 
   .stylemain .linkchtext {
     margin-bottom: 2.5rem;
+  }
+  .linkchtext.linkchtext-ft {
+    font-size: 14px;
   }
 
 }
