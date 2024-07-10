@@ -850,6 +850,12 @@ small a {
   position: relative;
 }
 
+.pridiv,
+.iframebox {
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
 .iframebox {
   border: none;
   width: 100% !important;
