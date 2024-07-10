@@ -1340,7 +1340,7 @@ footer p span {
 
 @media (max-width:640px) {
   article {
-    min-height: 97vh;
+    min-height: 89vh;
   }
 
   header {
