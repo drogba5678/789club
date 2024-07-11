@@ -88,14 +88,10 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <div class="linkchtext showtextsp">
-                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>">
-                            <span><?php echo $conf['cc']; ?></span>
-                        </a> là địa chỉ Chính Hãng duy nhất
+                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="linkchtext showtextpc">
-                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>">
-                            <span><?php echo $conf['cc']; ?></span>
-                        </a> là địa chỉ Chính Hãng duy nhất
+                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="row">
                         <div class="bxhiframe">
