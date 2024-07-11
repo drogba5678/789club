@@ -32,9 +32,8 @@ require_once "../config/aff.php";
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet"
-        type="text/css">
-    <link href="/build/style.min.css?v=7.4.8" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900" rel="stylesheet" type="text/css">
+    <link href="/build/style.min.css?v=7.4.9" rel="stylesheet">
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {

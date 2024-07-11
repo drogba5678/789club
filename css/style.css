@@ -1504,6 +1504,17 @@ footer p span {
     padding-top: 1.5rem;
   }
 
+  #form {
+    padding: 0;
+  }
+
+  .bxhiframe,
+  .iframebox, 
+  .pridiv {
+    border: none;
+    border-radius: 0;
+  }
+
 }
 
 @media (max-width:400px) {
