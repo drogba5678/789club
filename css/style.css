@@ -1519,7 +1519,7 @@ footer p span {
 
 @media (max-width:400px) {
   header {
-    padding-top: 1.2rem;
+    padding-top: 1rem;
   }
 
   .linkchtext {
@@ -1547,7 +1547,7 @@ footer p span {
   }
 
   .stylemain header {
-    padding-top: 1.5rem;
+    padding-top: 1rem;
   }
 
   .stylemain .iframebox {
