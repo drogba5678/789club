@@ -844,16 +844,8 @@ small a {
   max-width: 100%;
   width: 100%;
   overflow: hidden;
-  border-radius: 1rem;
-  border: 1px solid #4b0775;
   margin: 0px auto;
   position: relative;
-}
-
-.pridiv,
-.iframebox {
-  overflow: hidden;
-  border-radius: 1rem;
 }
 
 .iframebox {
