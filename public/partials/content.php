@@ -8,12 +8,12 @@
                             <h1>789CLUB - GAME BÀI ĐỔI THƯỞNG UY TÍN</h1>
                             <p><span style="font-weight: 400;">789club - Nơi bạn có thể thỏa sức đam mê với các trò chơi bài đổi thưởng hấp dẫn và đa dạng nhất. Với hệ thống game bài phong phú, tính năng độc đáo cùng đội ngũ CSKH chuyên nghiệp, nhiệt tình, 789club cam kết mang đến cho bạn những trải nghiệm giải trí tuyệt vời và an toàn nhất.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789-club.png?v=2" alt="789.club">
+                                <img src="images/seo/789-club.webp?v=2" alt="789.club">
                             </figure>
                             <h2><span style="font-weight: 400;">ĐA DẠNG GAME BÀI ĐỔI THƯỞNG</span></h2>
                             <p><span style="font-weight: 400;">789club - Kho tàng trò chơi đổi thưởng phong phú, đa dạng, từ game bài đến xí ngầu, xóc đĩa hấp dẫn, mang đến trải nghiệm giải trí tuyệt vời cho mọi game thủ.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789club-voi-da-dang-gam-doi-thuong.png" alt="789club với đa dạng game đổi thưởng">
+                                <img src="images/seo/789club-voi-da-dang-gam-doi-thuong.webp" alt="789club với đa dạng game đổi thưởng">
                             </figure>
                             <h2><span style="font-weight: 400;">Giao diện thân thiện và dễ sử dụng</span></h2>
                             <p><span style="font-weight: 400;">789club được thiết kế với giao diện đẹp mắt, thân thiện và dễ sử dụng. Ngay từ khi truy cập vào trang web, bạn sẽ dễ dàng điều hướng và tìm thấy những trò chơi mà bạn quan tâm.</span></p>
@@ -22,7 +22,7 @@
                             <p><span style="font-weight: 400;">789club cam kết đảm bảo tính bảo mật và an toàn cho người chơi. Tất cả thông tin cá nhân và giao dịch của bạn đều được bảo vệ một cách tuyệt đối.</span></p>
                             <p><span style="font-weight: 400;">Hệ thống bảo mật tiên tiến và các biện pháp bảo toàn thông tin nghiêm ngặt được áp dụng để đảm bảo rằng thông tin của bạn không bị rò rỉ hoặc đánh cắp.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789club-luon-uy-tin-minh-bach.png" alt="789 club luôn uy tín minh bạch">
+                                <img src="images/seo/789club-luon-uy-tin-minh-bach.webp" alt="789 club luôn uy tín minh bạch">
                             </figure>
                             <h2><span style="font-weight: 400;">Hỗ trợ khách hàng 24/7</span></h2>
                             <p><span style="font-weight: 400;">789club cung cấp dịch vụ hỗ trợ khách hàng 24/7, giúp bạn giải đáp mọi thắc mắc và giải quyết các vấn đề kỹ thuật một cách nhanh chóng.</span>
@@ -56,9 +56,9 @@
             <div class="col-6 col-lg-4 text-center">
                 <p class="ftlbl">THEO DÕI CHÚNG TÔI</p>
                 <p class="ftbtn">
-                    <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club"></a>
-                    <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/gamebailasvegas.789club"></a>
-                    <a class="fticon ftchat icon-livechat" href="javascript:;"></a>
+                    <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"></a>
+                    <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"></a>
+                    <a class="fticon ftchat icon-livechat" href="javascript:;" aria-label="Chat với 789club" title="Chat với 789club"></a>
                 </p>
             </div>
         </div>
@@ -76,10 +76,10 @@
         </ol>
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner1.png" alt="Tài xỉu 789club">
+                <img src="images/banner-lazy.png" data-src="images/banner1.webp" alt="Tài xỉu 789club">
             </div>
             <div class="carousel-item">
-                <img class="w-100" src="images/banner-lazy.png" data-src="images/banner2.png" alt="Xóc đĩa 789club">
+                <img src="images/banner-lazy.png" data-src="images/banner2.webp" alt="Xóc đĩa 789club">
             </div>
         </div>
     </div>
