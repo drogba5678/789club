@@ -58,14 +58,9 @@ require_once "../config/aff.php";
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
-        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
-            aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
-                src="images/icon-social.png" data-src="images/icon-tele.png" alt=""></a>
-        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
-            aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png"
-                data-src="images/icon-fb.png" alt=""></a>
-        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club"
-            title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.png" alt=""></a>
+        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social.png" data-src="images/icon-tele.png" alt=""></a>
+        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png" data-src="images/icon-fb.png" alt=""></a>
+        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.png" alt=""></a>
     </div>
     <article>
         <main>
