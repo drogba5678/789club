@@ -606,6 +606,16 @@ small a {
   width: 100%;
 }
 
+#huongdan ul {
+  padding: 0 15px;
+  list-style: none;
+}
+
+#huongdan ul li {
+  padding-bottom: 10px;
+  list-style: none;
+}
+
 #seoInfo {
   padding-top: 0.5rem;
   text-align: center;
