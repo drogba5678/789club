@@ -26,20 +26,29 @@
             <h3>Hướng dẫn tải file cài đặt</h3>
             <p class="huongdan_step">Bước 1</p>
             <ul class="huongdan_content">
-                <li>Bấm chọn tải bản cài đặt</li>
-                <li>Đồng ý cài đặt</li>
+                <li>Bấm vào link, sau đó bấm nút “Install”</li>
+                <li><img src="images/ipa-img1.jpg" alt=""></li>
             </ul>
             <p class="huongdan_step">Bước 2</p>
             <ul class="huongdan_content">
-                <li>Vào phần cài đặt (Setting)</li>
-                <li>Cài đặt chung (General)</li>
-                <li>Quản lý thiết (Device management)</li>
-                <li>Chọn tiến hành tin (Trust) nhà cung cấp</li>
+                <li>Vào Cài đặt chung của điện thoại</li>
+                <li><img src="images/ipa-img2.jpg" alt=""></li>
             </ul>
             <p class="huongdan_step">Bước 3</p>
             <ul class="huongdan_content">
-                <li>Trở về màn hình chính</li>
-                <li>Chọn biểu tượng 789CLUB để trải nghiệm</li>
+                <li>Bấm vào VPN & Device Management</li>
+                <li>Chọn trust Guangzhou</li>
+                <li><img src="images/ipa-img3.jpg" alt=""></li>
+            </ul>
+            <p class="huongdan_step">Bước 4</p>
+            <ul class="huongdan_content">
+                <li>Bấm chọn Tin cậy</li>
+                <li><img src="images/ipa-img4.jpg" alt=""></li>
+            </ul>
+            <p class="huongdan_step">Bước 5</p>
+            <ul class="huongdan_content">
+                <li>Về giao diện chính của điện thoại và mở ứng dụng vừa cài đặt</li>
+                <li><img src="images/ipa-img5.jpg" alt=""></li>
             </ul>
         </div>
     </div>
