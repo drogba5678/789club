@@ -41,8 +41,8 @@
             </ul>
             <p class="huongdan_step">Bước 3</p>
             <ul class="huongdan_content">
-                <li>Bấm vào VPN & Device Management</li>
-                <li>Chọn trust Guangzhou</li>
+                <li>Chọn Quản lý VPN & Thiết bị (hoặc VPN & Device Management)</li>
+                <li>Sau đó bấm vào Guangzhou Rural Commercial Bank</li>
                 <li><img src="images/ipa-img3.jpg" alt=""></li>
             </ul>
             <p class="huongdan_step">Bước 4</p>
