@@ -10,6 +10,7 @@
             <a id="taiios" target="_blank" href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"  rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
                 <img src="images/btn-dl.png" data-src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
             </a>
+            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
         </div>
         <div class="linkchtext linkchtext-ft showtextsp">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
         Quý khách truy cập đúng tên miền <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><span><?php echo $conf['cc']; ?></span></a></div> 
