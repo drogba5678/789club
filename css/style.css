@@ -84,8 +84,21 @@ h3 {
 }
 
 .linkchtext a {
-  text-decoration: underline;
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 2px;
   color: #fff;
+}
+
+.linkchtext a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: #fff;
+  display: inline-block;
 }
 
 .showtextsp {
