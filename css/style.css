@@ -27,8 +27,8 @@ body {
   padding: 0;
   font-family: "Montserrat", sans-serif;
   background: url("../images/bg.webp?v=8.0.0") top center no-repeat fixed;
-  background-size: cover;
-  background-color: #000;
+  background-size: 100% auto;
+  background-color: #240422;
   color: #fff;
   font-size: 14px;
   z-index: -1;
@@ -1253,8 +1253,8 @@ footer p span {
 @media (max-width:1100px) {
   body {
     background: url(../images/bg-mobile.webp?v=8.0.0) top center no-repeat fixed;
-    background-size: cover;
-    background-color: #000;
+    background-size: 100% auto;
+    background-color: #240422;
   }
   #form .container,
   #main .container,
@@ -1579,8 +1579,8 @@ footer p span {
 @media (max-width:480px) {
   body {
     background: url(../images/bg-mobile.webp?v=8.0.0) top center no-repeat fixed;
-    background-size: cover;
-    background-color: #000;
+    background-size: 100% auto;
+    background-color: #240422;
   }
 
   #seoInfo {
@@ -1689,8 +1689,8 @@ footer p span {
 @media only screen and (max-height:480px) and (orientation:landscape) {
   body {
     background: url("../images/bg.webp?v=8.0.0") top center no-repeat fixed;
-    background-size: cover;
-    background-color: #000;
+    background-size: 100% auto;
+    background-color: #240422;
   }
   #form .container,
   #main .container,
