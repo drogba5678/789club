@@ -1818,8 +1818,9 @@ footer p span {
     max-height: 100px;
   }
 
-  .bt-iframes {
-    
+  .soundoff, .soundon {
+    width: 35px;
+    top: 70%;
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {

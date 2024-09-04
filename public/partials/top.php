@@ -1,7 +1,7 @@
 <?php
-require_once "../config/csrf.php";
-$conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
-require_once "../config/aff.php";
+// require_once "../config/csrf.php";
+// $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+// require_once "../config/aff.php";
 ?>
 <!DOCTYPE html>
 <html lang="vi">
@@ -27,7 +27,8 @@ require_once "../config/aff.php";
     <link rel="shortcut icon" href="/apple-icon.png" type="image/png">
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
-    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
+    <!-- <meta name="conf-site-verification" content="<?php //echo encrypt(json_encode($conf)); ?>" /> -->
+    <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LfqrNfSB1WJkQV7Ij/I8MdTqTIZ2EWKCXa7WtmKzXoys0fiDoZuXcgVK43wgcwwn9U3EGMFhLlUD4NHVkde5J0T5kBMqcmZsCXjT9ZSkG7xZJ8vrjC2mL5Z6Cu8WjUDcHj7PtGibXzWC5SXbGf29ssZ39m5idntz2K3wZZaJ3TvrpOUQHJkHw1Gs2I8Snz8cYA==" />
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
@@ -58,9 +59,9 @@ require_once "../config/aff.php";
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
-        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social.png" data-src="images/icon-tele.webp" alt=""></a>
-        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png" data-src="images/icon-fb.webp" alt=""></a>
-        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.webp" alt=""></a>
+        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social-lazy.webp" data-src="images/icon-tele.webp" alt=""></a>
+        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-fb.webp" alt=""></a>
+        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-chat.webp" alt=""></a>
     </div>
     <article>
         <main>
@@ -103,7 +104,7 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                         <div class="bt-iframes">
-                            <img src="images/bottom-iframes-lazy.png" data-src="images/bottom-iframes.png" alt="" />
+                            <img src="images/bottom-iframes-lazy.webp" data-src="images/bottom-iframes.webp" alt="" />
                         </div>
                     </div>
                     <div class="row playonweb-pc active">

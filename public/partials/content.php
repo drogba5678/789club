@@ -42,7 +42,7 @@
             <div class="col-12 d-lg-none col-lg-4 text-center">
                 <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
                 </div>
-                <div class="ftbtnstylemb"><a href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
+                <div class="ftbtnstylemb"><a>Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
             <div class="col-6 col-lg-4 pb-lg-0 text-center">
                 <p class="ftlbl">CHỨNG NHẬN</p>
@@ -51,14 +51,14 @@
             <div class="col-12 col-lg-4 d-none d-lg-block text-center">
                 <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
                 </div>
-                <div class="ftbtnstyle"><a class="icon-livechat" href="javascript:;">Hỗ Trợ Trực Tuyến 24/7</a></div>
+                <div class="ftbtnstyle"><a class="icon-livechat">Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
             <div class="col-6 col-lg-4 text-center">
                 <p class="ftlbl">THEO DÕI CHÚNG TÔI</p>
                 <p class="ftbtn">
                     <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"></a>
                     <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"></a>
-                    <a class="fticon ftchat icon-livechat" href="javascript:;" aria-label="Chat với 789club" title="Chat với 789club"></a>
+                    <a class="fticon ftchat icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"></a>
                 </p>
             </div>
         </div>
