@@ -86,7 +86,6 @@ h3 {
 .linkchtext a {
   position: relative;
   text-decoration: none;
-  padding-bottom: 2px;
   color: #fff;
 }
 
@@ -1314,8 +1313,8 @@ footer p span {
   .icon-social {
     position: fixed;
     z-index: 99;
-    width: 48px;
-    height: 48px;
+    width: 35px;
+    height: 35px;
     margin-top: 0;
   }
 
@@ -1333,7 +1332,7 @@ footer p span {
   }
 
   .icon-fb {
-    top: 57px;
+    top: 42px;
     left: 13px;
   }
 
@@ -1386,8 +1385,8 @@ footer p span {
   }
 
   .icondown {
-    width: 28px;
-    height: 30px;
+    width: 15px;
+    height: 20px;
   }
 
   .linkchtext {
@@ -1799,7 +1798,7 @@ footer p span {
   }
 
   .stylebtn {
-    padding: 0.5rem 0;
+    padding: 0.4rem 0;
   }
 
   .linkchmb {
@@ -1808,6 +1807,10 @@ footer p span {
 
   .bxhiframe {
     max-width: 300px;
+  }
+
+  .bt-iframes {
+    margin-top: -.2rem;
   }
 
   .iframebox {
@@ -1839,7 +1842,7 @@ footer p span {
   }
 
   .linkchtext {
-    margin-bottom: 2px;
+    margin-bottom: 6px;
   }
 
   #form .tab-content {
@@ -1878,12 +1881,20 @@ footer p span {
   }
 
   .linkchtext {
-    font-size: 8px;
+    font-size: 10px;
   }
 
   .linkchtext span,
   .linkchtext a {
+    font-size: 11px;
+  }
+
+  .linkchtext.linkchtext-ft {
     font-size: 10px;
+  }
+
+  .linkchtext.linkchtext-ft a, .linkchtext.linkchtext-ft span {
+    font-size: 11px;
   }
 
   .iframebox {
