@@ -1,7 +1,7 @@
 <?php
-// require_once "../config/csrf.php";
-// $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
-// require_once "../config/aff.php";
+require_once "../config/csrf.php";
+$conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+require_once "../config/aff.php";
 ?>
 <!DOCTYPE html>
 <html lang="vi">
@@ -27,16 +27,14 @@
     <link rel="shortcut icon" href="/apple-icon.png" type="image/png">
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
-    <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LfqrNfSB1WJkQV7Ij/I8MdTqTIZ2EWKCXa7WtmKzXoys0fiDoZuXcgVK43wgcwwn9U3EGMFhLlUD4NHVkde5J0T5kBMqcmZsCXjT9ZSkG7xZJ8vrjC2mL5Z6Cu8WjUDcHj7PtGibXzWC5SXbGf29ssZ39m5idntz2K3wZZaJ3TvrpOUQHJkHw1Gs2I8Snz8cYA==" />
-
-    <!-- <meta name="conf-site-verification" content="<?php //echo encrypt(json_encode($conf)); ?>" /> -->
+    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900&display=swap" rel="stylesheet">
-    <link href="/build/style.min.css?v=7.6.0" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/build/style.min.css?v=7.6.0"></noscript>
+    <link href="/build/style.min.css?v=8.0.0" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/build/style.min.css?v=8.0.0"></noscript>
     <script src="/build/apphd.min.js?v=1.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -60,9 +58,9 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
-        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social.png" data-src="images/icon-tele.png" alt=""></a>
-        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png" data-src="images/icon-fb.png" alt=""></a>
-        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.png" alt=""></a>
+        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social.png" data-src="images/icon-tele.webp" alt=""></a>
+        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social.png" data-src="images/icon-fb.webp" alt=""></a>
+        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social.png" data-src="images/icon-chat.webp" alt=""></a>
     </div>
     <article>
         <main>
@@ -104,10 +102,13 @@
                                     id="soundon" onclick="soundOff()" width="50" height="44">
                             </div>
                         </div>
+                        <div class="bt-iframes">
+                            <img src="images/bottom-iframes-lazy.png" data-src="images/bottom-iframes.png" alt="" />
+                        </div>
                     </div>
                     <div class="row playonweb-pc active">
                         <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
-                            <img src="images/btn-dl.png" data-src="images/btn-playweb.png" alt="chơi web 789club" />
+                            <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="chơi web 789club" />
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>

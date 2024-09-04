@@ -68,22 +68,24 @@
 <div class="loading">
     <img src="images/loading.gif" alt="Đang tải game" width="22" height="22">
 </div>
+<div class="banner-left">
+    <img src="images/banner-left-lazy.webp" data-src="images/banner-left.webp" alt="" width="242">
+</div>
 <div class="banners">
     <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/game-lazy.webp" data-src="images/game1.webp" alt="Tài xỉu 789club" width="242">
+            </div>
+            <div class="carousel-item">
+                <img src="images/game-lazy.webp" data-src="images/game2.webp" alt="Xóc đĩa 789club" width="242">
+            </div>
+        </div>
         <ol class="carousel-indicators">
             <li data-target="#bannergame" data-slide-to="0" class="active"></li>
             <li data-target="#bannergame" data-slide-to="1"></li>
         </ol>
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="images/banner-lazy.png" data-src="images/banner1.webp" alt="Tài xỉu 789club" width="242">
-            </div>
-            <div class="carousel-item">
-                <img src="images/banner-lazy.png" data-src="images/banner2.webp" alt="Xóc đĩa 789club" width="242">
-            </div>
-        </div>
     </div>
-    <div class="banners_col"><img src="images/thumb-col-lazy.png" data-src="images/thumb-col.png" alt=""></div>
 </div>
 <div id="alertModal" class="modal fade" role="dialog">
     <div class="modal-dialog">

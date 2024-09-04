@@ -26,8 +26,8 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Montserrat", sans-serif;
-  background: url("../images/bg-left.webp?v=7.0.4") bottom left no-repeat fixed, url("../images/bg.webp?v=7.0.4") top center no-repeat fixed;
-  background-size: auto 58%, 100% auto;
+  background: url("../images/bg.webp?v=7.0.4") top center no-repeat fixed;
+  background-size: cover;
   background-color: #1e0329;
   color: #fff;
   font-size: 14px;
@@ -137,7 +137,7 @@ header {
 
 .slogan {
   width: 50%;
-  margin: -0.5rem auto 0;
+  margin: -0.5rem auto .5rem;
 }
 
 #form .tab-content {
@@ -373,6 +373,7 @@ input:-webkit-autofill {
 img {
   margin: 0 auto;
   max-width: 100%;
+  width: 100%;
   height: auto;
   object-fit: contain;
 }
@@ -416,8 +417,8 @@ img {
 }
 
 .playonweb-pc {
-  padding-bottom: 1.5rem;
-  padding-top: 2.8rem;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
   display: none;
 }
 
@@ -431,7 +432,7 @@ img {
 }
 
 .icondown {
-  display: inline-block;
+  display: none;
   width: 30px;
   height: 38px;
   animation: downAnimation 0.4s linear infinite;
@@ -444,11 +445,11 @@ img {
 
 .social-list {
   position: fixed;
-  right: 1.1rem;
-  top: 1.2rem;
+  right: 2rem;
+  bottom: 1.2rem;
   display: flex;
-  flex-direction: column;
   z-index: 9;
+  gap: 1rem;
 }
 
 .icon-social {
@@ -456,39 +457,49 @@ img {
   display: inline-block;
   margin: 0;
   z-index: 99;
-  width: 60px;
-  height: 60px;
+  width: 50px;
+  height: 50px;
 }
 
-.icon-fb,
+/* .icon-fb,
 .icon-livechat {
   margin-top: 4px;
+} */
+
+.banner-left {
+  position: fixed;
+  bottom: 0;
+  left: 8rem;
+  width: 260px;
+  height: calc(64% + 2rem);
 }
 
 .banners {
   position: fixed;
   bottom: 0;
-  right: 4.4rem;
-  width: 242px;
-  height: calc(58% + 2rem);
+  right: 8rem;
+  width: 260px;
+  height: calc(63% + 2rem);
 }
 
 .banners .carousel-indicators {
   margin: 0px auto;
   position: unset;
-  padding-bottom: 2rem;
+  padding-top: 1rem;
 }
 
 .banners .carousel-indicators li {
   width: 8px;
   height: 8px;
-  background: #643894;
+  background: #ed59ff;
   border: none;
   border-radius: 100%;
 }
 
 .carousel-indicators li.active {
-  background: #5c8eca;
+  background: #c591ff;
+  border-radius: 25px;
+  width: 30px;
 }
 
 .banners_col {
@@ -869,6 +880,9 @@ small a {
   overflow: hidden;
   margin: 0px auto;
   position: relative;
+  border: 2px solid transparent;
+  border-radius: 1rem;
+  background: linear-gradient(to bottom, rgba(255,255,255,1) 0%, rgba(0,196,255,1) 42%, rgba(245,12,198,1) 100%) border-box;
 }
 
 .iframebox {
@@ -920,6 +934,16 @@ small a {
   display: inline-block;
   width: 72px;
   height: 72px;
+}
+
+.bt-iframes {
+  width: 100%;
+  margin: 0 auto; 
+  text-align: center;
+}
+
+.bt-iframes img {
+  width: 50%;
 }
 
 footer {
@@ -1053,15 +1077,15 @@ footer p span {
 }
 
 .ftbtn .ftchat {
-  background-image: url(../images/icon-chat.png?v=7.0.4);
+  background-image: url(../images/icon-chat.webp?v=7.0.4);
 }
 
 .ftbtn .ftfb {
-  background-image: url(../images/icon-fb.png?v=7.0.4);
+  background-image: url(../images/icon-fb.webp?v=7.0.4);
 }
 
 .ftbtn .fttele {
-  background-image: url(../images/icon-tele.png?v=7.0.4);
+  background-image: url(../images/icon-tele.webp?v=7.0.4);
 }
 
 .soundon {
@@ -1099,7 +1123,7 @@ footer p span {
 
   .playonweb-pc {
     padding-bottom: 6%;
-    padding-top: 9%;
+    padding-top: 6%;
   }
 
 }
@@ -1165,8 +1189,8 @@ footer p span {
   }
 
   .playonweb-pc {
-    padding-bottom: 1.5rem;
-    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
   }
 
   .icondown {
@@ -1174,28 +1198,23 @@ footer p span {
     height: 30px;
   }
 
-  .banners {
-    right: 3.8rem;
+  .banner-left {
     width: 235px;
+    height: calc(67% + 2rem);
+  }
+
+  .banners {
+    width: 235px;
+    height: calc(67% + 2rem);
   }
 
   .banners_col {
     width: 30px;
   }
 
-  .social-list {
-    top: 1rem;
-    right: 1rem;
-  }
-
   .icon-social {
     width: 48px;
     height: 48px;
-  }
-
-  .icon-fb,
-  .icon-livechat {
-    margin-top: 7px;
   }
 
   .iframebox {
@@ -1216,7 +1235,28 @@ footer p span {
 
 }
 
+@media (max-height: 726px) {
+  .banner-left {
+    width: 225px;
+    height: calc(64% + 2rem);
+  }
+
+  .banners {
+    width: 225px;
+    height: calc(64% + 2rem);
+  }
+  .playonweb-pc {
+    padding-bottom: 1.5rem;
+    padding-top: 1.5rem;
+  }
+}
+
 @media (max-width:1100px) {
+  body {
+    background: url(../images/bg-mobile.webp?v=7.0.4) top center no-repeat fixed;
+    background-size: cover;
+    background-color: #100120;
+  }
   #form .container,
   #main .container,
   header .container {
@@ -1227,6 +1267,10 @@ footer p span {
     right: 2rem;
   }
 
+  .banner-left {
+    left: 2rem;
+  }
+
   .iframebox {
     height: 255px !important;
   }
@@ -1235,14 +1279,22 @@ footer p span {
     max-height: 255px;
   }
 
+  .icondown {
+    display: inline-block;
+  }
+
+  .showtextpc {
+    display: none;
+  }
+
+  .showtextsp {
+    display: block;
+  }
+
 }
 
 @media (max-width:1000px) {
-  body {
-    background: url(../images/bg-mobile.png?v=7.0.4) top center no-repeat fixed;
-    background-size: cover;
-    background-color: #100120;
-  }
+  
 
   #form .container,
   #main .container,
@@ -1250,7 +1302,8 @@ footer p span {
     max-width: 490px;
   }
 
-  .banners {
+  .banners,
+  .banner-left {
     display: none;
   }
 
@@ -1335,14 +1388,6 @@ footer p span {
   .icondown {
     width: 28px;
     height: 30px;
-  }
-
-  .showtextpc {
-    display: none;
-  }
-
-  .showtextsp {
-    display: block;
   }
 
   .linkchtext {
@@ -1534,8 +1579,8 @@ footer p span {
 
 @media (max-width:480px) {
   body {
-    background: url(../images/bg-mobile.png?v=7.0.4) top center no-repeat;
-    background-size: 100% auto;
+    background: url(../images/bg-mobile.webp?v=7.0.4) top center no-repeat fixed;
+    background-size: cover;
     background-color: #120122;
   }
 
@@ -1546,12 +1591,8 @@ footer p span {
   #form {
     padding: 0 5px;
   }
-
-  .bxhiframe,
-  .iframebox,
-  .pridiv {
-    border: none;
-    border-radius: 0;
+  .bt-iframes {
+    margin-top: -.2rem;
   }
 
 }
@@ -1566,7 +1607,7 @@ footer p span {
   }
 
   #main {
-    margin-top: 1rem;
+    margin-top: .5rem;
   }
 
   .stylebtn {
@@ -1775,6 +1816,10 @@ footer p span {
 
   .pridiv {
     max-height: 100px;
+  }
+
+  .bt-iframes {
+    
   }
 
   #alertModal .modal-dialog .modal-content .modal-body {
