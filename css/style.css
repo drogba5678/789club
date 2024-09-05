@@ -27,7 +27,7 @@ body {
   padding: 0;
   font-family: "Montserrat", sans-serif;
   background: url("../images/bg.webp?v=8.0.0") top center no-repeat fixed;
-  background-size: 100% auto;
+  background-size: cover;
   background-color: #240422;
   color: #fff;
   font-size: 14px;
@@ -107,7 +107,7 @@ h3 {
 header .container,
 #form .container,
 #main .container {
-  max-width: 590px;
+  max-width: 620px;
 }
 
 article {
@@ -399,7 +399,7 @@ img {
 
 .playweb,
 .playweb-server {
-  width: 61%;
+  width: 70%;
 }
 
 .linkchmb {
@@ -419,6 +419,7 @@ img {
   padding-bottom: 2rem;
   padding-top: 2rem;
   display: none;
+  cursor: pointer;
 }
 
 .linkchpc {
@@ -456,8 +457,8 @@ img {
   display: inline-block;
   margin: 0;
   z-index: 99;
-  width: 50px;
-  height: 50px;
+  width: 60px;
+  height: 60px;
 }
 
 /* .icon-fb,
@@ -469,16 +470,16 @@ img {
   position: fixed;
   bottom: 0;
   left: 8rem;
-  width: 260px;
-  height: calc(64% + 2rem);
+  width: 300px;
+  height: calc(68% + 2rem);
 }
 
 .banners {
   position: fixed;
   bottom: 0;
   right: 8rem;
-  width: 260px;
-  height: calc(63% + 2rem);
+  width: 300px;
+  height: calc(67% + 2rem);
 }
 
 .banners .carousel-indicators {
@@ -1212,8 +1213,8 @@ footer p span {
   }
 
   .icon-social {
-    width: 48px;
-    height: 48px;
+    width: 54px;
+    height: 54px;
   }
 
   .iframebox {
@@ -1313,8 +1314,8 @@ footer p span {
   .icon-social {
     position: fixed;
     z-index: 99;
-    width: 35px;
-    height: 35px;
+    width: 42px;
+    height: 42px;
     margin-top: 0;
   }
 
@@ -1332,7 +1333,7 @@ footer p span {
   }
 
   .icon-fb {
-    top: 42px;
+    top: 50px;
     left: 13px;
   }
 
@@ -1692,6 +1693,9 @@ footer p span {
     background-size: 100% auto;
     background-color: #240422;
   }
+  article {
+    min-height: unset;
+  }
   #form .container,
   #main .container,
   header .container {
@@ -1699,20 +1703,33 @@ footer p span {
   }
 
   header {
-    padding-top: 5px;
+    padding-top: 3px;
   }
 
   .logo {
-    width: 20%;
+    width: 16%;
   }
 
   .slogan {
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.3rem;
     width: 50%;
   }
 
   .linkchtext {
+    font-size: 11px;
     margin-bottom: 0.5rem;
+  }
+
+  .linkchtext a, .linkchtext span {
+    font-size: 12px;
+  }
+
+  .linkchtext.linkchtext-ft {
+    font-size: 11px;
+  }
+
+  .linkchtext.linkchtext-ft a, .linkchtext.linkchtext-ft span {
+    font-size: 12px;
   }
 
   #form {
@@ -1816,6 +1833,7 @@ footer p span {
 
   .bt-iframes {
     margin-top: -.2rem;
+    margin-bottom: -.3rem;
   }
 
   .iframebox {
