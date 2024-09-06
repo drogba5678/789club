@@ -66,7 +66,7 @@
     <div class="copyright">©<?php echo date('Y');?> Bản Quyền Thuộc 789club</div>
 </footer>
 <div class="loading">
-    <img src="images/loading.gif" alt="Đang tải game" width="22" height="22">
+    <img src="images/loading.gif" alt="Đang tải game" style="width: 22px; height: 22px;">
 </div>
 <div class="banner-left">
     <img src="images/banner-left-lazy.webp" data-src="images/banner-left.webp" alt="" width="242">
