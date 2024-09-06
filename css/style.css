@@ -1219,7 +1219,7 @@ footer p span {
   }
 
   .banners {
-    left: 4rem;
+    right: 4rem;
     width: 235px;
     height: calc(64% + 2rem);
   }
@@ -1897,11 +1897,11 @@ footer p span {
   }
 
   .slogan {
-    margin-bottom: 2px;
+    margin-bottom: 5px;
   }
 
   .linkchtext {
-    margin-bottom: 6px;
+    margin-bottom: 12px;
   }
 
   #form .tab-content {
