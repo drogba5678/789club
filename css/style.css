@@ -1114,13 +1114,13 @@ footer p span {
 
 @media (max-width:1500px) {
   .banner-left {
-    left: 5rem;
+    left: 3rem;
     width: 270px;
     height: calc(64% + 2rem);
   }
 
   .banners {
-    right: 5rem;
+    right: 2rem;
     width: 270px;
     height: calc(63% + 2rem);
   }
@@ -1213,11 +1213,13 @@ footer p span {
   }
 
   .banner-left {
+    left: 5rem;
     width: 235px;
     height: calc(65% + 2rem);
   }
 
   .banners {
+    left: 4rem;
     width: 235px;
     height: calc(64% + 2rem);
   }
@@ -1251,13 +1253,13 @@ footer p span {
 
 @media (max-height: 726px) {
   .banner-left {
-    left: 7rem;
+    left: 5rem;
     width: 250px;
     height: calc(64% + 2rem);
   }
 
   .banners {
-    right: 7rem;
+    right: 4rem;
     width: 250px;
     height: calc(63% + 2rem);
   }
@@ -1724,7 +1726,7 @@ footer p span {
     background-color: #240422;
   }
   article {
-    min-height: unset;
+    min-height: unset !important;
   }
   #form .container,
   #main .container,
