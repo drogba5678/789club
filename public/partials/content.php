@@ -72,7 +72,7 @@
     <img src="images/banner-left-lazy.webp" data-src="images/banner-left.webp" alt="" width="242">
 </div>
 <div class="banners">
-    <div id="bannergame" class="carousel slide carousel-fade" data-ride="carousel">
+    <div id="bannergame" class="carousel slide" data-ride="carousel">
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <img src="images/game-lazy.webp" data-src="images/game1.webp" alt="Tài xỉu 789club" width="242">

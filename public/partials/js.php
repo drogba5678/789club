@@ -46,7 +46,7 @@
 }
       </script>
 <script>
-  var v = '8.0.1';
+  var v = '8.0.2';
 </script>
 <script src="/build/app.min.js?v=8.0.0"></script>
 <script async src="/build/lc.min.js"></script>

@@ -1112,6 +1112,20 @@ footer p span {
   display: none
 }
 
+@media (max-width:1500px) {
+  .banner-left {
+    left: 5rem;
+    width: 270px;
+    height: calc(64% + 2rem);
+  }
+
+  .banners {
+    right: 5rem;
+    width: 270px;
+    height: calc(63% + 2rem);
+  }
+}
+
 @media (min-height:890px) {
   header {
     padding-top: 2%;
@@ -1132,7 +1146,7 @@ footer p span {
   #form .container,
   #main .container,
   header .container {
-    max-width: 490px;
+    max-width: 540px;
   }
 
   header {
@@ -1200,12 +1214,12 @@ footer p span {
 
   .banner-left {
     width: 235px;
-    height: calc(67% + 2rem);
+    height: calc(65% + 2rem);
   }
 
   .banners {
     width: 235px;
-    height: calc(67% + 2rem);
+    height: calc(64% + 2rem);
   }
 
   .banners_col {
@@ -1237,13 +1251,15 @@ footer p span {
 
 @media (max-height: 726px) {
   .banner-left {
-    width: 225px;
+    left: 7rem;
+    width: 250px;
     height: calc(64% + 2rem);
   }
 
   .banners {
-    width: 225px;
-    height: calc(64% + 2rem);
+    right: 7rem;
+    width: 250px;
+    height: calc(63% + 2rem);
   }
   .playonweb-pc {
     padding-bottom: 1.5rem;
@@ -1682,6 +1698,20 @@ footer p span {
     max-height: 180px;
   }
 
+}
+
+
+@media (max-width:480px) and (min-height: 660px) {
+  .logo {
+    width: 28%;
+  }
+  .slogan {
+    width: 60%;
+    margin: 0 auto .5rem;
+  }
+  .stylebtn {
+    padding: 1.5rem 0;
+  }
 }
 
 @media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:landscape) {
