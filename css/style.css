@@ -578,6 +578,8 @@ small a {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
 }
 
 @-webkit-keyframes btnAnimation {
