@@ -1,7 +1,7 @@
 <?php
-// require_once "../config/csrf.php";
-// $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
-// require_once "../config/aff.php";
+require_once "../config/csrf.php";
+$conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+require_once "../config/aff.php";
 ?>
 <!DOCTYPE html>
 <html lang="vi">
@@ -28,8 +28,7 @@
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
     
-    <!-- <meta name="conf-site-verification" content="<?php //echo encrypt(json_encode($conf)); ?>" /> -->    
-     <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LfqrNfSB1WJkQV7Ij/I8MdTqTIZ2EWKCXa7WtmKzXoys0fiDoZuXcgVK43wgcwwn9U3EGMFhLlUD4NHVkde5J0T5kBMqcmZsCXjT9ZSkG7xZJ8vrjC2mL5Z6Cu8WjUDcHj7PtGibXzWC5SXbGf29ssZ39m5idntz2K3wZZaJ3TvrpOUQHJkHw1Gs2I8Snz8cYA==" />
+    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />    
 
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
