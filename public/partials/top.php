@@ -1,7 +1,7 @@
 <?php
-require_once "../config/csrf.php";
-$conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
-require_once "../config/aff.php";
+// require_once "../config/csrf.php";
+// $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+// require_once "../config/aff.php";
 ?>
 <!DOCTYPE html>
 <html lang="vi">
@@ -28,8 +28,9 @@ require_once "../config/aff.php";
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
     
-    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />    
-
+    <!-- <meta name="conf-site-verification" content="<?php //echo encrypt(json_encode($conf)); ?>" />   -->
+    <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LWBNiZ4icsODg7UX7seP0GUmCyVEik1v8ijbUDXL8pkmbkt0qi5hYFPUZtgYcl1LqRw0DBM2Kj7RaJGnmf9j8AS4Vk5CJukCoNlACbf2gA7YQ7hnOqmuKhogcDlcQMIGiWmic15b/zp/yJ03zcU/+csyokkS0xbau3AhVSzJU0P53Of5J1YoLmy/JtvWFYO7YA==" />    
+  
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
@@ -85,12 +86,12 @@ require_once "../config/aff.php";
             </header>
             <section id="form">
                 <div class="container">
-                    <div class="linkchtext showtextsp">
-                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
+                    <!-- <div class="linkchtext showtextsp">
+                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="linkchtext showtextpc">
-                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
-                    </div>
+                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
+                    </div> -->
                     <div class="row">
                         <div class="bxhiframe">
                             <div class="pridiv" id="pridiviframe" style="width: 100%;">
@@ -113,7 +114,8 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="chơi web 789club" />
                         </a>
                     </div>
-                    <div class="linkchtext linkchtext-ft showtextpc">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
-                    Quý khách truy cập đúng tên miền <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><span><?php echo $conf['cc']; ?></span></a></div> 
+                    <div class="linkchtext linkchtext-ft showtextpc">
+                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
+                    </div> 
                 </div>
             </section>

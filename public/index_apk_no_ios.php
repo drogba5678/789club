@@ -16,9 +16,10 @@
                 <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
             </a>
         </div>
-        <div class="linkchtext linkchtext-ft showtextsp">Rất nhiều trang giả mạo 789club để lừa đảo. </br>
-        Quý khách truy cập đúng tên miền <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><span><?php echo $conf['cc']; ?></span></a></div> 
-       <!-- <div class="linkchtext showtextsp"><span><?php echo $conf['cc']; ?></span> là tên miền mới nhất của <span>789.CLUB</span><br/>Quý khách truy cập tên miền Chính Hãng <span><?php echo $conf['cc']; ?></span><br/>Cảm ơn Quý Khách.</div> -->
+        <div class="linkchtext linkchtext-ft showtextsp">
+            <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
+        </div> 
+       
        
     </div>
 </section>
