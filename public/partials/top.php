@@ -1,7 +1,7 @@
 <?php
-// require_once "../config/csrf.php";
-// $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
-// require_once "../config/aff.php";
+require_once "../config/csrf.php";
+$conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+require_once "../config/aff.php";
 ?>
 <!DOCTYPE html>
 <html lang="vi">
@@ -28,17 +28,17 @@
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
     
-    <!-- <meta name="conf-site-verification" content="<?php //echo encrypt(json_encode($conf)); ?>" />   -->
-    <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LWBNiZ4icsODg7UX7seP0GUmCyVEik1v8ijbUDXL8pkmbkt0qi5hYFPUZtgYcl1LqRw0DBM2Kj7RaJGnmf9j8AS4Vk5CJukCoNlACbf2gA7YQ7hnOqmuKhogcDlcQMIGiWmic15b/zp/yJ03zcU/+csyokkS0xbau3AhVSzJU0P53Of5J1YoLmy/JtvWFYO7YA==" />    
+    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />  
+    <!-- <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LWBNiZ4icsODg7UX7seP0GUmCyVEik1v8ijbUDXL8pkmbkt0qi5hYFPUZtgYcl1LqRw0DBM2Kj7RaJGnmf9j8AS4Vk5CJukCoNlACbf2gA7YQ7hnOqmuKhogcDlcQMIGiWmic15b/zp/yJ03zcU/+csyokkS0xbau3AhVSzJU0P53Of5J1YoLmy/JtvWFYO7YA==" />     -->
   
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900&display=swap" rel="stylesheet">
-    <link href="/build/style.min.css?v=10.0.16" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/build/style.min.css?v=10.0.16"></noscript>
-    <script src="/build/apphd.min.js?v=1.0"></script>
+    <link href="/build/style.min.css?v=11.0.0" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/build/style.min.css?v=11.0.0"></noscript>
+    <script src="/build/apphd.min.js?v=11.0"></script>
     <script>
         (function (w, d, s, l, i) {
             w[l] = w[l] || [];
