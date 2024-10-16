@@ -1872,7 +1872,7 @@ footer p span {
   }
 
   .stylebtn {
-    padding: 0.4rem 0;
+    padding: 0.3rem 0;
   }
 
   .linkchmb {
@@ -1884,8 +1884,8 @@ footer p span {
   }
 
   .bt-iframes {
-    margin-top: -.2rem;
-    margin-bottom: -.3rem;
+    margin-top: -.3rem;
+    margin-bottom: -.1rem;
   }
 
   .iframebox {
@@ -1913,11 +1913,11 @@ footer p span {
 
 @media only screen and (max-height:360px) and (orientation:landscape) {
   header {
-    padding-top: 10px;
+    padding-top: 6px;
   }
 
   .slogan {
-    margin-bottom: 1rem;
+    margin-bottom: .8rem;
   }
 
   .linkchtext {
@@ -1988,7 +1988,7 @@ footer p span {
 
 @media only screen and (max-height:280px) and (orientation:landscape) {
   header {
-    padding-top: 5px;
+    padding-top: 4px;
   }
   .slogan {
     margin-bottom: .6rem;

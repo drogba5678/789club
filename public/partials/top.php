@@ -36,8 +36,8 @@ require_once "../config/aff.php";
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900&display=swap" rel="stylesheet">
-    <link href="/build/style.min.css?v=11.0.2" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/build/style.min.css?v=11.0.2"></noscript>
+    <link href="/build/style.min.css?v=11.0.3" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/build/style.min.css?v=11.0.3"></noscript>
     <script src="/build/apphd.min.js?v=11.0"></script>
     <script>
         (function (w, d, s, l, i) {
