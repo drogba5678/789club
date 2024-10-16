@@ -1,7 +1,7 @@
 <?php
-require_once "../config/csrf.php";
-$conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
-require_once "../config/aff.php";
+// require_once "../config/csrf.php";
+// $conf = json_decode(file_get_contents("/home/webapp/conf-domain/conf.json"), true);
+// require_once "../config/aff.php";
 ?>
 <!DOCTYPE html>
 <html lang="vi">
@@ -28,8 +28,8 @@ require_once "../config/aff.php";
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
     
-    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />  
-    <!-- <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LWBNiZ4icsODg7UX7seP0GUmCyVEik1v8ijbUDXL8pkmbkt0qi5hYFPUZtgYcl1LqRw0DBM2Kj7RaJGnmf9j8AS4Vk5CJukCoNlACbf2gA7YQ7hnOqmuKhogcDlcQMIGiWmic15b/zp/yJ03zcU/+csyokkS0xbau3AhVSzJU0P53Of5J1YoLmy/JtvWFYO7YA==" />     -->
+    <!-- <meta name="conf-site-verification" content="<?php //echo encrypt(json_encode($conf)); ?>" />   -->
+    <meta name="conf-site-verification" content="W+bMnJMLo93Q76o4Muca17+4QCXmTJ3X24W13GJzZSblJBnE8E4k7zA9PjnLfdBbjAN+cx4UUn4h4DI5I0k5LWBNiZ4icsODg7UX7seP0GUmCyVEik1v8ijbUDXL8pkmbkt0qi5hYFPUZtgYcl1LqRw0DBM2Kj7RaJGnmf9j8AS4Vk5CJukCoNlACbf2gA7YQ7hnOqmuKhogcDlcQMIGiWmic15b/zp/yJ03zcU/+csyokkS0xbau3AhVSzJU0P53Of5J1YoLmy/JtvWFYO7YA==" />    
   
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
@@ -37,7 +37,7 @@ require_once "../config/aff.php";
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900&display=swap" rel="stylesheet">
     <link href="/build/style.min.css?v=11.0.0" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/build/style.min.css?v=11.0.0"></noscript>
+    <noscript><link rel="stylesheet" href="/build/style.min.css?v=11.0.1"></noscript>
     <script src="/build/apphd.min.js?v=11.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -63,7 +63,7 @@ require_once "../config/aff.php";
     <div class="social-list">
         <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social-lazy.webp" data-src="images/icon-tele.webp" alt=""></a>
         <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-fb.webp" alt=""></a>
-        <a href="javascript:;" class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-chat.webp" alt=""></a>
+        <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-chat.webp" alt=""></a>
     </div>
     <article>
         <main>
@@ -87,10 +87,10 @@ require_once "../config/aff.php";
             <section id="form">
                 <div class="container">
                     <!-- <div class="linkchtext showtextsp">
-                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
+                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php //echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
                     </div>
                     <div class="linkchtext showtextpc">
-                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
+                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php //echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
                     </div> -->
                     <div class="row">
                         <div class="bxhiframe">

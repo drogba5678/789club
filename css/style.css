@@ -416,7 +416,7 @@ img {
 }
 
 .playonweb-pc {
-  padding-bottom: 2rem;
+  padding-bottom: 1.5rem;
   padding-top: 3rem;
   display: none;
   cursor: pointer;
@@ -1128,7 +1128,7 @@ footer p span {
   }
 
   .playonweb-pc {
-    padding-bottom: 10%;
+    padding-bottom: 5%;
     padding-top: 10%;
   }
 
@@ -1642,11 +1642,11 @@ footer p span {
   }
 
   #main {
-    margin-top: .5rem;
+    margin-top: 1.2rem;
   }
 
   .stylebtn {
-    padding: 0.7rem 0;
+    padding: .8rem 0;
   }
 
   .linkchmb {
@@ -1720,16 +1720,19 @@ footer p span {
 }
 
 
-@media (max-width:480px) and (min-height: 680px) {
+@media (max-width:360px) and (min-height: 660px) {
   .logo {
     width: 28%;
+  }
+  #main {
+    margin-top: 1.8rem;
   }
   .slogan {
     width: 60%;
     margin: 0 auto 2rem;
   }
   .stylebtn {
-    padding: 1rem 0;
+    padding: 1.3rem 0;
   }
 }
 
@@ -1752,7 +1755,7 @@ footer p span {
   }
 
   header {
-    padding-top: 3px;
+    padding-top: 10px;
   }
 
   .logo {
@@ -1877,7 +1880,7 @@ footer p span {
   }
 
   .bxhiframe {
-    max-width: 300px;
+    max-width: 272px;
   }
 
   .bt-iframes {
@@ -1886,11 +1889,11 @@ footer p span {
   }
 
   .iframebox {
-    height: 100px !important;
+    height: 150px !important;
   }
 
   .pridiv {
-    max-height: 100px;
+    max-height: 150px;
   }
 
   .soundoff, .soundon {
@@ -1910,7 +1913,7 @@ footer p span {
 
 @media only screen and (max-height:360px) and (orientation:landscape) {
   header {
-    padding-top: 0;
+    padding-top: 10px;
   }
 
   .slogan {
@@ -1944,7 +1947,7 @@ footer p span {
   }
 
   .bxhiframe {
-    max-width: 200px;
+    max-width: 220px;
   }
 
   .btn-store {
@@ -1974,11 +1977,34 @@ footer p span {
   }
 
   .iframebox {
-    height: 80px !important;
+    height: 120px !important;
   }
 
   .pridiv {
-    max-height: 80px;
+    max-height: 120px;
   }
 
+}
+
+@media only screen and (max-height:360px) and (orientation:landscape) {
+  header {
+    padding-top: 5px;
+  }
+  .slogan {
+    margin-bottom: .6rem;
+  }
+  .stylebtn {
+    padding: 0.2rem 0;
+  }
+  .bxhiframe {
+    max-width: 200px;
+  }
+
+  .iframebox {
+    height: 100px !important;
+  }
+
+  .pridiv {
+    max-height: 100px;
+  }
 }
