@@ -1,31 +1,45 @@
-<?php include ("partials/top.php"); ?>
+<?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-    <div id="android" class="row stylebtn">
-            <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow" name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-                <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
+        <div id="android" class="row stylebtn">
+            <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
+                name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
+                <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android"
+                    width="100%" />
             </a>
         </div>
         <div class="row stylebtn" id="android">
-            <a href="javascript:;" onclick="onPlayWeb(this);" name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store playweb">
-                <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến" width="100%" />
+            <a href="javascript:;" onclick="onPlayWeb(this);"
+                name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                class="store playweb">
+                <img src="images/btn-dl.png" data-src="images/btn-playweb.webp"
+                    alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                    width="100%" />
             </a>
         </div>
         <div id="ios" class="row stylebtn">
-            <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020" class="store btn-store">
+            <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
+                name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                class="store btn-store">
                 <img src="images/btn-dl.png" data-src="images/btn-ios.webp" alt="tải 789 club Ios" width="100%" />
             </a>
             <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
         </div>
         <div class="linkchtext linkchtext-ft showtextsp">
-            <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
-        </div> 
-        
-        
+            Quý khách lưu ý sử dụng tên miền an toàn <a class="text-after"
+                href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
+            <br />
+            Truy cập <a href="https://789.club">789.club</a>
+            để kiểm tra tên miền chính hãng.
+        </div>
+
+
     </div>
 </section>
 </main>
-    <div class="bttomses"><div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div></div>
+<div class="bttomses">
+    <div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div>
+</div>
 </article>
 <section id="huongdan">
     <div class="container">
@@ -50,7 +64,7 @@
         </div>
     </div>
 </section>
-<?php include ("partials/content.php"); ?>
+<?php include("partials/content.php"); ?>
 <script>
     var isCHPlay = false;
     var isAppStore = true;
@@ -59,5 +73,7 @@
     var isAndroid = false;
     var isIos = true;
 </script>
-<?php include ("partials/js.php"); ?>
-</body></html>
+<?php include("partials/js.php"); ?>
+</body>
+
+</html>

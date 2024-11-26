@@ -27,16 +27,17 @@ require_once "../config/aff.php";
     <link rel="shortcut icon" href="/apple-icon.png" type="image/png">
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
-    
-    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />  
-  
+    <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
+
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900&display=swap" rel="stylesheet">
     <link href="/build/style.min.css?v=11.0.3" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/build/style.min.css?v=11.0.3"></noscript>
+    <noscript>
+        <link rel="stylesheet" href="/build/style.min.css?v=11.0.3">
+    </noscript>
     <script src="/build/apphd.min.js?v=11.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -60,9 +61,14 @@ require_once "../config/aff.php";
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
-        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele" aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img src="images/icon-social-lazy.webp" data-src="images/icon-tele.webp" alt=""></a>
-        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb" aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-fb.webp" alt=""></a>
-        <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img src="images/icon-social-lazy.webp" data-src="images/icon-chat.webp" alt=""></a>
+        <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
+            aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
+                src="images/icon-social-lazy.webp" data-src="images/icon-tele.webp" alt=""></a>
+        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
+            aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img
+                src="images/icon-social-lazy.webp" data-src="images/icon-fb.webp" alt=""></a>
+        <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
+                src="images/icon-social-lazy.webp" data-src="images/icon-chat.webp" alt=""></a>
     </div>
     <article>
         <main>
@@ -113,8 +119,12 @@ require_once "../config/aff.php";
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="chơi web 789club" />
                         </a>
                     </div>
-                    <div class="linkchtext linkchtext-ft showtextpc">
-                        <a href="https://<?php echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
-                    </div> 
+                    <div class="linkchtext linkchtext-ft showtextpc">Quý khách lưu ý sử dụng tên miền an toàn <a
+                            class="text-after"
+                            href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
+                        <br />
+                        Truy cập <a href="https://789.club"><?php echo $conf['cc']; ?>789.club</a>
+                        để kiểm tra tên miền chính hãng.
+                    </div>
                 </div>
             </section>
