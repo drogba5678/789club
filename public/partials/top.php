@@ -123,7 +123,7 @@ require_once "../config/aff.php";
                             class="text-after"
                             href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
                         <br />
-                        Truy cập <a href="https://789.club"><?php echo $conf['cc']; ?>789.club</a>
+                        Truy cập <a href="https://789.club">789.club</a>
                         để kiểm tra tên miền chính hãng.
                     </div>
                 </div>
