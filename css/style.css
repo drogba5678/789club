@@ -1172,7 +1172,7 @@ footer p span {
   top: 5%;
   width: 13px;
   height: 13px;
-  background: url(../images/icon-checks.png) center no-repeat;
+  background: url(../images/icon-checks.png?v=8.0.0) center no-repeat;
   background-size: contain;
 }
 
