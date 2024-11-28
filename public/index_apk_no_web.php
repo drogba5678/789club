@@ -1,14 +1,15 @@
 <?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <div id="android" class="row stylebtn">
+        <div id="android" class="row stylebtn stylebtnvpn">
             <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                 name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
                 <img src="images/btn-dl.png" data-src="images/btn-android.png" alt="tải 789 Club android"
                     width="100%" />
             </a>
+            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
         </div>
-        <div class="row stylebtn" id="android">
+        <div class="row stylebtn stylebtnvpn" id="android">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">
@@ -17,7 +18,7 @@
                     width="100%" />
             </a>
         </div>
-        <div id="ios" class="row stylebtn">
+        <div id="ios" class="row stylebtn stylebtnvpn">
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">

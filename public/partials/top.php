@@ -34,11 +34,11 @@ require_once "../config/aff.php";
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,700,900&display=swap" rel="stylesheet">
-    <link href="/build/style.min.css?v=11.0.4" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="/build/style.min.css?v=12.0.0" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
-        <link rel="stylesheet" href="/build/style.min.css?v=11.0.4">
+        <link rel="stylesheet" href="/build/style.min.css?v=12.0.0">
     </noscript>
-    <script src="/build/apphd.min.js?v=11.0"></script>
+    <script src="/build/apphd.min.js?v=12.0"></script>
     <script>
         (function (w, d, s, l, i) {
             w[l] = w[l] || [];
@@ -81,22 +81,15 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                     </div>
-                    <div class="row">
-                        <div class="col-12">
-                            <div class="slogan"><img src="images/slogan-lazy.png" data-src="images/slogan.png" alt="">
-                            </div>
-                        </div>
+                    <div class="linkchtext linkchtexttop"> <a target="_blank" rel="nofollow noopener sponsored"
+                            href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"
+                            class="text-after">789club.top</a> là tên miền chuyển hướng từ <a
+                            href="https://789.club">789.club</a>
                     </div>
                 </div>
             </header>
             <section id="form">
                 <div class="container">
-                    <!-- <div class="linkchtext showtextsp">
-                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php //echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
-                    </div>
-                    <div class="linkchtext showtextpc">
-                        <a href="https://<?php //echo $conf['cc']. $_SERVER['REQUEST_URI']; ?>"><?php //echo $conf['cc']; ?></a> là địa chỉ Chính Hãng duy nhất
-                    </div> -->
                     <div class="row">
                         <div class="bxhiframe">
                             <div class="pridiv" id="pridiviframe" style="width: 100%;">
@@ -114,7 +107,7 @@ require_once "../config/aff.php";
                             <img src="images/bottom-iframes-lazy.webp" data-src="images/bottom-iframes.webp" alt="" />
                         </div>
                     </div>
-                    <div class="row playonweb-pc active">
+                    <div class="row playonweb-pc active btn1111">
                         <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
                             <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="chơi web 789club" />
                         </a>

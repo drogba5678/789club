@@ -59,28 +59,23 @@ h3 {
   width: 100%;
 }
 
-.linkchtext {
+.linkchtext,
+.linkchtext-ft,
+.linkchtextform,
+.linkchtext span {
   color: #fff;
   text-align: center;
   width: 100%;
-  font-size: 18px;
+  font-size: 16px;
   margin-bottom: 2rem;
 }
 
-.linkchtext span,
-.linkchtext a {
+.linkchtext a,
+.linkchtext-ft a,
+.linkchtextform a {
   text-transform: uppercase;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
-}
-
-.linkchtext.linkchtext-ft {
-  font-size: 17px;
-}
-
-.linkchtext.linkchtext-ft span,
-.linkchtext.linkchtext-ft a {
-  font-size: 19px;
 }
 
 .linkchtext a {
@@ -436,10 +431,16 @@ img {
 }
 
 .playonweb-pc {
-  padding-bottom: 1.5rem;
-  padding-top: 3rem;
+  margin-top: 3rem;
   display: none;
   cursor: pointer;
+}
+
+.playonweb-pc.btn1111 {
+  background: url(../images/line.png?v=8.0.0) top center no-repeat;
+  background-size: 100% 2px;
+  padding: 3rem 0 0.5rem;
+  margin-bottom: 0;
 }
 
 .linkchpc {
@@ -491,15 +492,15 @@ img {
   bottom: 0;
   left: 8rem;
   width: 300px;
-  height: calc(65% + 2rem);
+  height: calc(68% + 2rem);
 }
 
 .banners {
   position: fixed;
   bottom: 0;
   right: 8rem;
-  width: 300px;
-  height: calc(65% + 2rem);
+  width: 280px;
+  height: calc(68% + 2rem);
 }
 
 .banners .carousel-indicators {
@@ -1156,6 +1157,10 @@ footer p span {
   display: none;
 }
 
+.text-after {
+  margin-right: 16px;
+}
+
 .text-after a {
   text-transform: uppercase;
   display: inline-block;
@@ -1176,7 +1181,18 @@ footer p span {
   background-size: contain;
 }
 
+.show {
+  display: block;
+}
+.hide {
+  display: none;
+}
+
 @media (min-height: 890px) {
+  #main {
+    margin-top: 2rem;
+  }
+
   header {
     padding-top: 2%;
   }
@@ -1185,8 +1201,12 @@ footer p span {
     margin: 0 auto 6rem;
   }
 
-  .linkchtext {
-    margin-bottom: 8%;
+  .linkchtextform {
+    margin-bottom: 0;
+  }
+
+  .stylebtn {
+    padding: 0rem 0 1rem;
   }
 
   .playonweb-pc {
@@ -1199,13 +1219,13 @@ footer p span {
   .banner-left {
     left: 3rem;
     width: 270px;
-    height: calc(64% + 2rem);
+    height: calc(68% + 2rem);
   }
 
   .banners {
     right: 3rem;
-    width: 270px;
-    height: calc(64% + 2rem);
+    width: 250px;
+    height: calc(68% + 2rem);
   }
   .slogan {
     margin: -0.5rem auto 3.5rem;
@@ -1277,8 +1297,11 @@ footer p span {
   }
 
   .playonweb-pc {
-    padding-bottom: 2rem;
-    padding-top: 3rem;
+    margin-top: 2rem;
+  }
+
+  .playonweb-pc.btn1111 {
+    padding: 2rem 0 0.5rem;
   }
 
   .icondown {
@@ -1288,14 +1311,14 @@ footer p span {
 
   .banner-left {
     left: 5rem;
-    width: 235px;
-    height: calc(61% + 2rem);
+    width: 255px;
+    height: calc(68% + 2rem);
   }
 
   .banners {
     right: 5.5rem;
     width: 235px;
-    height: calc(61% + 2rem);
+    height: calc(68% + 2rem);
   }
 
   .banners_col {
@@ -1313,10 +1336,16 @@ footer p span {
 
   .linkchtext {
     margin-bottom: 2rem;
+    font-size: 16px;
   }
 
   .pridiv {
     max-height: 270px;
+  }
+
+  .linkchtext a,
+  .linkchtext span {
+    font-size: 18px;
   }
 
   .linkchtext.linkchtext-ft {
@@ -1330,14 +1359,14 @@ footer p span {
   }
   .banner-left {
     left: 5rem;
-    width: 250px;
-    height: calc(64% + 2rem);
+    width: 265px;
+    height: calc(69% + 2rem);
   }
 
   .banners {
     right: 5.5rem;
-    width: 250px;
-    height: calc(64% + 2rem);
+    width: 240px;
+    height: calc(69% + 2rem);
   }
   .playonweb-pc {
     padding-bottom: 1.5rem;
@@ -1359,10 +1388,70 @@ footer p span {
 
   .banners {
     right: 2rem;
+    display: none;
   }
 
   .banner-left {
     left: 2rem;
+    display: none;
+  }
+
+  .linkchtext a,
+  .linkchtext {
+    font-size: 14px;
+  }
+
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
+  .linkchtext span,
+  .linkchtext,
+  .linkchtext-ft a {
+    font-size: 13px;
+  }
+
+  .linkchtext.linkchtext-ftn {
+    margin-top: 0.5rem;
+  }
+
+  .linkchtextform {
+    margin: 2rem 0 0;
+    padding-top: 1rem;
+    background: url(../images/line.png?v=8.0.0) top center no-repeat;
+    background-size: 80% 2px;
+  }
+
+  .linkchtextform {
+    margin: 2rem 0 0;
+    padding-top: 1rem;
+    background: url(../images/line.png?v=8.0.0) top center no-repeat;
+    background-size: 80% 2px;
+  }
+
+  .text-afterform {
+    position: relative;
+  }
+
+  .text-afterform::after {
+    content: "";
+    position: absolute;
+    right: -27%;
+    top: 0%;
+    width: 16px;
+    height: 16px;
+    background: url(../images/icon-dl.png?v=8.0.0) center no-repeat;
+    background-size: contain;
+  }
+
+  .stylebtn {
+    padding: 0 0 1rem;
+    background: url(../images/line.png?v=8.0.0) bottom center no-repeat;
+    background-size: 80% 2px;
+  }
+
+  .stylebtnvpn {
+    padding: 1rem 0;
+    background: transparent;
   }
 
   .iframebox {
@@ -1377,25 +1466,15 @@ footer p span {
     display: inline-block;
   }
 
-  .showtextpc {
-    display: none;
-  }
-
-  .showtextsp {
-    display: block;
-  }
-
-  .linkchtext.linkchtext-ft {
-    font-size: 13px;
-  }
-
-  .linkchtext.linkchtext-ft a,
-  .linkchtext.linkchtext-ft span {
-    font-size: 15px;
-  }
-
   .text-after::after {
     right: -14%;
+    top: -6%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .showtextsp {
+    display: block;
   }
 }
 
@@ -1494,22 +1573,18 @@ footer p span {
     height: 20px;
   }
 
+  .linkchtext a,
   .linkchtext {
     font-size: 13px;
   }
 
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
   .linkchtext span,
-  .linkchtext a {
-    font-size: 14px;
-  }
-
-  .linkchtext.linkchtext-ft {
+  .linkchtext,
+  .linkchtext-ft a {
     font-size: 12px;
-  }
-
-  .linkchtext.linkchtext-ft span,
-  .linkchtext.linkchtext-ft a {
-    font-size: 13px;
   }
 
   .logoft {
@@ -1532,6 +1607,11 @@ footer p span {
 
   .text-after::after {
     right: -16%;
+  }
+
+  .text-afterform::after {
+    width: 14px;
+    height: 14px;
   }
 }
 
@@ -1636,7 +1716,7 @@ footer p span {
     max-height: 240px;
   }
 
-  .stylemain header {
+  /* .stylemain header {
     padding-top: 1.4rem;
   }
 
@@ -1646,34 +1726,56 @@ footer p span {
 
   .stylemain .pridiv {
     max-height: 230px;
-  }
+  } */
 
   .linkchtext {
     margin-bottom: 1.2rem;
+  }
+
+  .linkchtextform {
+    padding-top: 1rem;
+    margin: 2rem 0 0;
+  }
+
+  .stylebtn {
+    padding: 0.2rem 0 1rem;
   }
 
   .linkchtext a {
     text-underline-offset: 2px;
   }
 
-  .stylemain .stylebtn {
+  .text-afterform::after {
+    right: -26%;
+    top: 8%;
+  }
+
+  /* .stylemain .stylebtn {
     padding: 1.8rem 0;
   }
 
   .stylemain .linkchtext {
     margin-bottom: 2.5rem;
-  }
+  } */
 
   .linkchtext.linkchtext-ft {
     font-size: 13px;
     margin-bottom: 10px !important;
   }
 
+  .text-after {
+    margin-right: 14px;
+  }
+
   .text-after::after {
-    right: -15%;
+    right: -14%;
     top: -10%;
     width: 11px;
     height: 11px;
+  }
+
+  .stylebtnvpn {
+    padding: 1.5rem 0 0.5rem;
   }
 
   footer {
@@ -1723,12 +1825,21 @@ footer p span {
     margin-bottom: 1.2rem;
   }
 
+  .linkchtextform {
+    padding-top: 0.8rem;
+    margin: 2rem 0 0;
+  }
+
   #main {
     margin-top: 1.2rem;
   }
 
   .stylebtn {
-    padding: 0.8rem 0;
+    padding: 0 0 0.8rem;
+  }
+
+  .stylebtnvpn {
+    padding-top: 1.5rem;
   }
 
   .linkchmb {
@@ -1743,7 +1854,7 @@ footer p span {
     max-height: 210px;
   }
 
-  .stylemain header {
+  /* .stylemain header {
     padding-top: 1rem;
   }
 
@@ -1753,23 +1864,46 @@ footer p span {
 
   .stylemain .pridiv {
     max-height: 210px;
-  }
+  } */
 
-  .stylemain .stylebtn {
+  /* .stylemain .stylebtn {
     padding: 1.7rem 0;
   }
 
   .stylemain .linkchtext {
     margin-bottom: 2.5rem;
+  } */
+
+  .linkchtext a,
+  .linkchtext {
+    font-size: 12px;
   }
 
-  .linkchtext.linkchtext-ft {
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
+  .linkchtext span,
+  .linkchtext,
+  .linkchtext-ft a {
     font-size: 11px;
   }
 
-  .linkchtext.linkchtext-ft a,
-  .linkchtext.linkchtext-ft span {
-    font-size: 12px;
+  .text-after {
+    margin-right: 12px;
+  }
+
+  .text-after::after {
+    right: -14%;
+    top: -10%;
+    width: 10px;
+    height: 10px;
+  }
+
+  .text-afterform::after {
+    right: -28%;
+    top: 0%;
+    width: 13px;
+    height: 13px;
   }
 }
 
@@ -1777,29 +1911,18 @@ footer p span {
 }
 
 @media (max-width: 360px) {
+  .linkchtext a,
   .linkchtext {
-    font-size: 10px;
+    font-size: 11px;
   }
 
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
   .linkchtext span,
-  .linkchtext a {
+  .linkchtext,
+  .linkchtext-ft a {
     font-size: 10px;
-  }
-
-  .linkchtext.linkchtext-ft {
-    font-size: 10px;
-  }
-
-  .linkchtext.linkchtext-ft span,
-  .linkchtext.linkchtext-ft a {
-    font-size: 10px;
-  }
-
-  .text-after::after {
-    right: -16%;
-    top: -10%;
-    width: 10px;
-    height: 10px;
   }
 
   .iframebox {
@@ -1808,6 +1931,13 @@ footer p span {
 
   .pridiv {
     max-height: 180px;
+  }
+
+  .text-afterform::after {
+    right: -34%;
+    top: -4%;
+    width: 12px;
+    height: 12px;
   }
 }
 
@@ -1821,9 +1951,6 @@ footer p span {
   .slogan {
     width: 60%;
     margin: 0 auto 2rem;
-  }
-  .stylebtn {
-    padding: 1.3rem 0;
   }
 }
 
@@ -1859,29 +1986,43 @@ footer p span {
   }
 
   .linkchtext {
-    font-size: 11px;
-    margin-bottom: 0.5rem;
+    margin-bottom: 1rem;
   }
 
   .linkchtext a,
-  .linkchtext span {
+  .linkchtext {
     font-size: 11px;
   }
 
-  .linkchtext.linkchtext-ft {
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
+  .linkchtext span,
+  .linkchtext,
+  .linkchtext-ft a {
     font-size: 10px;
   }
 
-  .linkchtext.linkchtext-ft a,
-  .linkchtext.linkchtext-ft span {
-    font-size: 11px;
+  .linkchtextform {
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-top: 0.5rem;
+  }
+
+  .text-after {
+    margin-right: 12px;
   }
 
   .text-after::after {
-    right: -16%;
-    top: -16%;
-    width: 11px;
-    height: 11px;
+    right: -15%;
+    top: -10%;
+    width: 10px;
+    height: 10px;
+  }
+
+  .text-afterform::after {
+    right: -30%;
+    top: 0;
   }
 
   #form {
@@ -1968,11 +2109,15 @@ footer p span {
   }
 
   #main {
-    margin-top: 0.2rem;
+    margin-top: 1rem;
   }
 
   .stylebtn {
-    padding: 0.3rem 0;
+    padding: 0 0 0.5rem;
+  }
+
+  .stylebtnvpn {
+    padding: 1rem 0 0.8rem;
   }
 
   .linkchmb {
@@ -2020,10 +2165,6 @@ footer p span {
     margin-bottom: 0.8rem;
   }
 
-  .linkchtext {
-    margin-bottom: 12px;
-  }
-
   #form .tab-content {
     padding-top: 1.1rem;
   }
@@ -2059,22 +2200,18 @@ footer p span {
     width: 39%;
   }
 
+  .linkchtext a,
   .linkchtext {
-    font-size: 10px;
+    font-size: 11px;
   }
 
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
   .linkchtext span,
-  .linkchtext a {
-    font-size: 11px;
-  }
-
-  .linkchtext.linkchtext-ft {
+  .linkchtext,
+  .linkchtext-ft a {
     font-size: 10px;
-  }
-
-  .linkchtext.linkchtext-ft a,
-  .linkchtext.linkchtext-ft span {
-    font-size: 11px;
   }
 
   .iframebox {
@@ -2083,28 +2220,5 @@ footer p span {
 
   .pridiv {
     max-height: 120px;
-  }
-}
-
-@media only screen and (max-height: 280px) and (orientation: landscape) {
-  header {
-    padding-top: 4px;
-  }
-  .slogan {
-    margin-bottom: 0.6rem;
-  }
-  .stylebtn {
-    padding: 0.2rem 0;
-  }
-  .bxhiframe {
-    max-width: 200px;
-  }
-
-  .iframebox {
-    height: 100px !important;
-  }
-
-  .pridiv {
-    max-height: 100px;
   }
 }

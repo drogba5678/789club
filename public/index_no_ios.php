@@ -1,7 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <div class="row stylebtn" id="ios">
+        <div class="row stylebtn stylebtnvpn" id="ios">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -11,12 +11,14 @@
             </a>
         </div>
         <div id="android" class="row stylebtn">
+            <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
+                    href="https://789.club">789.club</a>, <span class="text-afterform">tải ngay</span></div>
             <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                 name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
                 <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />
             </a>
         </div>
-        <div class="row stylebtn" id="android">
+        <div class="row stylebtn stylebtnvpn" id="android">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">

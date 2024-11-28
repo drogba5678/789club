@@ -1,7 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <div class="row stylebtn" id="playonweb">
+        <div class="row stylebtn stylebtnvpn" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -10,7 +10,7 @@
                     width="100%" />
             </a>
         </div>
-        <div id="ios" class="row stylebtn">
+        <div id="ios" class="row stylebtn stylebtnvpn">
             <a id="taiios" target="_blank"
                 href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                 rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"

@@ -1,7 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <div class="row stylebtn" id="android">
+        <div class="row stylebtn stylebtnvpn" id="android">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -11,12 +11,25 @@
             </a>
         </div>
         <div id="ios" class="row stylebtn">
+            <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
+                    href="https://789.club">789.club</a>, <span class="text-afterform">tải ngay</span></div>
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
                 <img src="images/btn-dl.png" data-src="images/btn-ios.webp" alt="tải 789 club Ios" width="100%" />
             </a>
         </div>
+
+        <div class="row stylebtn stylebtnvpn" id="ios">
+            <a href="javascript:;" onclick="onPlayWeb(this);"
+                name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                class="store playweb">
+                <img src="images/btn-dl.png" data-src="images/btn-playweb.webp"
+                    alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                    width="100%" />
+            </a>
+        </div>
+
         <div class="linkchtext linkchtext-ft showtextsp">
             Quý khách lưu ý sử dụng tên miền an toàn <a class="text-after"
                 href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
