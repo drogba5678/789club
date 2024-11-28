@@ -1826,6 +1826,10 @@ footer p span {
 }
 
 @media (max-width: 400px) {
+  .logo {
+    width: 24%;
+  }
+
   .icon-social {
     width: 38px;
     height: 38px;
@@ -1857,7 +1861,7 @@ footer p span {
   }
 
   .stylebtnvpn {
-    padding-top: 1.5rem;
+    padding: 1.5rem 0 0.2rem;
   }
 
   .linkchmb {
