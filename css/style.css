@@ -1907,11 +1907,11 @@ footer p span {
   }
 
   .text-after {
-    margin-right: 12px;
+    margin-right: 11px;
   }
 
   .text-after::after {
-    right: -14%;
+    right: -13%;
     top: -10%;
     width: 10px;
     height: 10px;
