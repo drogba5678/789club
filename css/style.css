@@ -26,7 +26,7 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Montserrat", sans-serif;
-  background: url("../images/bg.webp?v=8.0.0") top center no-repeat fixed;
+  background: url("../images/bg.webp?v=8.0.1") top center no-repeat fixed;
   background-size: cover;
   background-color: #240422;
   color: #fff;
@@ -1968,7 +1968,7 @@ footer p span {
 
 @media only screen and (max-height: 480px) and (orientation: landscape) {
   body {
-    background: url("../images/bg.webp?v=8.0.0") top center no-repeat fixed;
+    background: url("../images/bg.webp?v=8.0.1") top center no-repeat fixed;
     background-size: 100% auto;
     background-color: #2f0923;
   }
