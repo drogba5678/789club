@@ -1394,15 +1394,22 @@ footer p span {
   .linkchtext a,
   .linkchtext {
     font-size: 14px;
+    font-weight: 550;
   }
 
   .linkchtext.linkchtext-ft,
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
-  .linkchtext,
   .linkchtext-ft a {
     font-size: 13px;
+  }
+
+  .linkchtext,
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtext span {
+    font-weight: 550;
   }
 
   .linkchtext.linkchtext-ftn {
@@ -1960,6 +1967,20 @@ footer p span {
     top: -4%;
     width: 12px;
     height: 12px;
+  }
+
+  .linkchtext a,
+  .linkchtext {
+    font-size: 12px;
+  }
+
+  .linkchtext.linkchtext-ft,
+  .linkchtextform,
+  .linkchtextform a,
+  .linkchtext span,
+  .linkchtext,
+  .linkchtext-ft a {
+    font-size: 11px;
   }
 }
 
