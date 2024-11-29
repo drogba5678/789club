@@ -1452,12 +1452,6 @@ footer p span {
     right: -14%;
     top: -6%;
   }
-
-  #main #android,
-  #main #ios,
-  #main #playonweb {
-    display: block;
-  }
 }
 
 @media (max-width: 1024px) {
@@ -1932,15 +1926,6 @@ footer p span {
   .slogan {
     width: 60%;
     margin: 0 auto 2rem;
-  }
-}
-
-@media only screen and (max-device-height: 1024px) and (orientation: landscape) {
-  #main,
-  #main #android,
-  #main #ios,
-  #main #playonweb {
-    display: block;
   }
 }
 
