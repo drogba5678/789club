@@ -1,18 +1,20 @@
 <?php
 
-function isAjax() {
+function isAjax()
+{
 	return isset($_SERVER['HTTP_X_REQUESTED_WITH']) && $_SERVER['HTTP_X_REQUESTED_WITH'] === 'XMLHttpRequest';
 }
 
-function isMethod($method = 'POST') {
+function isMethod($method = 'POST')
+{
 	return $_SERVER['REQUEST_METHOD'] === $method;
 }
 
-function callAPI($url, $method = 'POST', Array $header = Array(), $param = null)
+function callAPI($url, $method = 'POST', array $header = array(), $param = null)
 {
 	$optHeader = [
 		"Content-Type: application/json",
-        "PLATFORM: Web"
+		"PLATFORM: Web"
 	];
 
 	$optHeader = array_merge($optHeader, $header);
@@ -26,55 +28,81 @@ function callAPI($url, $method = 'POST', Array $header = Array(), $param = null)
 	curl_setopt($curl, CURLOPT_HTTPHEADER, $optHeader);
 
 	$data = json_decode(curl_exec($curl));
-    $status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
-    $err = curl_error($curl);
-    curl_close($curl);
+	$status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
+	$err = curl_error($curl);
+	curl_close($curl);
 
-    $res = new \stdClass();
-    $res->status = $status;
-    $res->message = $data->data->message;
-    $res->code = $data->status;
-    if (isset($data->data->refreshToken))
-    	$res->refresh_token = $data->data->refreshToken;
-    $res->error = $err;
+	$res = new \stdClass();
+	$res->status = $status;
+	$res->message = $data->data->message;
+	$res->code = $data->status;
+	if (isset($data->data->refreshToken))
+		$res->refresh_token = $data->data->refreshToken;
+	$res->error = $err;
 
-    return $res;
+	return $res;
 }
 
-function getIpAdress() {
+function getIpAdress()
+{
 	$ipAddress = false;
 
 	if (getenv('CF-CONNECTING-IP')) {
-	  $ipAddress = getenv('CF-CONNECTING-IP');
+		$ipAddress = getenv('CF-CONNECTING-IP');
 	} else if (getenv('HTTP_CLIENT_IP')) {
-	    $ipAddress = getenv('HTTP_CLIENT_IP');
+		$ipAddress = getenv('HTTP_CLIENT_IP');
 	} else if (getenv('HTTP_X_FORWARDED_FOR')) {
-	    $ipAddress = getenv('HTTP_X_FORWARDED_FOR');
+		$ipAddress = getenv('HTTP_X_FORWARDED_FOR');
 	} else if (getenv('HTTP_X_FORWARDED')) {
-	    $ipAddress = getenv('HTTP_X_FORWARDED');
+		$ipAddress = getenv('HTTP_X_FORWARDED');
 	} else if (getenv('HTTP_FORWARDED_FOR')) {
-	    $ipAddress = getenv('HTTP_FORWARDED_FOR');
+		$ipAddress = getenv('HTTP_FORWARDED_FOR');
 	} else if (getenv('HTTP_FORWARDED')) {
-	    $ipAddress = getenv('HTTP_FORWARDED');
+		$ipAddress = getenv('HTTP_FORWARDED');
 	} else if (getenv('REMOTE_ADDR')) {
-	    $ipAddress = getenv('REMOTE_ADDR');
+		$ipAddress = getenv('REMOTE_ADDR');
 	}
 
 	return $ipAddress;
 }
 
-function connectRedis() {
+function connectRedis()
+{
 	$redis = new \Redis();
-	$redis->connect("127.0.0.1",6379);
+	$redis->connect("127.0.0.1", 6379);
 
 	return $redis;
 }
 
-function encrypt($str) {
+function encrypt($str)
+{
 	$iv = "1234567890123412";//16 bits
 	$key = 'URnHkG8qnGetwct9';//16 bits
 
 	$encrypted = mcrypt_encrypt(MCRYPT_RIJNDAEL_128, $key, $str, MCRYPT_MODE_CBC, $iv);
 
-    return base64_encode($encrypted);
+	return base64_encode($encrypted);
+}
+
+function is_iphone()
+{
+	$ua = $_SERVER['HTTP_USER_AGENT'];
+	if (stripos($ua, 'iPhone') || stripos($ua, 'iPod') || stripos($ua, 'Macintosh') || stripos($ua, 'iPad')) {
+		return true;
+	} elseif (stripos($ua, 'webOS')) {
+		if (stripos($ua, 'TouchPad')) {
+			return true;
+		}
+	} else {
+		return false;
+	}
+}
+function is_android()
+{
+	$ua = $_SERVER['HTTP_USER_AGENT'];
+	if (stripos($ua, 'Android')) {
+		return true;
+	} else {
+		return false;
+	}
 }
