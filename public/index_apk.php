@@ -1,29 +1,25 @@
 <?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <?php if (is_iphone()): ?>
-            <div id="ios" class="row stylebtn">
-                <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
-                        href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>,
-                    <span class="text-afterform">tải ngay</span>
-                </div>
-                <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
-                    name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                    class="store btn-store">
-                    <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
-                </a>
+        <div id="ios" class="row stylebtn">
+            <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
+                    href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>,
+                <span class="text-afterform">tải ngay</span>
             </div>
-        <?php endif; ?>
-        <?php if (is_android()): ?>
-            <div id="android" class="row stylebtn stylebtnvpn">
-                <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
-                    name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-                    <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
-                        width="100%" />
-                </a>
-                <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
-            </div>
-        <?php endif; ?>
+            <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
+                name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                class="store btn-store">
+                <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+            </a>
+        </div>
+        <div id="android" class="row stylebtn stylebtnvpn">
+            <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
+                name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
+                <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
+                    width="100%" />
+            </a>
+            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
+        </div>
         <div class="row stylebtn stylebtnvpn" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
