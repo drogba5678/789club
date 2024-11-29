@@ -20,7 +20,9 @@
         </div>
         <div id="android" class="row stylebtn">
             <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
-                    href="https://789.club">789.club</a>, <span class="text-afterform">tải ngay</span></div>
+                    href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>,
+                <span class="text-afterform">tải ngay</span>
+            </div>
             <a id="taiggplay" target="_blank" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                 name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
                 <img src="images/btn-dl.png" data-src="images/btn-chplay.png" alt="tải 789 Club android" width="100%" />

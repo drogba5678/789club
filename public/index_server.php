@@ -17,6 +17,10 @@
                     width="100%" />
             </a>
         </div>
+        <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
+                href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>,
+            <span class="text-afterform">tải ngay</span>
+        </div>
         <div class="row stylebtn stylebtnvpn" id="android">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"

@@ -3,7 +3,9 @@
     <div class="container text-center">
         <div id="ios" class="row stylebtn">
             <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
-                    href="https://789.club">789.club</a>, <span class="text-afterform">tải ngay</span></div>
+                    href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>,
+                <span class="text-afterform">tải ngay</span>
+            </div>
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
