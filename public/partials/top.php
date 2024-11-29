@@ -35,7 +35,7 @@ require_once "../config/aff.php";
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
-    <link href="/build/style.min.css?v=12.0.10" rel="preload" as="style"
+    <link href="/build/style.min.css?v=12.0.11" rel="preload" as="style"
         onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
         <link rel="stylesheet" href="/build/style.min.css?v=12.0.0">
@@ -65,12 +65,12 @@ require_once "../config/aff.php";
     <div class="social-list">
         <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
             aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
-                src="images/icon-social-lazy.webp" data-src="images/icon-tele.webp" alt=""></a>
+                src="images/icon-tele.webp<?php echo '?v=' . $verimg; ?>" alt=""></a>
         <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
             aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img
-                src="images/icon-social-lazy.webp" data-src="images/icon-fb.webp" alt=""></a>
+                src="images/icon-fb.webp<?php echo '?v=' . $verimg; ?>" alt=""></a>
         <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
-                src="images/icon-social-lazy.webp" data-src="images/icon-chat.webp" alt=""></a>
+                src="images/icon-chat.webp<?php echo '?v=' . $verimg; ?>" alt=""></a>
     </div>
     <article>
         <main>
@@ -106,12 +106,12 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                         <div class="bt-iframes">
-                            <img src="images/bottom-iframes-lazy.webp" data-src="images/bottom-iframes.webp" alt="" />
+                            <img src="images/bottom-iframes.webp<?php echo '?v=' . $verimg; ?>" alt="" />
                         </div>
                     </div>
                     <div class="row playonweb-pc active btn1111">
                         <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
-                            <img src="images/btn-dl.png" data-src="images/btn-playweb.webp" alt="chơi web 789club" />
+                            <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>" alt="chơi web 789club" />
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">Quý khách lưu ý sử dụng tên miền an toàn <a

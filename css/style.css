@@ -85,17 +85,6 @@ h3 {
   text-underline-offset: 3px;
 }
 
-/* .linkchtext a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 1px;
-  background: #fff;
-  display: inline-block;
-} */
-
 .showtextsp {
   display: none;
 }
@@ -481,11 +470,6 @@ img {
   width: 60px;
   height: 60px;
 }
-
-/* .icon-fb,
-.icon-livechat {
-  margin-top: 4px;
-} */
 
 .banner-left {
   position: fixed;
@@ -1152,10 +1136,6 @@ footer p span {
   display: none;
 }
 
-.text-after {
-  margin-right: 16px;
-}
-
 .text-after a {
   text-transform: uppercase;
   display: inline-block;
@@ -1724,18 +1704,6 @@ footer p span {
     max-height: 240px;
   }
 
-  /* .stylemain header {
-    padding-top: 1.4rem;
-  }
-
-  .stylemain .iframebox {
-    height: 230px !important;
-  }
-
-  .stylemain .pridiv {
-    max-height: 230px;
-  } */
-
   .linkchtext {
     margin-bottom: 1.2rem;
   }
@@ -1772,21 +1740,9 @@ footer p span {
     top: 8%;
   }
 
-  /* .stylemain .stylebtn {
-    padding: 1.8rem 0;
-  }
-
-  .stylemain .linkchtext {
-    margin-bottom: 2.5rem;
-  } */
-
   .linkchtext.linkchtext-ft {
     font-size: 13px;
     margin-bottom: 10px !important;
-  }
-
-  .text-after {
-    margin-right: 14px;
   }
 
   .text-after::after {
@@ -1889,26 +1845,6 @@ footer p span {
     max-height: 210px;
   }
 
-  /* .stylemain header {
-    padding-top: 1rem;
-  }
-
-  .stylemain .iframebox {
-    height: 210px !important;
-  }
-
-  .stylemain .pridiv {
-    max-height: 210px;
-  } */
-
-  /* .stylemain .stylebtn {
-    padding: 1.7rem 0;
-  }
-
-  .stylemain .linkchtext {
-    margin-bottom: 2.5rem;
-  } */
-
   .linkchtext a,
   .linkchtext {
     font-size: 13px;
@@ -1921,10 +1857,6 @@ footer p span {
   .linkchtext,
   .linkchtext-ft a {
     font-size: 12px;
-  }
-
-  .text-after {
-    margin-right: 11px;
   }
 
   .text-after::after {
@@ -2056,10 +1988,6 @@ footer p span {
     margin-bottom: 0;
     margin-top: 0;
     padding-top: 0.5rem;
-  }
-
-  .text-after {
-    margin-right: 12px;
   }
 
   .text-after::after {
