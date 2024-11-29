@@ -10,15 +10,17 @@
                     width="100%" />
             </a>
         </div>
-        <div id="ios" class="row stylebtn stylebtnvpn">
-            <a id="taiios" target="_blank"
-                href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
-                rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                class="store playweb">
-                <img src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
-            </a>
-            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
-        </div>
+        <?php if (is_iphone()): ?>
+            <div id="ios" class="row stylebtn stylebtnvpn">
+                <a id="taiios" target="_blank"
+                    href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
+                    rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store playweb">
+                    <img src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
+                </a>
+                <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
+            </div>
+        <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
             Quý khách lưu ý sử dụng tên miền an toàn <a class="text-after"
                 href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
@@ -26,8 +28,6 @@
             Truy cập <a href="https://789.club">789.club</a>
             để kiểm tra tên miền chính hãng.
         </div>
-
-
     </div>
 </section>
 </main>

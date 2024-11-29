@@ -1,15 +1,17 @@
 <?php include("partials/top.php"); ?>
 <section id="main">
     <div class="container text-center">
-        <div class="row stylebtn stylebtnvpn" id="ios">
-            <a href="javascript:;" onclick="onPlayWeb(this);"
-                name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                class="store btn-store">
-                <img src="images/btn-playweb.webp"
-                    alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
-                    width="100%" />
-            </a>
-        </div>
+        <?php if (is_iphone()): ?>
+            <div class="row stylebtn stylebtnvpn" id="ios">
+                <a href="javascript:;" onclick="onPlayWeb(this);"
+                    name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store btn-store">
+                    <img src="images/btn-playweb.webp"
+                        alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                        width="100%" />
+                </a>
+            </div>
+        <?php endif; ?>
         <?php if (is_android()): ?>
             <div id="android" class="row stylebtn">
                 <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
