@@ -1935,6 +1935,15 @@ footer p span {
   }
 }
 
+@media only screen and (max-device-height: 1024px) and (orientation: landscape) {
+  #main,
+  #main #android,
+  #main #ios,
+  #main #playonweb {
+    display: block;
+  }
+}
+
 @media only screen and (min-device-width: 768px) and (max-device-width: 1024px) and (orientation: landscape) {
 }
 
