@@ -84,25 +84,3 @@ function encrypt($str)
 	return base64_encode($encrypted);
 }
 
-function is_iphone()
-{
-	$ua = $_SERVER['HTTP_USER_AGENT'];
-	if (stripos($ua, 'iPhone') || stripos($ua, 'iPod') || stripos($ua, 'Macintosh') || stripos($ua, 'iPad')) {
-		return true;
-	} elseif (stripos($ua, 'webOS')) {
-		if (stripos($ua, 'TouchPad')) {
-			return true;
-		}
-	} else {
-		return false;
-	}
-}
-function is_android()
-{
-	$ua = $_SERVER['HTTP_USER_AGENT'];
-	if (stripos($ua, 'Android')) {
-		return true;
-	} else {
-		return false;
-	}
-}
