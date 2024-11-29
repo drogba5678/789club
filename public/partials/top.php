@@ -79,7 +79,7 @@ require_once "../config/aff.php";
                     <div class="row">
                         <div class="col-12">
                             <div class="logo text-center">
-                                <img data-src="images/logo.png" src="images/logo-lazy.png" alt="">
+                                <img src="images/logo.png" alt="">
                             </div>
                         </div>
                     </div>

@@ -6,7 +6,7 @@
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store btn-store">
-                    <img src="images/btn-playweb.webp"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
@@ -16,7 +16,8 @@
             <div id="android" class="row stylebtn stylebtnvpn">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                     name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-                    <img src="images/btn-android.png" alt="tải 789 Club android" width="100%" />
+                    <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
+                        width="100%" />
                 </a>
                 <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
             </div>
@@ -24,7 +25,7 @@
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
