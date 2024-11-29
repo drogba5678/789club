@@ -50,8 +50,6 @@
             Truy cập <a href="https://789.club">789.club</a>
             để kiểm tra tên miền chính hãng.
         </div>
-
-
     </div>
 </section>
 </main>

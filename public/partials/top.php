@@ -83,10 +83,10 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                     </div>
-                    <div class="linkchtext linkchtexttop"> <a rel="nofollow noopener sponsored"
+                    <div class="linkchtext linkchtexttop"><a href="https://789.club">789.club</a> hiện đã chuyển hướng
+                        qua <a rel="nofollow noopener sponsored"
                             href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"
-                            class="text-after">789club.top</a> là tên miền chuyển hướng từ <a
-                            href="https://789.club">789.club</a>
+                            class="text-after">789club.top</a>
                     </div>
                 </div>
             </header>
