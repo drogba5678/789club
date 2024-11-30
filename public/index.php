@@ -14,7 +14,6 @@
             </a>
         </div>
 
-
         <div id="ios" class="row stylebtn">
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
