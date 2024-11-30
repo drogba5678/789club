@@ -1377,7 +1377,7 @@ footer p span {
     font-weight: 550;
   }
 
-  .linkchtext.linkchtext-ft,
+  .linkchtext-ft,
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
@@ -1386,7 +1386,7 @@ footer p span {
   }
 
   .linkchtext,
-  .linkchtext.linkchtext-ft,
+  .linkchtext-ft,
   .linkchtextform,
   .linkchtext span {
     font-weight: 500;
@@ -1560,7 +1560,7 @@ footer p span {
     font-size: 13px;
   }
 
-  .linkchtext.linkchtext-ft,
+  .linkchtext-ft,
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
@@ -1736,8 +1736,7 @@ footer p span {
     top: 8%;
   }
 
-  .linkchtext.linkchtext-ft {
-    font-size: 13px;
+  .linkchtext-ft {
     margin-bottom: 10px !important;
   }
 
@@ -1749,7 +1748,7 @@ footer p span {
   }
 
   .text-after-mb::after {
-    right: -14%;
+    right: -15%;
   }
 
   .stylebtnvpn {
@@ -1869,7 +1868,7 @@ footer p span {
   }
 
   .text-after-mb::after {
-    right: -13%;
+    right: -14%;
   }
 
   .text-afterform::after {
@@ -1886,14 +1885,16 @@ footer p span {
 @media (max-width: 360px) {
   .linkchtext a,
   .linkchtext {
+    font-size: 12px;
+  }
+
+  .linkchtextform,
+  .linkchtextform a {
     font-size: 11px;
   }
 
-  .linkchtext.linkchtext-ft,
-  .linkchtextform,
-  .linkchtextform a,
+  .linkchtext-ft,
   .linkchtext span,
-  .linkchtext,
   .linkchtext-ft a {
     font-size: 10px;
   }
@@ -1918,7 +1919,7 @@ footer p span {
     font-size: 12px;
   }
 
-  .linkchtext.linkchtext-ft,
+  .linkchtext-ft,
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
@@ -1981,7 +1982,7 @@ footer p span {
     font-size: 11px;
   }
 
-  .linkchtext.linkchtext-ft,
+  .linkchtext-ft,
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
@@ -2188,7 +2189,7 @@ footer p span {
     font-size: 11px;
   }
 
-  .linkchtext.linkchtext-ft,
+  .linkchtext-ft,
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
