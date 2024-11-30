@@ -1789,11 +1789,6 @@ footer p span {
 }
 
 @media (max-width: 400px) {
-  #main .container {
-    padding-right: 10px;
-    padding-left: 10px;
-  }
-
   .logo {
     width: 24%;
   }
@@ -1855,7 +1850,7 @@ footer p span {
   .linkchtext span,
   .linkchtext,
   .linkchtext-ft a {
-    font-size: 12px;
+    font-size: 11px;
   }
 
   .text-after::after {
