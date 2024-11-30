@@ -1712,13 +1712,15 @@ footer p span {
     font-size: 14px;
   }
 
-  .linkchtext.linkchtext-ft,
   .linkchtextform,
-  .linkchtextform a,
-  .linkchtext span,
-  .linkchtext,
-  .linkchtext-ft a {
+  .linkchtextform a {
     font-size: 13px;
+  }
+
+  .linkchtext-ft,
+  .linkchtext span,
+  .linkchtext-ft a {
+    font-size: 12px;
   }
 
   .stylebtn {
@@ -1744,6 +1746,10 @@ footer p span {
     top: -10%;
     width: 11px;
     height: 11px;
+  }
+
+  .text-after-mb::after {
+    right: -14%;
   }
 
   .stylebtnvpn {
@@ -1844,11 +1850,13 @@ footer p span {
     font-size: 13px;
   }
 
-  .linkchtext.linkchtext-ft,
   .linkchtextform,
-  .linkchtextform a,
+  .linkchtextform a {
+    font-size: 12px;
+  }
+
+  .linkchtext-ft,
   .linkchtext span,
-  .linkchtext,
   .linkchtext-ft a {
     font-size: 11px;
   }
@@ -1858,6 +1866,10 @@ footer p span {
     top: -10%;
     width: 10px;
     height: 10px;
+  }
+
+  .text-after-mb::after {
+    right: -13%;
   }
 
   .text-afterform::after {
