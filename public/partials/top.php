@@ -83,8 +83,8 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                     </div>
-                    <div class="linkchtext linkchtexttop"><a href="https://789.club">789.club</a> hiện đã chuyển hướng
-                        qua <a rel="nofollow noopener sponsored"
+                    <div class="linkchtext linkchtexttop"><a href="https://789.club">789.club</a> đã chuyển qua tên miền
+                        <a rel="nofollow noopener sponsored"
                             href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"
                             class="text-after">789club.top</a>
                     </div>
@@ -114,12 +114,10 @@ require_once "../config/aff.php";
                             <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>" alt="chơi web 789club" />
                         </a>
                     </div>
-                    <div class="linkchtext linkchtext-ft showtextpc">Quý khách lưu ý sử dụng tên miền an toàn <a
-                            class="text-after"
+                    <div class="linkchtext linkchtext-ft showtextpc">
+                        Truy cập ngay <a href="https://789.club">789.club</a>
+                        để kiểm tra tên miền <a class="text-after"
                             href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
-                        <br />
-                        Truy cập <a href="https://789.club">789.club</a>
-                        để kiểm tra tên miền chính hãng.
                     </div>
                 </div>
             </section>
