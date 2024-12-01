@@ -27,14 +27,10 @@
             <small>Bản cài đặt đã đổi tên nhằm vượt qua sự kiểm duyệt.</small>
         </div>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Quý khách lưu ý sử dụng tên miền an toàn <a class="text-after"
+            Truy cập ngay <a href="https://789.club">789.club</a>
+            để kiểm tra tên miền <a class="text-after text-after-mb"
                 href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
-            <br />
-            Truy cập <a href="https://789.club">789.club</a>
-            để kiểm tra tên miền chính hãng.
         </div>
-
-
     </div>
 </section>
 </main>

@@ -2,9 +2,9 @@
 <section id="main">
     <div class="container text-center">
         <div id="ios" class="row stylebtn">
-            <div class="linkchtext linkchtextform showtextsp">App chính thức đã có tại <a
-                    href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>,
-                <span class="text-afterform">tải ngay</span>
+            <div class="linkchtext linkchtextform showtextsp">
+                Quý khách xem xét kỹ tên miền trước khi tải game <br />
+                để tránh bị giả mạo
             </div>
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -30,13 +30,10 @@
             </a>
         </div>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Quý khách lưu ý sử dụng tên miền an toàn <a class="text-after"
+            Truy cập ngay <a href="https://789.club">789.club</a>
+            để kiểm tra tên miền <a class="text-after text-after-mb"
                 href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
-            <br />
-            Truy cập <a href="https://789.club">789.club</a>
-            để kiểm tra tên miền chính hãng.
         </div>
-
     </div>
 </section>
 </main>
