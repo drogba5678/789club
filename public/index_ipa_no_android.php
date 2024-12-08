@@ -1,5 +1,5 @@
 <?php include("partials/top.php"); ?>
-<section id="main">
+<section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <div class="row stylebtn stylebtnvpn" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
@@ -10,6 +10,7 @@
                     width="100%" />
             </a>
         </div>
+        <?php if (is_iphone()): ?>
         <div id="ios" class="row stylebtn stylebtnvpn">
             <a id="taiios" target="_blank"
                 href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
@@ -19,6 +20,18 @@
             </a>
             <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
         </div>
+        <?php endif; ?>
+        <?php if (is_ipadpro()): ?>
+        <div class="row stylebtn stylebtnvpn ipadpro">
+            <a id="taiios" target="_blank"
+                href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
+                rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                class="store playweb">
+                <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+            </a>
+            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
+        </div>
+        <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
             Truy cập ngay <a href="https://789.club">789.club</a>
             để kiểm tra tên miền <a class="text-after text-after-mb"

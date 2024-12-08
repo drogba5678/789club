@@ -1456,6 +1456,11 @@ footer p span {
     right: -14%;
     top: -6%;
   }
+  #main #android,
+  #main #ios,
+  #main #playonweb {
+    display: block;
+  }
 }
 
 @media (max-width: 1024px) {
@@ -2209,4 +2214,8 @@ footer p span {
   .pridiv {
     max-height: 120px;
   }
+}
+
+.ipadpro {
+  display: none;
 }
