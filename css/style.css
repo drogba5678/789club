@@ -1163,10 +1163,6 @@ footer p span {
   display: none;
 }
 
-#chat-widget-minimized {
-  visibility: hidden;
-}
-
 @media (min-height: 890px) {
   #main {
     margin-top: 2rem;
