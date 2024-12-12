@@ -1,11 +1,11 @@
 <?php include("partials/top.php"); ?>
-<section id="main">
+<section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <div class="linkchtext linkchtextform showtextsp">
             Quý khách xem xét kỹ tên miền trước khi tải game <br />
             để tránh bị giả mạo
         </div>
-
+        <?php if (is_android()): ?>
         <div id="android" class="row stylebtn">
             <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                 name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
@@ -13,6 +13,8 @@
                     width="100%" />
             </a>
         </div>
+        <?php endif; ?>
+        <?php if (is_iphone()): ?>
         <div id="ios" class="row stylebtn">
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -20,6 +22,16 @@
                 <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
             </a>
         </div>
+        <?php endif; ?>
+        <?php if (is_ipadpro()): ?>
+        <div class="row stylebtn ipadpro">
+            <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
+                name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                class="store btn-store">
+                <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+            </a>
+        </div>
+        <?php endif; ?>
         <div class="linkchtext linkchtext-ft linkchtext-ftn showtextsp">
             Truy cập ngay <a href="https://789.club">789.club</a>
             để kiểm tra tên miền <a class="text-after text-after-mb"

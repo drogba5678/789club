@@ -80,6 +80,10 @@ $(document).ready(function () {
   }
   updateActions();
 
+  if (isIPadPro) {
+    $(".ipadpro, #main").show();
+  }
+
   if (/windows phone/i.test(userAgent)) {
     $(".playonweb-pc").removeClass("active");
     $("#playonweb").show();

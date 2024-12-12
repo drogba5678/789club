@@ -148,7 +148,7 @@ var config = {
                 e.data.reason != undefined &&
                 e.data.reason !== "playbacksuspended"
             ) {
-                console.log(e);
+                // console.log(e);
             } else {
                 window.location.reload();
             }
@@ -169,7 +169,7 @@ function callApiToken() {
     player.setup(config).then(
         function(config) {},
         function(error) {
-            alert(error.message);
+            // alert(error.message);
         }
     );
 }
