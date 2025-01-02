@@ -37,7 +37,7 @@ require_once "../config/aff.php";
         rel="stylesheet">
     <link href="/build/style.min.css?v=12.0.25" rel="stylesheet">
     <script src="/build/apphd.min.js?v=12.0"></script>
-    
+
     <script>
         (function (w, d, s, l, i) {
             w[l] = w[l] || [];
@@ -63,9 +63,9 @@ require_once "../config/aff.php";
         <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
             aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
                 src="images/icon-tele.webp<?php echo '?v=' . $verimg; ?>" alt="Telegram của 789Club"></a>
-        <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
+        <!-- <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
             aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img
-                src="images/icon-fb.webp<?php echo '?v=' . $verimg; ?>" alt="Facebook 789Club Chính Thức"></a>
+                src="images/icon-fb.webp<?php //echo '?v=' . $verimg; ?>" alt="Facebook 789Club Chính Thức"></a> -->
         <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
                 src="images/icon-chat.webp<?php echo '?v=' . $verimg; ?>" alt="Chat với 789Club"></a>
     </div>
