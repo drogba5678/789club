@@ -11,6 +11,16 @@
                     width="100%" />
             </a>
         </div>
+        <div class="row navigate-text" id="ios">
+            <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+            <div>
+                Game trên App Store đang nâng cấp. </br>
+                Quý khách có thể tải app trên CH Play dành cho Android.</br>
+                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+                Các app trên iOS/App store khác đều là giả mạo.
+                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+            </div>
+        </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
         <div class="row stylebtn stylebtnvpn ipadpro">
