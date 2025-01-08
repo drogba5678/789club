@@ -2,7 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <?php if (is_iphone()): ?>
-        <div class="row stylebtn stylebtnvpn" id="ios">
+        <div class="row stylebtn" id="ios">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -13,7 +13,7 @@
         </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
-        <div class="row stylebtn stylebtnvpn ipadpro">
+        <div class="row stylebtn ipadpro">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
