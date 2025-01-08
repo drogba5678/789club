@@ -70,6 +70,7 @@ require_once "../config/aff.php";
                 src="images/icon-chat.webp<?php echo '?v=' . $verimg; ?>" alt="Chat với 789Club"></a>
     </div>
     <article>
+        
         <main>
             <header>
                 <div class="container">
