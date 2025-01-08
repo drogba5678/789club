@@ -1868,6 +1868,11 @@ footer p span {
     padding: 1.5rem 0 0.2rem;
   }
 
+  .stylebtnnavigate {
+    padding-top: 1rem;
+    margin-top: .5rem;
+  }
+
   .linkchmb {
     padding-top: 0.5rem;
   }
