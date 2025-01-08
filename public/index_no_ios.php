@@ -50,16 +50,16 @@
             để kiểm tra tên miền <a class="text-after text-after-mb"
                 href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
         </div>
-        
+
         <?php if (is_iphone()): ?>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
-                <div class="linkchtext">
+                <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải app trên CH Play dành cho Android.</br>
-                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="20%" />
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                     Các app trên iOS/App store khác đều là giả mạo.
-                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="20%" />
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                 </div>
             </div>
         <?php endif; ?>

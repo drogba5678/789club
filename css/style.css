@@ -449,12 +449,21 @@ img {
   cursor: pointer;
 }
 
-.navigate-text > img {
+.navigate-text {
+  margin-top: 1rem;
+  padding-top: 1rem;
   background: url(../images/line.png?v=8.0.0) top center no-repeat;
   background-size: 90% 2px;
+}
+
+.navigate-text > img {
   padding-top: 1rem;
   width: 50%;
-  margin: 1rem auto 1rem;
+  margin: 0 auto 1rem;
+}
+
+.navigate-text .linkchtext > img {
+  width: 20% !important;
 }
 
 
