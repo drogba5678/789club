@@ -68,7 +68,6 @@ require_once "../config/aff.php";
                 src="images/icon-fb.webp<?php //echo '?v=' . $verimg; ?>" alt="Facebook 789Club Chính Thức"></a> -->
         <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
                 src="images/icon-chat.webp<?php echo '?v=' . $verimg; ?>" alt="Chat với 789Club"></a>
-
     </div>
     <article>
         <main>
