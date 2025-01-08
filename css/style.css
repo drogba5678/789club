@@ -1703,6 +1703,10 @@ footer p span {
     width: 89%;
   }
 
+  .stylebtnnavigate .btn-store  {
+    width: 65%;
+  }
+
   .playweb,
   .playweb-server {
     width: 69%;
