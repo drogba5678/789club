@@ -113,7 +113,7 @@ require_once "../config/aff.php";
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">
                         Truy cập ngay <a class="unlink-decoration">789.club</a>
-                        để kiểm tra tên miền <a class="text-after"
+                        để kiểm tra tên miền <a class="text-after unlink-decoration"
                             ><?php echo $conf['cc']; ?></a>
                     </div>
                 </div>
