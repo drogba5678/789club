@@ -449,6 +449,13 @@ img {
   cursor: pointer;
 }
 
+.navigate-text > img {
+  width: 50%;
+  margin: 1rem auto 1rem;
+}
+
+
+
 .icondown.active {
   opacity: 0;
 }
