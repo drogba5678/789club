@@ -50,6 +50,7 @@
             để kiểm tra tên miền <a class="text-after text-after-mb"
                 href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
         </div>
+        
         <?php if (is_iphone()): ?>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
