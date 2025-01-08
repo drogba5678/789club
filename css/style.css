@@ -450,6 +450,9 @@ img {
 }
 
 .navigate-text > img {
+  background: url(../images/line.png?v=8.0.0) top center no-repeat;
+  background-size: 90% 2px;
+  padding-top: 1rem;
   width: 50%;
   margin: 1rem auto 1rem;
 }
