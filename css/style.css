@@ -462,7 +462,7 @@ img {
 }
 
 .navigate-text .linkchtext {
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .navigate-text .linkchtext > img {
@@ -1715,7 +1715,7 @@ a.unlink-decoration {
   }
 
   .stylebtnnavigate .btn-store  {
-    width: 65%;
+    width: 70%;
   }
 
   .playweb,
@@ -1743,7 +1743,7 @@ a.unlink-decoration {
   }
 
   .linkchtext {
-    margin-bottom: 1.2rem;
+    margin-bottom: 1rem;
   }
 
   .linkchtextform {
@@ -1861,12 +1861,12 @@ a.unlink-decoration {
   }
 
   .linkchtext {
-    margin-bottom: 1.2rem;
+    margin-bottom: 1rem;
   }
 
   .linkchtextform {
     padding-top: 0.8rem;
-    margin: 2rem 0 0;
+    margin: 1rem 0 0;
   }
 
   #main {
