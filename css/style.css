@@ -1467,8 +1467,7 @@ a.unlink-decoration {
   .stylebtnnavigate {
     background: url(../images/line.png?v=8.0.0) top center no-repeat;
     background-size: 80% 2px;
-    padding-top: 1rem;
-    margin-top: .5rem;
+    padding-top: .8rem;
   }
 
   .iframebox {
@@ -1651,6 +1650,10 @@ a.unlink-decoration {
     margin-bottom: 2rem;
   }
 
+  #main {
+    margin-top: 1.5rem;
+  }
+
   #form {
     padding: 0 7px;
   }
@@ -1772,8 +1775,7 @@ a.unlink-decoration {
   }
 
   .stylebtnnavigate {
-    padding-top: 1rem;
-    margin-top: .5rem;
+    padding-top: .8rem;
   }
 
   .linkchtext a {
@@ -1798,6 +1800,15 @@ a.unlink-decoration {
 
   .text-after-mb::after {
     right: -15%;
+  }
+
+  .navigate-text {
+    margin-top: .8rem;
+    padding-top: 1rem;
+  }
+  
+  .navigate-text>img {
+    margin: 0 auto .8rem;
   }
 
   .stylebtnvpn {
