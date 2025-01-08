@@ -47,9 +47,8 @@
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
             Truy cập ngay <a class="unlink-decoration">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"><?php echo $conf['cc']; ?></a>
+            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration unlink-decoration"><?php echo $conf['cc']; ?></a>
         </div>
-
         <?php if (is_ipadpro()): ?>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />

@@ -13,6 +13,7 @@
                     width="100%" />
             </a>
         </div>
+        
         <div class="row stylebtn stylebtnvpn" id="android">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -60,9 +61,9 @@
         </div>
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Truy cập ngay <a href="https://789.club">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb"
-                href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
+            Truy cập ngay <a class="unlink-decoration">789.club</a>
+            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
+                ><?php echo $conf['cc']; ?></a>
         </div>
     </div>
 </section>

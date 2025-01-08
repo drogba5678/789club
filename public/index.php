@@ -14,6 +14,7 @@
             </a>
         </div>
         <?php endif; ?>
+        
         <?php if (is_iphone()): ?>
         <div id="ios" class="row stylebtn">
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
@@ -42,9 +43,9 @@
             </a>
         </div>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Truy cập ngay <a href="https://789.club">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb"
-                href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
+            Truy cập ngay <a class="unlink-decoration">789.club</a>
+            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
+                ><?php echo $conf['cc']; ?></a>
         </div>
     </div>
 </section>

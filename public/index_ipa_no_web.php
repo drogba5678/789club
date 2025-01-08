@@ -11,6 +11,7 @@
                     width="100%" />
             </a>
         </div>
+        
         <div id="ios" class="row stylebtn stylebtnvpn">
             <a id="taiios" href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                 rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -53,9 +54,9 @@
         </div>
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft linkchtext-ftn showtextsp">
-            Truy cập ngay <a href="https://789.club">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb"
-                href="https://<?php echo $conf['cc'] . $_SERVER['REQUEST_URI']; ?>"><?php echo $conf['cc']; ?></a>
+            Truy cập ngay <a class="unlink-decoration">789.club</a>
+            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
+                ><?php echo $conf['cc']; ?></a>
         </div>
     </div>
 </section>
