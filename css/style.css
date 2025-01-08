@@ -1803,12 +1803,12 @@ a.unlink-decoration {
   }
 
   .navigate-text {
-    margin-top: .8rem;
-    padding-top: 1rem;
+    margin-top: .7rem;
+    padding-top: .9rem;
   }
   
   .navigate-text>img {
-    margin: 0 auto .8rem;
+    margin: 0 auto .7rem;
   }
 
   .stylebtnvpn {
@@ -1893,8 +1893,7 @@ a.unlink-decoration {
   }
 
   .stylebtnnavigate {
-    padding-top: 1rem;
-    margin-top: .5rem;
+    padding-top: .8rem;
   }
 
   .linkchmb {
