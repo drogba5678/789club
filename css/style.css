@@ -1180,6 +1180,10 @@ footer p span {
   background-size: contain;
 }
 
+a.unlink-decoration {
+  text-decoration: underline !important;
+}
+
 .show {
   display: block;
 }
