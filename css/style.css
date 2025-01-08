@@ -1460,6 +1460,13 @@ footer p span {
     background: transparent;
   }
 
+  .stylebtnnavigate {
+    background: url(../images/line.png?v=8.0.0) top center no-repeat;
+    background-size: 80% 2px;
+    padding-top: 1rem;
+    margin-top: .5rem;
+  }
+
   .iframebox {
     height: 255px !important;
   }
@@ -1786,13 +1793,6 @@ footer p span {
 
   .stylebtnvpn {
     padding: 1.5rem 0 0.5rem;
-  }
-
-  .stylebtnnavigate {
-    background: url(../images/line.png?v=8.0.0) top center no-repeat;
-    background-size: 80% 2px;
-    padding-top: 1rem;
-    margin-top: .5rem;
   }
 
   footer {
