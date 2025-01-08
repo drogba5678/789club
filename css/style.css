@@ -1767,6 +1767,11 @@ footer p span {
     padding: 0.2rem 0 1rem;
   }
 
+  .stylebtnnavigate {
+    padding-top: 1rem;
+    margin-top: .5rem;
+  }
+
   .linkchtext a {
     text-underline-offset: 2px;
   }
