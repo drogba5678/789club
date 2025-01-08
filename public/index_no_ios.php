@@ -11,6 +11,7 @@
                     width="100%" />
             </a>
         </div>
+        
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
         <div class="row stylebtn ipadpro">
