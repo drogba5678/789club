@@ -1643,7 +1643,7 @@ a.unlink-decoration {
   }
 
   header {
-    padding-top: 1.2rem;
+    padding-top: .5rem;
   }
 
   .slogan {
@@ -1775,7 +1775,7 @@ a.unlink-decoration {
   }
 
   .stylebtnnavigate {
-    padding-top: .8rem;
+    padding-top: 1rem;
   }
 
   .linkchtext a {
@@ -1868,7 +1868,7 @@ a.unlink-decoration {
   }
 
   header {
-    padding-top: 1rem;
+    padding-top: .5rem;
   }
 
   .linkchtext {
@@ -1893,7 +1893,7 @@ a.unlink-decoration {
   }
 
   .stylebtnnavigate {
-    padding-top: .8rem;
+    padding-top: 1rem;
   }
 
   .linkchmb {
@@ -1998,7 +1998,7 @@ a.unlink-decoration {
     width: 28%;
   }
   #main {
-    margin-top: 1.8rem;
+    margin-top: 1.5rem;
   }
   .slogan {
     width: 60%;
