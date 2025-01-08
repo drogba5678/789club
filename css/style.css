@@ -457,13 +457,16 @@ img {
 }
 
 .navigate-text > img {
-  padding-top: 1rem;
   width: 50%;
   margin: 0 auto 1rem;
 }
 
+.navigate-text .linkchtext {
+  font-size: 10px;
+}
+
 .navigate-text .linkchtext > img {
-  width: 20% !important;
+  width: 10% !important;
 }
 
 
