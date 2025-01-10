@@ -12,6 +12,7 @@
             </a>
         </div>
         <?php endif; ?>
+        
         <?php if (is_ipadpro()): ?>
         <div class="row stylebtn stylebtnnavigate ipadpro">
             <a href="javascript:;" onclick="onPlayWeb(this);"
