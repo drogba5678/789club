@@ -2,7 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <?php if (is_iphone()): ?>
-        <div class="row stylebtn stylebtnvpn" id="ios">
+        <div class="row stylebtn stylebtnnavigate" id="ios">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -13,7 +13,7 @@
         </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
-        <div class="row stylebtn stylebtnvpn ipadpro">
+        <div class="row stylebtn stylebtnnavigate ipadpro">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -48,6 +48,31 @@
             để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
                 ><?php echo $conf['cc']; ?></a>
         </div>
+        <?php if (is_ipadpro()): ?>
+            <div class="row navigate-text" id="ios">
+                <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+                <div class="linkchtext linkchtext-ft">
+                    Game trên App Store đang nâng cấp. </br>
+                    Quý khách có thể tải app trên CH Play dành cho Android.</br>
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                    Các app trên iOS/App store khác đều là giả mạo.
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                </div>
+            </div>
+        <?php endif; ?>
+
+        <?php if (is_iphone()): ?>
+            <div class="row navigate-text" id="ios">
+                <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+                <div class="linkchtext linkchtext-ft">
+                    Game trên App Store đang nâng cấp. </br>
+                    Quý khách có thể tải app trên CH Play dành cho Android.</br>
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                    Các app trên iOS/App store khác đều là giả mạo.
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                </div>
+            </div>
+        <?php endif; ?>
     </div>
 </section>
 </main>
