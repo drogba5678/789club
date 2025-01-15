@@ -61,7 +61,7 @@
             </div>
         <?php endif; ?>
         <?php if (is_ipadpro() || is_iphone()): ?>
-            <div class="linkchtext linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-ft-apk showtextsp">
                 Truy cập ngay <a class="unlink-decoration">789.club</a>
                 để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
                     ><?php echo $conf['cc']; ?></a>

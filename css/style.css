@@ -1920,7 +1920,7 @@ a.unlink-decoration {
   }
 
   .linkchtextform {
-    padding-top: 0.8rem;
+    padding-top: 0.5rem;
     margin: 1rem 0 0;
   }
 
@@ -1940,8 +1940,11 @@ a.unlink-decoration {
     padding-top: 1rem;
   }
   .stylebtn-apk {
-    padding-top: 1rem;
+    padding-top: .3rem;
     padding-bottom: 0;
+  }
+  .noteapk {
+    padding-top: .4rem;
   }
   .linkchmb {
     padding-top: 0.5rem;
@@ -1969,6 +1972,10 @@ a.unlink-decoration {
   .linkchtext span,
   .linkchtext-ft a {
     font-size: 11px;
+  }
+
+  .linkchtext-ft-apk {
+    padding-top: .3rem;
   }
 
   .text-after::after {
@@ -2038,6 +2045,7 @@ a.unlink-decoration {
   .linkchtext-ft a {
     font-size: 11px;
   }
+  
 }
 
 @media (max-width: 360px) and (min-height: 660px) {
