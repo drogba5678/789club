@@ -1809,6 +1809,11 @@ a.unlink-decoration {
     padding-top: 1rem;
   }
 
+  .stylebtn-apk {
+    padding-top: 1rem;
+    padding-bottom: 0;
+  }
+
   .linkchtext a {
     text-underline-offset: 2px;
   }
@@ -1926,7 +1931,10 @@ a.unlink-decoration {
   .stylebtnnavigate {
     padding-top: 1rem;
   }
-
+  .stylebtn-apk {
+    padding-top: 1rem;
+    padding-bottom: 0;
+  }
   .linkchmb {
     padding-top: 0.5rem;
   }
@@ -2197,6 +2205,11 @@ a.unlink-decoration {
 
   .stylebtnvpn {
     padding: 1rem 0 0.8rem;
+  }
+
+  .stylebtn-apk {
+    padding-top: 1rem;
+    padding-bottom: 0;
   }
 
   .linkchmb {
