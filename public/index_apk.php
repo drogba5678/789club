@@ -52,6 +52,7 @@
                     width="100%" />
             </a>
         </div>
+        
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtext-apk1 showtextsp">
                 <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
@@ -59,6 +60,7 @@
                     Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
         <?php endif; ?>
+
         <?php if (is_ipadpro() || is_iphone()): ?>
             <div class="linkchtext linkchtext-ft-apk showtextsp">
                 Truy cập ngay <a class="unlink-decoration">789.club</a>

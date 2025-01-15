@@ -37,7 +37,6 @@ require_once "../config/aff.php";
         rel="stylesheet">
     <link href="/build/style.min.css?v=14.0.55" rel="stylesheet">
     <script src="/build/apphd.min.js?v=14.0.1"></script>
-
     <script>
         (function (w, d, s, l, i) {
             w[l] = w[l] || [];
@@ -69,7 +68,6 @@ require_once "../config/aff.php";
                 src="images/icon-chat.webp<?php echo '?v=' . $verimg; ?>" alt="Chat với 789Club"></a>
     </div>
     <article>
-
         <main>
             <header>
                 <div class="container">
