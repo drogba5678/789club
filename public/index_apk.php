@@ -33,7 +33,7 @@
                 Quý khách xem xét kỹ tên miền trước khi tải game <br />
                 để tránh bị giả mạo
             </div>
-            <div id="android" class="row stylebtn stylebtnvpn">
+            <div id="android" class="row stylebtn stylebtn-apk">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                     name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
                     <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
@@ -43,7 +43,7 @@
             <div class="noteapk">Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a></div>
         <?php endif; ?>
 
-        <div class="row stylebtn stylebtnvpn" id="playonweb">
+        <div class="row stylebtn stylebtn-apk" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">

@@ -1496,6 +1496,11 @@ a.unlink-decoration {
     padding-top: .8rem;
   }
 
+  .stylebtn-apk {
+    padding-top: 1rem;
+    padding-bottom: 0;
+  }
+
   .iframebox {
     height: 255px !important;
   }
@@ -1973,10 +1978,6 @@ a.unlink-decoration {
 }
 
 @media (max-width: 360px) {
-  #main .container {
-    padding-left: 8px;
-    padding-right: 8px;
-  }
   .linkchtext a,
   .linkchtext {
     font-size: 12px;
