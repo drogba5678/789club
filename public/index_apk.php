@@ -43,7 +43,6 @@
             <div class="noteapk">Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a></div>
         <?php endif; ?>
 
-        
         <div class="row stylebtn stylebtn-apk" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -55,7 +54,7 @@
         </div>
 
         <?php if (is_android()): ?>
-            <div class="linkchtext linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-apk showtextsp">
                 <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                     Cẩn trọng với trang giả mạo </br>
                     Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
