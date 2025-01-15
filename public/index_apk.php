@@ -29,8 +29,9 @@
         </div>
         <?php endif; ?>
         <?php if (is_android()): ?>
-            <div id="android" class="linkchtext linkchtextform showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+            <div class="linkchtext linkchtextform showtextsp">
+                Quý khách xem xét kỹ tên miền trước khi tải game <br />
+                để tránh bị giả mạo
             </div>
             <div id="android" class="row stylebtn stylebtnvpn">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
@@ -38,9 +39,8 @@
                     <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
                         width="100%" />
                 </a>
-                
-                <div class="noteapk">Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a></div>
             </div>
+            <div class="noteapk">Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a></div>
         <?php endif; ?>
 
         <div class="row stylebtn stylebtnvpn" id="playonweb">
@@ -54,7 +54,7 @@
         </div>
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtext-ft showtextsp">
-                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="10%" />
                     Cẩn trọng với trang giả mạo </br>
                     Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
