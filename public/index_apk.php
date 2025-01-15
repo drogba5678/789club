@@ -53,7 +53,6 @@
             </a>
         </div>
 
-        
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtext-ft showtextsp">
                 <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
