@@ -29,13 +29,16 @@
         </div>
         <?php endif; ?>
         <?php if (is_android()): ?>
+        <div id="android" class="linkchtext linkchtextform showtextsp">
+            Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+        </div>
         <div id="android" class="row stylebtn stylebtnvpn">
             <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                 name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
                 <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
                     width="100%" />
             </a>
-            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
+            <div class="noteipa">Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a></div>
         </div>
         <?php endif; ?>
         <div class="row stylebtn stylebtnvpn" id="playonweb">
