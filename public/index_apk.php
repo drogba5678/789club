@@ -54,7 +54,7 @@
         </div>
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtext-ft showtextsp">
-                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="10%" />
+                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="10% !important" />
                     Cẩn trọng với trang giả mạo </br>
                     Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
