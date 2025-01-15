@@ -1467,10 +1467,6 @@ a.unlink-decoration {
     background-size: 80% 2px;
   }
 
-  .linkchtext-apk {
-    padding-top: .5rem;
-  }
-
   .text-afterform {
     position: relative;
   }
@@ -1980,6 +1976,10 @@ a.unlink-decoration {
 
   .linkchtext-ft-apk {
     padding-top: .3rem;
+  }
+
+  .linkchtext-apk {
+    padding-top: .5rem;
   }
 
   .text-after::after {
