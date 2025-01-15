@@ -52,10 +52,10 @@
                     width="100%" />
             </a>
         </div>
-        
+
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtext-ft showtextsp">
-                <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="10% !important" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                     Cẩn trọng với trang giả mạo </br>
                     Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>

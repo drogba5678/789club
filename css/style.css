@@ -85,6 +85,10 @@ h3 {
   text-underline-offset: 3px;
 }
 
+.linkchtext-icon {
+  width: 10% !important;
+}
+
 .noteapk {
   color: #fff;
   font-size: 10px;
