@@ -52,6 +52,7 @@
                     width="100%" />
             </a>
         </div>
+        
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtext-ft showtextsp">
                 <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" width="10% !important" />
