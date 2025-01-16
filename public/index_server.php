@@ -79,6 +79,7 @@
                     <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
+            
             <div class="noteapk">
                 Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
