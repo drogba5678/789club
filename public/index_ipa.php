@@ -12,6 +12,22 @@
                         width="100%" />
                 </a>
             </div>
+
+            <div class="row stylebtn stylebtn-apk" id="playonweb">
+                <a href="javascript:;" onclick="onPlayWeb(this);"
+                    name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store playweb">
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                        alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                        width="100%" />
+                </a>
+            </div>
+
+            <div class="linkchtext linkchtext-ft linkchtext-apk showtextsp">
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                Cẩn trọng với trang giả mạo </br>
+                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+            </div>
         <?php endif; ?>
         <?php if (is_iphone()): ?>
             <div class="linkchtext linkchtextform showtextsp">
@@ -30,6 +46,21 @@
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
+            <div class="row stylebtn stylebtn-apk" id="playonweb">
+                <a href="javascript:;" onclick="onPlayWeb(this);"
+                    name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store playweb">
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                        alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                        width="100%" />
+                </a>
+            </div>
+
+            <div class="linkchtext linkchtext-ft linkchtext-apk showtextsp">
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                Cẩn trọng với trang giả mạo </br>
+                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+            </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
             <div class="linkchtext linkchtextform showtextsp">
@@ -47,23 +78,23 @@
                 Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
+
+            <div class="row stylebtn stylebtn-apk" id="playonweb">
+                <a href="javascript:;" onclick="onPlayWeb(this);"
+                    name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store playweb">
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                        alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                        width="100%" />
+                </a>
+            </div>
+
+            <div class="linkchtext linkchtext-ft linkchtext-apk showtextsp">
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                Cẩn trọng với trang giả mạo </br>
+                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+            </div>
         <?php endif; ?>
-
-        <div class="row stylebtn stylebtn-apk" id="playonweb">
-            <a href="javascript:;" onclick="onPlayWeb(this);"
-                name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                class="store playweb">
-                <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
-                    alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
-                    width="100%" />
-            </a>
-        </div>
-
-        <div class="linkchtext linkchtext-ft linkchtext-apk showtextsp">
-            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
-            Cẩn trọng với trang giả mạo </br>
-            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
-        </div>
     </div>
 </section>
 </main>
