@@ -27,8 +27,7 @@
 
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-                Quý khách xem xét kỹ tên miền trước khi tải game <br />
-                để tránh bị giả mạo
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <div id="android" class="row stylebtn stylebtn-apk">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"

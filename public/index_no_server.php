@@ -11,9 +11,9 @@
             </a>
         </div>
         <div class="linkchtext linkchtext-ft linkchtext-ftn showtextsp">
-            Truy cập ngay <a class="unlink-decoration">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
-                ><?php echo $conf['cc']; ?></a>
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            Cẩn trọng với trang giả mạo </br>
+            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
         
     </div>

@@ -26,8 +26,7 @@
         <?php if (is_android()): ?>
         <div id="android" class="row stylebtn">
             <div class="linkchtext linkchtextform showtextsp">
-                Quý khách xem xét kỹ tên miền trước khi tải game <br />
-                để tránh bị giả mạo
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                 name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
@@ -46,8 +45,9 @@
         </div>
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Truy cập ngay <a class="unlink-decoration">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration unlink-decoration"><?php echo $conf['cc']; ?></a>
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            Cẩn trọng với trang giả mạo </br>
+            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
         <?php if (is_ipadpro()): ?>
             <div class="row navigate-text" id="ios">

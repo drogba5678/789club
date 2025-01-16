@@ -79,13 +79,13 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                     </div>
-                    <div class="linkchtext linkchtexttop"><a class="unlink-decoration">789.club</a> đã chuyển qua tên miền
-                        <a rel="nofollow noopener sponsored"
-                            class="text-after unlink-decoration">789club.top</a>
+                    <div class="linkchtext linkchtexttop">
+                        <img class="linkchtext-icon" src="images/icon-protect.png<?php echo '?v=' . $verimg; ?>" />
+                        <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất
                     </div>
                 </div>
             </header>
-            
+
             <section id="form">
                 <div class="container">
                     <div class="row">
@@ -111,9 +111,9 @@ require_once "../config/aff.php";
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">
-                        Truy cập ngay <a class="unlink-decoration">789.club</a>
-                        để kiểm tra tên miền <a class="text-after unlink-decoration"
-                            ><?php echo $conf['cc']; ?></a>
+                        <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                        Cần trọng với trang giả mạo</br>
+                        Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
                     </div>
                 </div>
             </section>

@@ -16,8 +16,7 @@
         <?php if (is_iphone()): ?>
         <div id="ios" class="row stylebtn">
             <div class="linkchtext linkchtextform showtextsp">
-                Quý khách xem xét kỹ tên miền trước khi tải game <br />
-                để tránh bị giả mạo
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -38,8 +37,7 @@
         <?php if (is_ipadpro()): ?>
         <div class="row stylebtn ipadpro">
             <div class="linkchtext linkchtextform showtextsp">
-                Quý khách xem xét kỹ tên miền trước khi tải game <br />
-                để tránh bị giả mạo
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                 name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -58,9 +56,9 @@
         </div>
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Truy cập ngay <a class="unlink-decoration">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
-                ><?php echo $conf['cc']; ?></a>
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            Cẩn trọng với trang giả mạo </br>
+            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
     </div>
 </section>

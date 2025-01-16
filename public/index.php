@@ -2,8 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <div class="linkchtext linkchtextform showtextsp">
-            Quý khách xem xét kỹ tên miền trước khi tải game <br />
-            để tránh bị giả mạo
+            Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
         </div>
         <?php if (is_android()): ?>
         <div id="android" class="row stylebtn">
@@ -43,9 +42,9 @@
             </a>
         </div>
         <div class="linkchtext linkchtext-ft showtextsp">
-            Truy cập ngay <a class="unlink-decoration">789.club</a>
-            để kiểm tra tên miền <a class="text-after text-after-mb unlink-decoration"
-                ><?php echo $conf['cc']; ?></a>
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            Cẩn trọng với trang giả mạo </br>
+            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
     </div>
 </section>
