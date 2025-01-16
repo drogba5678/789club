@@ -6,7 +6,7 @@ $showCanonical = true;
 $fbmeta = null;
 $domaindl = 'https://emgaimua.vip/android.html';
 $webgame = $conf['wg'];
-$verimg = '15.0.1';
+$verimg = '15.0.2';
 switch ($_SERVER['HTTP_HOST']) {
 	case '789club.tv':
 		$affId = "d1978c03c2773fe2113750c3bf2585e6";

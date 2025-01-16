@@ -26,8 +26,8 @@
                 </a>
             </div>
             <div class="noteapk">
-                Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
-                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
+                Game trên App Store đang nâng cấp, vui lòng tải file .ipa<br/>
+                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
         <?php endif; ?>
