@@ -14,7 +14,7 @@
             </div>
             <div class="noteapk">
                 Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
-                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
+                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
 
             <div class="row stylebtn stylebtn-apk" id="playonweb">
@@ -48,7 +48,7 @@
             </div>
             <div class="noteapk">
                 Game trên App Store đang nâng cấp, vui lòng tải file .ipa<br/>
-                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
+                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
             <div class="row stylebtn stylebtn-apk" id="playonweb">
@@ -76,12 +76,12 @@
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
+                    <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
             <div class="noteapk">
                 Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
-                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
+                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
 
             <div class="row stylebtn stylebtn-apk" id="playonweb">
