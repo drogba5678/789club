@@ -35,7 +35,7 @@ require_once "../config/aff.php";
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
-    <link href="/build/style.min.css?v=15.0.0" rel="stylesheet">
+    <link href="/build/style.min.css?v=15.0.1" rel="stylesheet">
     <script src="/build/apphd.min.js?v=15.0.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -69,7 +69,6 @@ require_once "../config/aff.php";
     </div>
     <article>
         <main>
-
             <header>
                 <div class="container">
                     <div class="row">
@@ -80,7 +79,7 @@ require_once "../config/aff.php";
                         </div>
                     </div>
                     <div class="linkchtext linkchtexttop">
-                        <img class="linkchtext-icon" src="images/icon-protect.png<?php echo '?v=' . $verimg; ?>" />
+                        <img class="linkchtext-icon-top" src="images/icon-protect.png<?php echo '?v=' . $verimg; ?>" />
                         <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất
                     </div>
                 </div>
