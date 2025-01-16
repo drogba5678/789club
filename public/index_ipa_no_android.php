@@ -11,27 +11,39 @@
             </a>
         </div>
         <?php if (is_iphone()): ?>
+            <div class="linkchtext linkchtextform showtextsp">
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+            </div>
+            <div id="ios" class="row stylebtn stylebtn-apk">
+                <a id="taiios" target="_blank"
+                    href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
+                    rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store playweb">
+                    <img src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
+                </a>
+            </div>
+            <div class="noteapk">
+                Game trên App Store đang nâng cấp, vui lòng tải file .ipa<br/>
+                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
+            </div>
             
-        <div id="ios" class="row stylebtn stylebtnvpn">
-            <a id="taiios" target="_blank"
-                href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
-                rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                class="store playweb">
-                <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
-            </a>
-            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
-        </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
-        <div class="row stylebtn stylebtnvpn ipadpro">
-            <a id="taiios" target="_blank"
-                href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
-                rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                class="store playweb">
-                <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
-            </a>
-            <small>Vui lòng xem hướng dẫn cài đặt bên dưới</small>
-        </div>
+            <div class="linkchtext linkchtextform showtextsp">
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+            </div>
+            <div id="ios" class="row stylebtn stylebtn-apk">
+                <a id="taiios" target="_blank"
+                    href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
+                    rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store playweb">
+                    <img src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
+                </a>
+            </div>
+            <div class="noteapk">
+                Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
+                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
+            </div>
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
             <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
