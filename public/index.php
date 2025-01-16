@@ -88,7 +88,7 @@
 </section>
 </main>
 <div class="bttomses">
-    <div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div>
+    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . $verimg; ?>" alt=""></div>
 </div>
 </article>
 <?php include("partials/content.php"); ?>

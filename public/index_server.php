@@ -43,7 +43,7 @@
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-ios.png" alt="tải 789 club Ios" width="100%" />
+                    <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
             <div class="noteapk">
@@ -79,7 +79,7 @@
                     <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
-            
+
             <div class="noteapk">
                 Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
@@ -105,7 +105,7 @@
 </section>
 </main>
 <div class="bttomses">
-    <div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div>
+    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . $verimg; ?>" alt=""></div>
 </div>
 </article>
 <section id="huongdan">
