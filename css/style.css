@@ -1487,7 +1487,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0 0 1rem;
+    padding: 1rem 0 1rem;
     background: url(../images/line.png?v=8.0.0) bottom center no-repeat;
     background-size: 80% 2px;
   }
@@ -1815,7 +1815,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0.2rem 0 .6rem;
+    padding: 0.3rem 0 .6rem;
   }
 
   .stylebtnnavigate {
@@ -1921,7 +1921,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0 0 0.6rem;
+    padding: 0.3rem 0.6rem;
   }
 
   .stylebtnvpn {
@@ -2203,7 +2203,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0 0 0.5rem;
+    padding: 0.3rem 0.5rem;
   }
 
   .stylebtnvpn {
