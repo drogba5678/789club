@@ -42,7 +42,7 @@
                 <a id="taiios" target="_blank"
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                    class="store playweb">
+                    class="store btn-store">
                     <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
@@ -75,7 +75,7 @@
                 <a id="taiios" target="_blank"
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                    class="store playweb">
+                    class="store btn-store">
                     <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
