@@ -1972,10 +1972,6 @@ a.unlink-decoration {
     padding-top: .3rem;
   }
 
-  .linkchtext-apk {
-    padding-top: .3rem;
-  }
-
   .text-after::after {
     right: -12%;
     top: -10%;
