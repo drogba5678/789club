@@ -1,7 +1,6 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
-
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
@@ -28,7 +27,7 @@
             </a>
         </div>
 
-        <div class="linkchtext linkchtext-apk showtextsp">
+        <div class="linkchtext linkchtext-ft showtextsp">
             <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
@@ -62,7 +61,7 @@
                 </a>
             </div>
 
-            <div class="linkchtext linkchtext-ft linkchtext-apk showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
                 <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
@@ -96,7 +95,7 @@
                 </a>
             </div>
 
-            <div class="linkchtext linkchtext-ft linkchtext-apk showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
                 <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
