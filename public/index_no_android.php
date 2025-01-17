@@ -2,15 +2,28 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <?php if (is_android()): ?>
-        <div class="row stylebtn stylebtnvpn" id="android">
-            <a href="javascript:;" onclick="onPlayWeb(this);"
-                name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                class="store btn-store">
-                <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
-                    alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
-                    width="100%" />
-            </a>
-        </div>
+            <div class="row stylebtn stylebtnnavigate" id="android">
+                <a href="javascript:;" onclick="onPlayWeb(this);"
+                    name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
+                    class="store btn-store">
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                        alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
+                        width="100%" />
+                </a>
+            </div>
+            <div class="linkchtext linkchtext-ft showtextsp">
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+            </div>
+            <div class="row navigate-text" id="ios">
+                <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+                <div class="linkchtext linkchtext-ft">
+                    Game trên App Store đang nâng cấp. </br>
+                    Quý khách có thể tải app trên CH Play dành cho Android.</br>
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                    Các app trên iOS/App store khác đều là giả mạo.
+                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                </div>
+            </div>
         <?php endif; ?>
         
         <?php if (is_iphone()): ?>
@@ -33,6 +46,11 @@
                     width="100%" />
             </a>
         </div>
+        <div class="linkchtext linkchtext-ft showtextsp">
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            Cẩn trọng với trang giả mạo </br>
+            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+        </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
         <div class="row stylebtn ipadpro">
@@ -54,12 +72,13 @@
                     width="100%" />
             </a>
         </div>
-        <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
             <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
+        <?php endif; ?>
+       
     </div>
 </section>
 </main>
