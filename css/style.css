@@ -1848,8 +1848,8 @@ a.unlink-decoration {
   }
 
   .navigate-text {
-    margin-top: .9rem;
-    padding-top: .9rem;
+    margin-top: .5rem;
+    padding-top: calc(.5rem + 2px)
   }
   
   .navigate-text>img {
