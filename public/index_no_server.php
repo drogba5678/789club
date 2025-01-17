@@ -1,7 +1,10 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
-        <div class="row stylebtn stylebtnvpn" id="playonweb">
+        <div class="linkchtext linkchtextform showtextsp">
+               Bản cài đặt đang được nâng cấp và sẽ sớm khả dụng.
+            </div>
+        <div class="row stylebtn" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
