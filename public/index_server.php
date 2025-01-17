@@ -1,6 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
+        
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
