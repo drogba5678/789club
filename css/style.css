@@ -1804,6 +1804,10 @@ a.unlink-decoration {
     font-size: 12px;
   }
 
+  .linkchtext-ft {
+    padding-top: .5rem;
+  }
+
   .stylebtn {
     padding: 0.2rem 0 .6rem;
   }
@@ -1824,10 +1828,6 @@ a.unlink-decoration {
   .text-afterform::after {
     right: -26%;
     top: 8%;
-  }
-
-  .linkchtext-ft {
-    margin-bottom: 10px !important;
   }
 
   .text-after::after {
@@ -1851,7 +1851,7 @@ a.unlink-decoration {
   }
 
   .stylebtnvpn {
-    padding: 1.5rem 0 0.5rem;
+    padding: .5rem 0 0
   }
 
   footer {
@@ -1919,7 +1919,7 @@ a.unlink-decoration {
   }
 
   .stylebtnvpn {
-    padding: 1.5rem 0 0.2rem;
+    padding: .5rem 0 0;
   }
 
   .stylebtnnavigate {
@@ -2207,7 +2207,7 @@ a.unlink-decoration {
   }
 
   .stylebtnvpn {
-    padding: 1rem 0 0.8rem;
+    padding: .5rem 0 0;
   }
 
   .stylebtn-apk {
