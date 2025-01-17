@@ -1921,7 +1921,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0.3rem 0.6rem;
+    padding: 0.3rem 0 .6rem;
   }
 
   .stylebtnvpn {
@@ -2203,7 +2203,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0.3rem 0.5rem;
+    padding: 0.3rem 0 .5rem;
   }
 
   .stylebtnvpn {
