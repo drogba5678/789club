@@ -1,6 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
+
         <?php if (is_android()): ?>
             <div class="row stylebtn stylebtnnavigate" id="android">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
@@ -17,7 +18,7 @@
             <div class="row navigate-text" id="android">
                 <img src="images/die-chplay.png<?php echo '?v=' . $verimg; ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
-                    Game trên CH Play đang nâng cấp. </br>
+                    Game trên CH Play đang nâng cấp.</br>
                     Quý khách có thể tải app trên App Store dành cho iOS.</br>
                     <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                     Các app trên CH Play khác đều là giả mạo.
@@ -52,6 +53,7 @@
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
         <?php endif; ?>
+
         <?php if (is_ipadpro()): ?>
         <div class="row stylebtn ipadpro">
             <div class="linkchtext linkchtextform showtextsp">
