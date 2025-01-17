@@ -1,6 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
+        
         <?php if (is_android()): ?>
             <div class="row stylebtn stylebtnnavigate" id="android">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
