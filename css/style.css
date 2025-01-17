@@ -1779,7 +1779,7 @@ a.unlink-decoration {
   }
 
   .linkchtext {
-    margin-bottom: 1rem;
+    margin-bottom: 0;
   }
 
   .linkchtexttop {
