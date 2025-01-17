@@ -15,7 +15,7 @@
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <div class="row navigate-text" id="android">
-                <img src="images/die-chplay.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+                <img src="images/die-android.png<?php echo '?v=' . $verimg; ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
                     Game trên CH Play đang nâng cấp.</br>
                     Quý khách có thể tải app trên App Store dành cho iOS.</br>
@@ -25,7 +25,7 @@
                 </div>
             </div>
         <?php endif; ?>
-        
+
         <?php if (is_iphone()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
