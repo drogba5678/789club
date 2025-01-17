@@ -2050,7 +2050,8 @@ a.unlink-decoration {
   .linkchtextform a,
   .linkchtext span,
   .linkchtext,
-  .linkchtext-ft a {
+  .linkchtext-ft a,
+  .navigate-text .linkchtext {
     font-size: 11px;
   }
   

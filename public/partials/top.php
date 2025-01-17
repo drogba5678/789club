@@ -35,7 +35,7 @@ require_once "../config/aff.php";
     <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
-    <link href="/build/style.min.css?v=15.0.1" rel="stylesheet">
+    <link href="/build/style.min.css?v=15.0.2" rel="stylesheet">
     <script src="/build/apphd.min.js?v=15.0.0"></script>
     <script>
         (function (w, d, s, l, i) {

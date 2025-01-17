@@ -14,7 +14,7 @@
             <div class="linkchtext linkchtext-ft showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
-            <div class="row navigate-text" id="ios">
+            <div class="row navigate-text" id="android">
                 <img src="images/die-appstore.png<?php echo '?v=' . $verimg; ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
