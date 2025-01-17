@@ -11,7 +11,6 @@
                         width="100%" />
                 </a>
             </div>
-            
             <div class="linkchtext linkchtext-ft showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
