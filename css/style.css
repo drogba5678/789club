@@ -1819,6 +1819,7 @@ a.unlink-decoration {
   .stylebtnnavigate {
     padding-top: calc(.5rem + 2px);
     margin-top: .5rem;
+    padding-bottom: 0;
   }
 
   .stylebtn-apk {
@@ -1928,7 +1929,9 @@ a.unlink-decoration {
   }
 
   .stylebtnnavigate {
-    padding-top: 1rem;
+    padding-top: calc(.5rem + 2px);
+    margin-top: .5rem;
+    padding-bottom: 0;
   }
 
   .stylebtn-apk {
