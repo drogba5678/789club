@@ -117,6 +117,12 @@ h3 {
   width: 3%;
 }
 
+.noteapk a {
+  margin: 0;
+  padding: 0;
+  padding-bottom: .5rem;
+}
+
 
 .showtextsp {
   display: none;

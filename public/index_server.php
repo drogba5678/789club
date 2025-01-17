@@ -1,7 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
-        
+
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
@@ -14,7 +14,7 @@
                 </a>
             </div>
             <div class="noteapk">
-                Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
+                <p>Game trên CH Play đang nâng cấp, vui lòng tải file .apk</p>
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
 
@@ -48,7 +48,7 @@
                 </a>
             </div>
             <div class="noteapk">
-                Game trên App Store đang nâng cấp, vui lòng tải file .ipa<br/>
+                <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
@@ -82,8 +82,8 @@
             </div>
 
             <div class="noteapk">
-                Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
-                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
+                <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
+                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
 
             <div class="row stylebtn stylebtn-apk" id="playonweb">

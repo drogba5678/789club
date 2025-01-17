@@ -61,7 +61,7 @@
                 </a>
             </div>
             <div class="noteapk">
-                Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/>
+                <p>Game trên CH Play đang nâng cấp, vui lòng tải file .apk</p>
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
 
