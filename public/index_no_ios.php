@@ -25,7 +25,7 @@
                 </div>
             </div>
         <?php endif; ?>
-        
+
         <?php if (is_ipadpro()): ?>
             <div class="row stylebtn stylebtnnavigate">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
@@ -70,6 +70,7 @@
                         width="100%" />
                 </a>
             </div>
+            
             <div class="linkchtext linkchtext-ft showtextsp">
                 <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                 Cẩn trọng với trang giả mạo </br>
