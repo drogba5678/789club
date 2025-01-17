@@ -25,7 +25,6 @@
                 </div>
             </div>
         <?php endif; ?>
-
         <?php if (is_iphone()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
