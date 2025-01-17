@@ -418,7 +418,6 @@ img {
   position: relative;
   z-index: 11;
   display: none;
-  margin-top: 1rem;
 }
 
 .stylebtn {
@@ -1225,9 +1224,6 @@ a.unlink-decoration {
 }
 
 @media (min-height: 890px) {
-  #main {
-    margin-top: 2rem;
-  }
 
   header {
     padding-top: 2%;
@@ -1687,10 +1683,6 @@ a.unlink-decoration {
     margin-bottom: 2rem;
   }
 
-  #main {
-    margin-top: 1.5rem;
-  }
-
   #form {
     padding: 0 7px;
   }
@@ -1895,8 +1887,7 @@ a.unlink-decoration {
     padding: 0 5px;
   }
   .bt-iframes {
-    margin-top: -0.2rem;
-    margin-bottom: -0.7rem;
+    margin-top: -0.4rem;
   }
 }
 
@@ -1921,10 +1912,6 @@ a.unlink-decoration {
   .linkchtextform {
     padding-top: calc(0.5rem + 2px);
     margin: .5rem 0 0;
-  }
-
-  #main {
-    margin-top: 1.2rem;
   }
 
   .stylebtn {
@@ -2059,9 +2046,6 @@ a.unlink-decoration {
 @media (max-width: 360px) and (min-height: 660px) {
   .logo {
     width: 28%;
-  }
-  #main {
-    margin-top: 1.5rem;
   }
   .slogan {
     width: 60%;
@@ -2218,10 +2202,6 @@ a.unlink-decoration {
     margin-bottom: -0.4rem;
   }
 
-  #main {
-    margin-top: 1rem;
-  }
-
   .stylebtn {
     padding: 0 0 0.5rem;
   }
@@ -2246,11 +2226,6 @@ a.unlink-decoration {
 
   .bxhiframe {
     max-width: 272px;
-  }
-
-  .bt-iframes {
-    margin-top: -0.3rem;
-    margin-bottom: -0.1rem;
   }
 
   .iframebox {
