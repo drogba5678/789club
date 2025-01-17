@@ -1786,6 +1786,11 @@ a.unlink-decoration {
     margin-bottom: 1rem;
   }
 
+  .linkchtexttop {
+    margin-top: -.3rem;
+    margin-bottom: 1rem;
+  }
+
   .linkchtextform {
     padding-top: calc(0.5rem + 2px);
     margin: .5rem 0 0;
@@ -1911,10 +1916,6 @@ a.unlink-decoration {
 
   header {
     padding-top: .5rem;
-  }
-
-  .linkchtext {
-    margin-bottom: 1rem;
   }
 
   .linkchtextform {
