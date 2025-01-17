@@ -26,10 +26,10 @@
             </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
-            <div class="row stylebtn stylebtnnavigate ipadpro">
+            <div class="row stylebtn stylebtnnavigate">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
-                    class="store btn-store">
+                    class="store playweb">
                     <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
@@ -46,13 +46,14 @@
                     <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
                     Các app trên iOS/App store khác đều là giả mạo.
                     <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                </div>
             </div>
         <?php endif; ?>
         <?php if (is_android()): ?>
+            <div class="linkchtext linkchtextform showtextsp">
+                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+            </div>
             <div id="android" class="row stylebtn">
-                <div class="linkchtext linkchtextform showtextsp">
-                    Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
-                </div>
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                     name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
                     <img src="images/btn-chplay.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
