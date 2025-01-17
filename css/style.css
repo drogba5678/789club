@@ -117,7 +117,7 @@ h3 {
   width: 3%;
 }
 
-.noteapk a {
+.noteapk p {
   margin: 0;
   padding: 0;
   padding-bottom: .5rem;
@@ -2213,7 +2213,7 @@ a.unlink-decoration {
     padding-top: .3rem;
     padding-bottom: 0;
   }
-  
+
   .linkchmb {
     padding-top: 0.5rem;
   }
