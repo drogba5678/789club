@@ -1932,6 +1932,11 @@ a.unlink-decoration {
     padding-top: 1rem;
   }
 
+  .stylebtn-apk {
+    padding-top: .3rem;
+    padding-bottom: 0;
+  }
+
   .noteapk {
     padding-top: .4rem;
   }
