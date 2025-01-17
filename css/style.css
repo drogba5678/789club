@@ -1823,7 +1823,7 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: 1rem;
+    padding-top: .3rem;
     padding-bottom: 0;
   }
 
@@ -1931,14 +1931,7 @@ a.unlink-decoration {
   .stylebtnnavigate {
     padding-top: 1rem;
   }
-  .stylebtn-apk {
-    padding-top: .3rem;
-    padding-bottom: 0;
-  }
-  .stylebtn-apk1 {
-    padding-top: .4rem;
-    padding-bottom: 0;
-  }
+
   .noteapk {
     padding-top: .4rem;
   }
@@ -2220,12 +2213,7 @@ a.unlink-decoration {
     padding-top: .3rem;
     padding-bottom: 0;
   }
-
-  .stylebtn-apk1 {
-    padding-top: .4rem;
-    padding-bottom: 0;
-  }
-
+  
   .linkchmb {
     padding-top: 0.5rem;
   }
