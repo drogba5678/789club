@@ -1,6 +1,7 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
+        
         <div class="linkchtext linkchtextform showtextsp">
                Bản cài đặt đang được nâng cấp và sẽ sớm khả dụng.
             </div>
