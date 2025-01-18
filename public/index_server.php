@@ -17,7 +17,7 @@
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
 
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">
@@ -51,7 +51,7 @@
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -79,13 +79,12 @@
                     <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
-
             <div class="noteapk">
                 <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
                 <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
 
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
