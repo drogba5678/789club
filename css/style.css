@@ -1511,6 +1511,12 @@ a.unlink-decoration {
     background:unset;
   }
 
+  .stylebtnweb-apk {
+    padding-top: 1rem;
+    padding-bottom: 0;
+    background:unset;
+  }
+
   .iframebox {
     height: 255px !important;
   }
@@ -1828,8 +1834,14 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: .4rem;
+    padding-top: 0;
     padding-bottom: 0;
+  }
+
+  .stylebtnweb-apk {
+    padding-top: 1.4rem;
+    padding-bottom: 0;
+    background:unset;
   }
 
   .linkchtext a {
@@ -1940,8 +1952,14 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: .4rem;
+    padding-top: 0;
     padding-bottom: 0;
+  }
+
+  .stylebtnweb-apk {
+    padding-top: 1.4rem;
+    padding-bottom: 0;
+    background:unset;
   }
 
   .noteapk {
@@ -2222,8 +2240,14 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: .4rem;
+    padding-top: 0;
     padding-bottom: 0;
+  }
+
+  .stylebtnweb-apk {
+    padding-top: 1.4rem;
+    padding-bottom: 0;
+    background:unset;
   }
 
   .linkchmb {

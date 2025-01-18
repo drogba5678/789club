@@ -46,7 +46,7 @@
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -62,7 +62,7 @@
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
         <?php endif; ?>
-        
+
         <?php if (is_ipadpro()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
@@ -79,8 +79,7 @@
                 <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
-
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
