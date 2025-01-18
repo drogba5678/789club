@@ -12,7 +12,7 @@
                     <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnvpn" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -40,7 +40,7 @@
                     <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
-            <div class="row stylebtn stylebtn-apk" id="playonweb">
+            <div class="row stylebtn stylebtnvpn" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
