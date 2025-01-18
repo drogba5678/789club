@@ -62,6 +62,7 @@
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
         <?php endif; ?>
+        
         <?php if (is_ipadpro()): ?>
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
