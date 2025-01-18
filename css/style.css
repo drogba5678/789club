@@ -1468,7 +1468,7 @@ a.unlink-decoration {
 
   .linkchtexttop {
     margin-top: -.3rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
   }
 
   .text-afterform {
@@ -1649,6 +1649,10 @@ a.unlink-decoration {
     font-size: 12px;
   }
 
+  .linkchtext-ft {
+    padding-top: .1rem;
+  }
+
   .logoft {
     justify-content: center;
     margin: 0 auto;
@@ -1784,7 +1788,7 @@ a.unlink-decoration {
 
   .linkchtexttop {
     margin-top: -.3rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
   }
 
   .linkchtextform {
@@ -1809,11 +1813,12 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft {
-    padding-top: .3rem;
+    padding-top: .1rem;
   }
 
   .stylebtn {
-    padding: 0.3rem 0 .6rem;
+    padding-top: 0;
+    padding-bottom: calc(.5rem + 2px);
   }
 
   .stylebtnnavigate {
@@ -1857,7 +1862,7 @@ a.unlink-decoration {
   }
 
   .stylebtnvpn {
-    padding: .5rem 0 0
+    padding: .7rem 0 0
   }
 
   footer {
@@ -1921,11 +1926,11 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0.3rem 0 .6rem;
+    padding-bottom: calc(.5rem + 2px);
   }
 
   .stylebtnvpn {
-    padding: .5rem 0 0;
+    padding: .7rem 0 0;
   }
 
   .stylebtnnavigate {
@@ -1972,6 +1977,10 @@ a.unlink-decoration {
 
   .linkchtext-ft-apk {
     padding-top: .3rem;
+  }
+
+  .linkchtext-ft {
+    padding-top: .1rem;
   }
 
   .text-after::after {
@@ -2205,11 +2214,11 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding: 0.3rem 0 .5rem;
+    padding-bottom: calc(.5rem + 2px);
   }
 
   .stylebtnvpn {
-    padding: .5rem 0 0;
+    padding: .7em 0 0;
   }
 
   .stylebtn-apk {
