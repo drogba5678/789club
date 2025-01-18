@@ -1500,8 +1500,8 @@ a.unlink-decoration {
   .stylebtnnavigate {
     background: url(../images/line.png?v=8.0.0) top center no-repeat;
     background-size: 80% 2px;
-    padding-top: 1rem;
-    margin-top: 1rem;
+    padding-top: .5rem;
+    margin-top: .5rem;
     padding-bottom: 0;
   }
 
@@ -1854,11 +1854,11 @@ a.unlink-decoration {
 
   .navigate-text {
     margin-top: .5rem;
-    padding-top: calc(.5rem + 2px)
+    padding-top: calc(1.5rem + 2px)
   }
   
   .navigate-text>img {
-    margin: 0 auto .7rem;
+    margin: 0 auto .5rem;
   }
 
   .stylebtnvpn {
