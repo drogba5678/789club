@@ -32,7 +32,7 @@ require_once "../config/aff.php";
     <meta name="affId" content="<?php echo $affId; ?>">
     <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
-    <title>789Club:Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2024</title>
+    <title>789Club: Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2025</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
     <link href="/build/style.min.css?v=15.0.32" rel="stylesheet">
