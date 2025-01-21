@@ -1813,7 +1813,9 @@ a.unlink-decoration {
   }
 
   .linkchtext a,
-  .linkchtext {
+  .linkchtext,
+  .linkchtext-ftn,
+  .linkchtext-ftn a {
     font-size: 14px;
   }
 
@@ -2006,7 +2008,9 @@ a.unlink-decoration {
   }
 
   .linkchtext a,
-  .linkchtext {
+  .linkchtext,
+  .linkchtext-ftn,
+  .linkchtext-ftn a {
     font-size: 13px;
   }
 
@@ -2084,7 +2088,9 @@ a.unlink-decoration {
   }
 
   .linkchtext a,
-  .linkchtext {
+  .linkchtext,
+  .linkchtext-ftn,
+  .linkchtext-ftn a {
     font-size: 12px;
   }
 
