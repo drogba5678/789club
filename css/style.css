@@ -1693,8 +1693,8 @@ a.unlink-decoration {
 
 @media (max-width: 640px) {
   article {
-    min-height: 89vh;
-    padding-bottom: 1.5rem;
+    min-height: 100svh;
+    padding-bottom: .5rem;
   }
 
   header {

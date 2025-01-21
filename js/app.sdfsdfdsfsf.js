@@ -103,7 +103,6 @@ $(document).ready(function () {
     if (isAndroid) {
       $("body").addClass("stylemain");
     }
-    $("article").css("min-height", $(window).height() + "px");
     return;
   }
 
@@ -120,7 +119,6 @@ $(document).ready(function () {
     if (isIos) {
       $("body").addClass("stylemain");
     }
-    $("article").css("min-height", $(window).height() + "px");
     return;
   }
 
