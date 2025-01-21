@@ -1656,7 +1656,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft {
-    padding-top: .1rem;
+    padding-top: .2rem;
   }
 
   .linkchtext-ft-apk {
@@ -1803,7 +1803,7 @@ a.unlink-decoration {
 
   .linkchtextform {
     padding-top:.5rem;
-    margin: .4rem 0 0;
+    margin: .5rem 0 0;
   }
 
   .linkchtext a,
@@ -1832,7 +1832,7 @@ a.unlink-decoration {
 
   .stylebtn {
     padding-top: 0;
-    padding-bottom: calc(.5rem + 2px);
+    padding-bottom: .5rem;
   }
 
   .stylebtnnavigate {
@@ -1946,11 +1946,11 @@ a.unlink-decoration {
 
   .linkchtextform {
     padding-top: 0.5rem;
-    margin: .4rem 0 0;
+    margin: .5rem 0 0;
   }
 
   .stylebtn {
-    padding-bottom: calc(.5rem + 2px);
+    padding-bottom: .4rem;
   }
 
   .stylebtnvpn {
@@ -2006,7 +2006,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft {
-    padding-top: .1rem;
+    padding-top: .2rem;
   }
 
   .linkchtext-ft-apk {
@@ -2244,7 +2244,7 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding-bottom: calc(.5rem + 2px);
+    padding-bottom: .4rem;
   }
 
   .stylebtnvpn {
