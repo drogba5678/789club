@@ -18,7 +18,6 @@
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
-        
     </div>
 </section>
 </main>
