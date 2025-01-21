@@ -1832,7 +1832,7 @@ a.unlink-decoration {
 
   .linkchtext-ftn {
     margin: 0;
-    padding-top: .8rem;
+    padding-top: 1.2rem;
   }
 
   .linkchtext-ft {
@@ -1849,8 +1849,8 @@ a.unlink-decoration {
   }
 
   .stylebtnplayweb {
-    padding-top: .1rem;
-    padding-bottom: .3rem;
+    padding-top: .3rem;
+    padding-bottom: .4rem;
   }
 
   .stylebtnnavigate {
