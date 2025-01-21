@@ -13,7 +13,7 @@
                     width="100%" />
             </a>
         </div>
-        <div class="linkchtext linkchtext-ft linkchtext-ftn showtextsp">
+        <div class="linkchtext-ftn showtextsp">
             <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>

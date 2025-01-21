@@ -62,7 +62,8 @@ h3 {
 .linkchtext,
 .linkchtext-ft,
 .linkchtextform,
-.linkchtext span {
+.linkchtext span,
+.linkchtext-ftn {
   color: #fff;
   text-align: center;
   width: 100%;
@@ -72,7 +73,8 @@ h3 {
 
 .linkchtext a,
 .linkchtext-ft a,
-.linkchtextform a {
+.linkchtextform a,
+.linkchtext-ftn a {
   text-transform: uppercase;
   font-size: 18px;
   font-weight: 700;
@@ -1444,19 +1446,17 @@ a.unlink-decoration {
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
-  .linkchtext-ft a {
+  .linkchtext-ft a,
+  .linkchtext-ftn a {
     font-size: 13px;
   }
 
   .linkchtext,
   .linkchtext-ft,
+  .linkchtext-ftn,
   .linkchtextform,
   .linkchtext span {
     font-weight: 500;
-  }
-
-  .linkchtext.linkchtext-ftn {
-    margin-top: 0.5rem;
   }
 
   .linkchtextform {
@@ -1826,6 +1826,11 @@ a.unlink-decoration {
   .linkchtext span,
   .linkchtext-ft a {
     font-size: 12px;
+  }
+
+  .linkchtext-ftn {
+    margin: 0;
+    padding-top: .8rem;
   }
 
   .linkchtext-ft {
