@@ -1492,6 +1492,12 @@ a.unlink-decoration {
     background-size: 80% 2px;
   }
 
+  .stylebtnplayweb {
+    padding: .5rem 0 1rem;
+    background: url(../images/line.png?v=9.0.0) bottom center no-repeat;
+    background-size: 80% 2px;
+  }
+
   .stylebtnvpn {
     padding: 1.5rem 0;
     background: transparent;
@@ -1833,6 +1839,11 @@ a.unlink-decoration {
   .stylebtn {
     padding-top: .1rem;
     padding-bottom: .5rem;
+  }
+
+  .stylebtnplayweb {
+    padding-top: .1rem;
+    padding-bottom: .3rem;
   }
 
   .stylebtnnavigate {

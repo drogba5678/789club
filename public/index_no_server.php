@@ -4,7 +4,7 @@
         <div class="linkchtext linkchtextform showtextsp">
                Bản cài đặt đang được nâng cấp và sẽ sớm khả dụng.
             </div>
-        <div class="row stylebtn" id="playonweb">
+        <div class="row stylebtnplayweb" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
