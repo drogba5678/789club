@@ -69,7 +69,6 @@ require_once "../config/aff.php";
     </div>
     <article>
         <main>
-
             <header>
                 <div class="container">
                     <div class="row">
