@@ -98,7 +98,7 @@ h3 {
   font-size: 10px;
   text-align: center;
   padding-top: .5rem;
-  padding-bottom: calc(.5rem + 2px);
+  padding-bottom: .6rem;
   background: url(../images/line.png?v=8.0.0) bottom center no-repeat;
   background-size: 80% 2px;
 }
@@ -120,7 +120,7 @@ h3 {
 .noteapk p {
   margin: 0;
   padding: 0;
-  padding-bottom: .3rem;
+  padding-bottom: .5rem;
 }
 
 
@@ -1660,7 +1660,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft-apk {
-    padding-top: .2rem;
+    padding-top: .1rem;
   }
 
   .logoft {
@@ -1802,8 +1802,8 @@ a.unlink-decoration {
   }
 
   .linkchtextform {
-    padding-top:.4rem;
-    margin: .5rem 0 0;
+    padding-top:.5rem;
+    margin: .4rem 0 0;
   }
 
   .linkchtext a,
@@ -1827,7 +1827,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft-apk {
-    padding-top: .2rem;
+    padding-top: .1rem;
   }
 
   .stylebtn {
@@ -1945,8 +1945,8 @@ a.unlink-decoration {
   }
 
   .linkchtextform {
-    padding-top: 0.4rem;
-    margin: .5rem 0 0;
+    padding-top: 0.5rem;
+    margin: .4rem 0 0;
   }
 
   .stylebtn {
@@ -2010,7 +2010,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft-apk {
-    padding-top: .2rem;
+    padding-top: .1rem;
   }
 
   .text-after::after {
