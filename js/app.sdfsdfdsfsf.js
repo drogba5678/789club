@@ -3,7 +3,8 @@ var countClick = 1;
 $(document).ready(function () {
   var allUrl = window.location.href;
   if (allUrl.search('#huongdan' != -1)) {
-    window.location.href = allUrl.replace('#huongdan', '')
+    console.log(allUrl.replace('#huongdan', ''));
+    
   }
 
   lazyLoading();
