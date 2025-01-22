@@ -1,6 +1,10 @@
 "use strict";
 var countClick = 1;
 $(document).ready(function () {
+  
+  if (history.scrollRestoration) {
+    history.scrollRestoration = "manual";
+  }
   var allUrl = window.location.href;
   if (allUrl.indexOf('#huongdan') != -1) {
     window.location.href = allUrl.replace('#huongdan', '');
