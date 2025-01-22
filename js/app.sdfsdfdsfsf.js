@@ -1,6 +1,11 @@
 "use strict";
 var countClick = 1;
 $(document).ready(function () {
+  var allUrl = window.location.href;
+  if (allUrl.search('#huongdan' != -1)) {
+    window.location.href = allUrl.replace('#huongdan', '')
+  }
+
   lazyLoading();
   $(document).on("click", ".capcha_icon", function (event) {
     event.preventDefault();
