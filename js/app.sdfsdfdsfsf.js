@@ -1,7 +1,8 @@
 "use strict";
 var countClick = 1;
 $(document).ready(function () {
-  
+
+  //Clear browser scroll history
   if (history.scrollRestoration) {
     history.scrollRestoration = "manual";
   }
