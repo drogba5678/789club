@@ -9,21 +9,21 @@
                 <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                     name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store btn-store">
-                    <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+                    <img src="images/btn-ios.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
             <div class="row stylebtn stylebtnvpn" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
             </div>
 
             <div class="linkchtext linkchtext-ft showtextsp">
-                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
@@ -37,21 +37,21 @@
                 <a id="taiios" href="javascript:;" onclick="onDownloadIOS();" rel="nofollow"
                     name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store btn-store">
-                    <img src="images/btn-ios.webp<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+                    <img src="images/btn-ios.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
             <div class="row stylebtn stylebtnvpn" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
             </div>
 
             <div class="linkchtext linkchtext-ft showtextsp">
-                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
@@ -64,7 +64,7 @@
             <div id="android" class="row stylebtn stylebtn-apk">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                     name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-                    <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
+                    <img src="images/btn-android.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="tải 789 Club android"
                         width="100%" />
                 </a>
             </div>
@@ -77,14 +77,14 @@
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">
-                <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                     alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                     width="100%" />
             </a>
         </div>
 
         <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
-            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
@@ -94,7 +94,7 @@
 </section>
 </main>
 <div class="bttomses">
-    <div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div>
+    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></div>
 </div>
 </article>
 <section id="huongdan">

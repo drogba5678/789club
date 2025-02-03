@@ -8,13 +8,13 @@
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
-                <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                     alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                     width="100%" />
             </a>
         </div>
         <div class="linkchtext-ftn showtextsp">
-            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
@@ -22,7 +22,7 @@
 </section>
 </main>
 <div class="bttomses">
-    <div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div>
+    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></div>
 </div>
 </article>
 <?php include("partials/content.php"); ?>

@@ -7,7 +7,7 @@
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
@@ -16,13 +16,13 @@
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <div class="row navigate-text" id="android">
-                <img src="images/die-android.png<?php echo '?v=' . $verimg; ?>" width="100%" />
+                <img src="images/die-android.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
                     Game trên CH Play đang nâng cấp.</br>
                     Quý khách có thể tải app trên App Store dành cho iOS.</br>
-                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                    <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các app trên CH Play khác đều là giả mạo.
-                    <img src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                    <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>
@@ -47,14 +47,14 @@
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
-                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
@@ -80,14 +80,14 @@
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
-                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
@@ -96,7 +96,7 @@
 </section>
 </main>
 <div class="bttomses">
-    <div class="icondown"><img src="images/icon-down-lazy.png" data-src="images/icon-down.png" alt=""></div>
+    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></div>
 </div>
 </article>
 <section id="huongdan">

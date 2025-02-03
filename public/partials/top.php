@@ -19,18 +19,18 @@ require_once "../config/aff.php";
     <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
     <meta name="author" content="789 Club">
     <?php if ($showCanonical): ?>
-        <link rel="canonical" href="https://<?php echo $conf['cc']; ?>/" />
+        <link rel="canonical" href="https://<?php echo strip_tags($conf['cc']); ?>/" />
     <?php endif ?>
     <?php if ($fbmeta != null): ?>
-        <meta name="facebook-domain-verification" content="<?php echo $fbmeta; ?>" />
+        <meta name="facebook-domain-verification" content="<?php echo strip_tags($fbmeta); ?>" />
     <?php endif ?>
     <link rel="shortcut icon" href="/apple-icon.png" type="image/png">
     <link rel="icon" href="/apple-icon.png" type="image/png">
     <meta name="referrer" content="no-referrer" />
     <meta name="conf-site-verification" content="<?php echo encrypt(json_encode($conf)); ?>" />
 
-    <meta name="affId" content="<?php echo $affId; ?>">
-    <meta name="csrf-token" content="<?php echo $obj->csrf; ?>">
+    <meta name="affId" content="<?php echo strip_tags($affId); ?>">
+    <meta name="csrf-token" content="<?php echo strip_tags($obj->csrf); ?>">
     <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club: Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2025</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
@@ -51,21 +51,21 @@ require_once "../config/aff.php";
             j.src =
                 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
             f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-<?php echo $GTM; ?>');
+        })(window, document, 'script', 'dataLayer', 'GTM-<?php echo strip_tags($GTM); ?>');
     </script>
 </head>
 <body id="page-top">
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo $GTM; ?>" height="0" width="0"
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo strip_tags($GTM); ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
         <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
             aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
-                src="images/icon-tele.webp<?php echo '?v=' . $verimg; ?>" alt="Telegram của 789Club"></a>
+                src="images/icon-tele.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="Telegram của 789Club"></a>
         <!-- <a target="_blank" href="https://www.facebook.com/gamebailasvegas.789club" class="icon-social icon-fb"
             aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"><img
-                src="images/icon-fb.webp<?php //echo '?v=' . $verimg; ?>" alt="Facebook 789Club Chính Thức"></a> -->
+                src="images/icon-fb.webp<?php //echo '?v=' . $verImg; ?>" alt="Facebook 789Club Chính Thức"></a> -->
         <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
-                src="images/icon-chat.webp<?php echo '?v=' . $verimg; ?>" alt="Chat với 789Club"></a>
+                src="images/icon-chat.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="Chat với 789Club"></a>
     </div>
     <article>
         <main>
@@ -79,7 +79,7 @@ require_once "../config/aff.php";
                         </div>
                     </div>
                     <div class="linkchtext linkchtexttop">
-                        <img class="linkchtext-icon-top" src="images/icon-protect.png<?php echo '?v=' . $verimg; ?>" />
+                        <img class="linkchtext-icon-top" src="images/icon-protect.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                         <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất
                     </div>
                 </div>
@@ -101,16 +101,16 @@ require_once "../config/aff.php";
                             </div>
                         </div>
                         <div class="bt-iframes">
-                            <img src="images/bottom-iframes.webp<?php echo '?v=' . $verimg; ?>" alt="" />
+                            <img src="images/bottom-iframes.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" />
                         </div>
                     </div>
                     <div class="row playonweb-pc active btn1111">
                         <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
-                            <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>" alt="chơi web 789club" />
+                            <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="chơi web 789club" />
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">
-                        <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                        <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                         Cần trọng với trang giả mạo</br>
                         Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
                     </div>

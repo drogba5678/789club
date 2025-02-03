@@ -8,27 +8,27 @@
             <div id="android" class="row stylebtn stylebtn-apk">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                     name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
-                    <img src="images/btn-android.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 Club android"
+                    <img src="images/btn-android.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="tải 789 Club android"
                         width="100%" />
                 </a>
             </div>
             <div class="noteapk">
                 <p>Game trên CH Play đang nâng cấp, vui lòng tải file .apk</p>
-                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
+                <img src="images/icon-info.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>
             </div>
 
             <div class="row stylebtn stylebtnweb-apk" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">
-                <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                     alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                     width="100%" />
             </a>
         </div>
 
         <div class="linkchtext linkchtext-ft showtextsp">
-            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>
@@ -43,26 +43,26 @@
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store btn-store">
-                    <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+                    <img src="images/btn-ios.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
             <div class="noteapk">
                 <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
-                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
+                <img src="images/icon-info.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
             <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
-                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
@@ -76,26 +76,26 @@
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store btn-store">
-                    <img src="images/btn-ios.png<?php echo '?v=' . $verimg; ?>" alt="tải 789 club Ios" width="100%" />
+                    <img src="images/btn-ios.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="tải 789 club Ios" width="100%" />
                 </a>
             </div>
             <div class="noteapk">
                 <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
-                <img src="images/icon-info.png<?php echo '?v=' . $verimg; ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
+                <img src="images/icon-info.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
 
             <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
-                    <img src="images/btn-playweb.webp<?php echo '?v=' . $verimg; ?>"
+                    <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                         alt="Nhận nhiều phần thưởng tiền mặt giá trị khi đăng ký tài khoản game chơi bài trực tuyến"
                         width="100%" />
                 </a>
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
-                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . $verimg; ?>" />
+                <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 Cẩn trọng với trang giả mạo </br>
                 Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
             </div>
@@ -104,7 +104,7 @@
 </section>
 </main>
 <div class="bttomses">
-    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . $verimg; ?>" alt=""></div>
+    <div class="icondown"><img src="images/icon-down.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></div>
 </div>
 </article>
 <section id="huongdan">

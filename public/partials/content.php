@@ -11,14 +11,14 @@
                                     độc đáo cùng đội ngũ CSKH chuyên nghiệp, nhiệt tình, 789club cam kết mang đến cho
                                     bạn những trải nghiệm giải trí tuyệt vời và an toàn nhất.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789-club.webp?v=2" alt="789.club">
+                                <img src="images/seo/789-club.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="789.club">
                             </figure>
                             <h2><span style="font-weight: 400;">ĐA DẠNG GAME BÀI ĐỔI THƯỞNG</span></h2>
                             <p><span style="font-weight: 400;">789club - Kho tàng trò chơi đổi thưởng phong phú, đa
                                     dạng, từ game bài đến xí ngầu, xóc đĩa hấp dẫn, mang đến trải nghiệm giải trí tuyệt
                                     vời cho mọi game thủ.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789club-voi-da-dang-gam-doi-thuong.webp"
+                                <img src="images/seo/789club-voi-da-dang-gam-doi-thuong.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                                     alt="789club với đa dạng game đổi thưởng">
                             </figure>
                             <h2><span style="font-weight: 400;">Giao diện thân thiện và dễ sử dụng</span></h2>
@@ -35,7 +35,7 @@
                                     thông tin nghiêm ngặt được áp dụng để đảm bảo rằng thông tin của bạn không bị rò rỉ
                                     hoặc đánh cắp.</span></p>
                             <figure class="text-center">
-                                <img src="images/seo/789club-luon-uy-tin-minh-bach.webp"
+                                <img src="images/seo/789club-luon-uy-tin-minh-bach.webp<?php echo '?v=' . strip_tags($verImg); ?>"
                                     alt="789 club luôn uy tín minh bạch">
                             </figure>
                             <h2><span style="font-weight: 400;">Hỗ trợ khách hàng 24/7</span></h2>
@@ -59,7 +59,7 @@
     <div class="container">
         <div class="row align-items-center">
             <div class="col-12 d-lg-none col-lg-4 text-center">
-                <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
+                <div class="logoft"><span><img src="images/logo.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></span>
                 </div>
                 <div class="ftbtnstylemb"><a>Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
@@ -70,7 +70,7 @@
                             src="images/chungnhan-lazy.png" data-src="images/chungnhan.png" alt=""></a></div>
             </div>
             <div class="col-12 col-lg-4 d-none d-lg-block text-center">
-                <div class="logoft"><span><img src="images/logo-lazy.png" data-src="images/logo.png" alt=""></span>
+                <div class="logoft"><span><img src="images/logo.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></span>
                 </div>
                 <div class="ftbtnstyle"><a class="icon-livechat">Hỗ Trợ Trực Tuyến 24/7</a></div>
             </div>
@@ -86,22 +86,22 @@
             </div>
         </div>
     </div>
-    <div class="copyright">©<?php echo date('Y'); ?> Bản Quyền Thuộc 789club</div>
+    <div class="copyright">©<?php echo strip_tags(date('Y')); ?> Bản Quyền Thuộc 789club</div>
 </footer>
 <div class="loading">
     <img src="images/loading.gif" alt="Đang tải game" style="width: 22px; height: 22px;">
 </div>
 <div class="banner-left">
-    <img src="images/banner-left-lazy.webp" data-src="images/banner-left.webp" alt="" width="242">
+    <img src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
 </div>
 <div class="banners">
     <div id="bannergame" class="carousel slide" data-ride="carousel">
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="images/game-lazy.webp" data-src="images/game1.webp" alt="Tài xỉu 789club" width="242">
+                <img src="images/game1.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="Tài xỉu 789club" width="242">
             </div>
             <div class="carousel-item">
-                <img src="images/game-lazy.webp" data-src="images/game2.webp" alt="Xóc đĩa 789club" width="242">
+                <img src="images/game2.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="Xóc đĩa 789club" width="242">
             </div>
         </div>
         <ol class="carousel-indicators">
