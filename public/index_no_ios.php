@@ -12,7 +12,7 @@
                 </a>
             </div>
             <div class="linkchtext linkchtext-ft showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                <?php echo $textfishing4;?>
             </div>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
@@ -37,7 +37,7 @@
                 </a>
             </div>
             <div class="linkchtext linkchtext-ft showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                <?php echo $textfishing4;?>
             </div>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
@@ -52,7 +52,7 @@
         <?php endif; ?>
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                <?php echo $textfishing4;?>
             </div>
             <div id="android" class="row stylebtn">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
@@ -72,9 +72,7 @@
             </div>
             
             <div class="linkchtext linkchtext-ft showtextsp">
-                <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                Cẩn trọng với trang giả mạo </br>
-                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+                <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
     </div>

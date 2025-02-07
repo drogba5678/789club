@@ -8,15 +8,28 @@ $domaindl = 'https://emgaimua.vip/android.html';
 $webgame = $conf['wg'];
 $verImg = '15.0.8';
 $textfishing1 = '<img class="linkchtext-icon-top" src="images/icon-protect.png?v='.$verImg.'" />
-				 <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất';
+				<a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất';
 
-$textfishing2 = '<span class="text_uppercase">SUN.WIN</span> là thương hiệu nổi tiếng nhất<br/>nên thường xuyên bị giả mạo.';
-$textfishing3 = 'Quý khách lưu ý: chỉ tải app và chơi game trực tiếp tại <span class="text_uppercase">SUN.WIN</span><br/>Mọi đường link khác đều là giả mạo giả mạo <img class="max-36" src="images/icon-x.png" alt="giả mạo sunwin">';
-$textfishing4 = 'Truy cập duy nhất link <span>Sun.Win</span> <img class="max-13" src="images/icon-check.png?v='.$verImg.'" alt=""> để tải game.';
-$textfishing5 = 'Quý khách lưu ý: chỉ tải app và chơi game trực tiếp tại <span class="text_uppercase">SUN.WIN</span><br />Mọi đường link khác đều là giả mạo <img class="max-36" src="images/icon-x.png?v='.$verImg.'" alt="giả mạo sunwin">';
+$textfishing2 = '<img class="linkchtext-icon-top" src="images/icon-protect.png?v='.$verImg.'" />
+				<a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất';
+
+$textfishing3 = '<img class="linkchtext-icon" src="images/icon-rings.png'.$verImg.'" />
+				Cần trọng với trang giả mạo</br>
+				Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>';
+
+$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game';
+
+$textfishing5 = '<img class="linkchtext-icon" src="images/icon-rings.png'.$verImg.'" />
+                Cẩn trọng với trang giả mạo </br>
+                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>';
+
 $textfishing6 = 'Bản cài đặt đang được nâng cấp và sẽ sớm khả dụng.';
-$textfishing7 = 'Game trên App Store đang nâng cấp, vui lòng tải file .ipa<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>';
-$textfishing8 = 'Game trên CH Play đang nâng cấp, vui lòng tải file .apk<br/><img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>';
+
+$textfishing7 = '<p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
+                <img src="images/icon-info.png'.$verImg.'" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>';
+
+$textfishing8 = '<p>Game trên CH Play đang nâng cấp, vui lòng tải file .apk</p>
+                <img src="images/icon-info.png'.$verImg.'" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>';
 
 switch ($_SERVER['HTTP_HOST']) {
 	case '789club.tv':

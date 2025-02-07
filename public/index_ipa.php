@@ -4,7 +4,7 @@
         <?php if (is_android()): ?>
             <div id="android" class="row stylebtn">
                 <div class="linkchtext linkchtextform showtextsp">
-                    Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                    <?php echo $textfishing4;?>
                 </div>
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
                     name="789 - Game bài an toàn, đổi thưởng, thẻ cào, ăn tiền thật" class="store btn-store">
@@ -24,14 +24,12 @@
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
-                <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                Cẩn trọng với trang giả mạo </br>
-                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+                <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
         <?php if (is_iphone()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                <?php echo $textfishing4;?>
             </div>
             <div id="ios" class="row stylebtn stylebtn-apk">
                 <a id="taiios" target="_blank"
@@ -42,8 +40,7 @@
                 </a>
             </div>
             <div class="noteapk">
-                <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
-                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
+                <?php echo $textfishing7;?>
             </div>
             
             <div class="row stylebtn stylebtnweb-apk" id="playonweb">
@@ -57,15 +54,13 @@
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
-                <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                Cẩn trọng với trang giả mạo </br>
-                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+                <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
 
         <?php if (is_ipadpro()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                <?php echo $textfishing4;?>
             </div>
             <div id="ios" class="row stylebtn stylebtn-apk">
                 <a id="taiios" target="_blank"
@@ -76,8 +71,7 @@
                 </a>
             </div>
             <div class="noteapk">
-                <p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
-                <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
+                <?php echo $textfishing7;?>
             </div>
             <div class="row stylebtn stylebtnweb-apk" id="playonweb">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
@@ -90,9 +84,7 @@
             </div>
 
             <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
-                <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                Cẩn trọng với trang giả mạo </br>
-                Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+                <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
     </div>

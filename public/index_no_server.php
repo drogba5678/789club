@@ -2,7 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <div class="linkchtext linkchtextform showtextsp">
-               Bản cài đặt đang được nâng cấp và sẽ sớm khả dụng.
+            <?php echo $textfishing6;?>
             </div>
         <div class="row stylebtnplayweb" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
@@ -14,9 +14,7 @@
             </a>
         </div>
         <div class="linkchtext-ftn showtextsp">
-            <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-            Cẩn trọng với trang giả mạo </br>
-            Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
+            <?php echo $textfishing5;?>
         </div>
     </div>
 </section>
