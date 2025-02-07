@@ -1204,13 +1204,13 @@ footer p span {
   display: none;
 }
 
-.text-after a {
+.text-after {
   text-transform: uppercase;
   display: inline-block;
   position: relative;
   text-decoration: underline;
-  color: #ccbf82;
   font-weight: 700;
+  margin-right: 14px;
 }
 
 .text-after::after {
@@ -1889,7 +1889,7 @@ a.unlink-decoration {
 
   .text-after::after {
     right: -13%;
-    top: -10%;
+    top: 0;
     width: 11px;
     height: 11px;
   }
