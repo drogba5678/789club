@@ -16,12 +16,12 @@
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <div class="row navigate-text" id="android">
-                <img src="images/die-android.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
+                <img src="images/die-android-ipa.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
                     Game trên CH Play đang nâng cấp.</br>
-                    Quý khách có thể tải app trên App Store dành cho iOS.</br>
+                    Quý khách có thể tải game bằng file .ipa cho iOS.</br>
                     <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                    Các app trên CH Play khác đều là giả mạo.
+                    Các Game 789.club khác trên CH Play đều là giả mạo
                     <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
@@ -43,7 +43,7 @@
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
             
-            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="ios">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -63,7 +63,7 @@
             <div class="linkchtext linkchtextform showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
-            <div id="ios" class="row stylebtn stylebtn-apk">
+            <div class="row stylebtn stylebtn-apk ipadpro">
                 <a id="taiios" target="_blank"
                     href="https://install.appcenter.ms/users/studiogame/apps/789club/distribution_groups/789club"
                     rel="nofollow" name="789 - Tham gia cổng game bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
@@ -76,7 +76,7 @@
                 <img src="images/icon-info.png" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>
             </div>
 
-            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk ipadpro">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">

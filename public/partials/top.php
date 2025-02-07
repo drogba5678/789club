@@ -79,8 +79,7 @@ require_once "../config/aff.php";
                         </div>
                     </div>
                     <div class="linkchtext linkchtexttop">
-                        <img class="linkchtext-icon-top" src="images/icon-protect.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                        <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất
+                        <?php echo $textfishing1;?>
                     </div>
                 </div>
             </header>

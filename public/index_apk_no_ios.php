@@ -15,12 +15,12 @@
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
             <div class="row navigate-text" id="ios">
-                <img src="images/die-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
+                <img src="images/die-appstore-apk.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
-                    Quý khách có thể tải app trên CH Play dành cho Android.</br>
+                    Quý khách có thể tải game bằng file .apk cho Android.</br>
                     <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                    Các app trên iOS/App store khác đều là giả mạo.
+                    Các Game 789.club khác trên App Store đều là giả mạo
                     <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
@@ -38,14 +38,15 @@
             <div class="linkchtext linkchtext-ft showtextsp">
                 Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
             </div>
-            <div class="row navigate-text" id="ios">
-                <img src="images/die-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
+            <div class="row navigate-text ipadpro">
+                <img src="images/die-appstore-apk.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
-                    Quý khách có thể tải app trên CH Play dành cho Android.</br>
+                    Quý khách có thể tải game bằng file .apk cho Android.</br>
                     <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                    Các app trên iOS/App store khác đều là giả mạo.
+                    Các Game 789.club khác trên App Store đều là giả mạo
                     <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                </div>
             </div>
         <?php endif; ?>
 
