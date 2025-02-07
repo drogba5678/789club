@@ -1158,7 +1158,7 @@ footer p span {
 .ftbtn .fticon {
   width: 40px;
   height: 40px;
-  display: inline-block;
+  display: none;
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
