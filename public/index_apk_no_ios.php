@@ -19,9 +19,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải game bằng file .apk cho Android.</br>
-                    <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các Game 789.club khác trên App Store đều là giả mạo
-                    <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>
@@ -43,9 +43,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải game bằng file .apk cho Android.</br>
-                    <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các Game 789.club khác trên App Store đều là giả mạo
-                    <img src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>
@@ -77,7 +77,7 @@
         </div>
 
         <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
-            <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+            <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
             Cẩn trọng với trang giả mạo </br>
             Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
         </div>

@@ -6,7 +6,7 @@ $showCanonical = true;
 $fbmeta = null;
 $domaindl = 'https://emgaimua.vip/android.html';
 $webgame = $conf['wg'];
-$verImg = '15.0.6';
+$verImg = '15.0.7';
 $textfishing1 = '<img class="linkchtext-icon-top" src="images/icon-protect.png?v='.$verImg.'" />
 				 <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất';
 

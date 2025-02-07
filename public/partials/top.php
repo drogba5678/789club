@@ -109,7 +109,7 @@ require_once "../config/aff.php";
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">
-                        <img class="linkchtext-icon" src="images/rings-icon.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                        <img class="linkchtext-icon" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                         Cần trọng với trang giả mạo</br>
                         Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>
                     </div>
