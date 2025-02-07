@@ -1217,7 +1217,7 @@ footer p span {
   content: "";
   position: absolute;
   right: -12%;
-  top: 5%;
+  top: 12%;
   width: 13px;
   height: 13px;
   background: url(../images/icon-checks.png?v=8.0.0) center no-repeat;
@@ -1887,9 +1887,13 @@ a.unlink-decoration {
     top: 8%;
   }
 
+  .text-after {
+    margin-right: 12px;
+  }
+
   .text-after::after {
     right: -13%;
-    top: 0;
+    top: 9%;
     width: 11px;
     height: 11px;
   }
@@ -2038,8 +2042,8 @@ a.unlink-decoration {
   }
 
   .text-after::after {
-    right: -12%;
-    top: -10%;
+    right: -14%;
+    top: 7%;
     width: 10px;
     height: 10px;
   }
