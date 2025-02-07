@@ -1158,7 +1158,7 @@ footer p span {
 .ftbtn .fticon {
   width: 40px;
   height: 40px;
-  display: none;
+  display: inline-block;
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
@@ -1166,6 +1166,10 @@ footer p span {
   position: unset;
   margin: 0 1%;
   text-decoration: none;
+}
+
+.ftbtn .fticon .icon-livechat {
+  display: none;
 }
 
 .ftbtn .ftchat {
