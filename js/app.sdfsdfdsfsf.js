@@ -6,13 +6,9 @@ $(document).ready(function () {
   if (history.scrollRestoration) {
     history.scrollRestoration = "manual";
   }
-  var allUrl = window.location.href;
-  if (allUrl.indexOf('#huongdan') != -1) {
-    window.location.href = allUrl.replace('#huongdan', '');
-  }
 
-  lazyLoading();
   $(document).on("click", ".capcha_icon", function (event) {
+    lazyLoading();
     event.preventDefault();
     $(this).toggleClass("active");
     $(".recaptcha-bg").css(
@@ -34,6 +30,16 @@ $(document).ready(function () {
       $(".icondown").removeClass("active");
     }
   });
+
+  $('a[href^="#"]').click(function() {
+    var speed = 400;
+    var href = $(this).attr("href");
+    var target = $(href == "#" || href == "" ? 'html' : href);
+    var position = target.offset().top - 50;
+    $('body,html').animate({ scrollTop: position }, speed, 'swing');
+    return false;
+  });
+
   var parser = new UAParser();
   parser.setUA(userAgent);
   var result = parser.getResult();
