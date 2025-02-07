@@ -1168,7 +1168,7 @@ footer p span {
   text-decoration: none;
 }
 
-.ftbtn .fticon .icon-livechat {
+.ftbtn .fticon.icon-livechat {
   display: none;
 }
 
