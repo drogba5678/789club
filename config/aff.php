@@ -8,7 +8,7 @@ $domaindl = 'https://emgaimua.vip/android.html';
 $webgame = $conf['wg'];
 $verImg = '15.0.6';
 $textfishing1 = `<img class="linkchtext-icon-top" src="images/icon-protect.png<?php echo '?v=' . strip_tags($verImg); ?>" />
-                <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất`;
+                 <a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất`;
 
 $textfishing2 = '<span class="text_uppercase">SUN.WIN</span> là thương hiệu nổi tiếng nhất<br/>nên thường xuyên bị giả mạo.';
 $textfishing3 = 'Quý khách lưu ý: chỉ tải app và chơi game trực tiếp tại <span class="text_uppercase">SUN.WIN</span><br/>Mọi đường link khác đều là giả mạo giả mạo <img class="max-36" src="images/icon-x.png" alt="giả mạo sunwin">';
