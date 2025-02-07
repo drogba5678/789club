@@ -12,7 +12,7 @@
                 </a>
             </div>
             <div class="linkchtext linkchtext-ft showtextsp">
-                Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game
+                <?php echo $textfishing4;?>
             </div>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore-apk.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
