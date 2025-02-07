@@ -20,9 +20,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên CH Play đang nâng cấp.</br>
                     Quý khách có thể tải game bằng file .ipa cho iOS.</br>
-                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_2" src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các Game 789.club khác trên CH Play đều là giả mạo
-                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_2" src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>

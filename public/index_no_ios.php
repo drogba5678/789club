@@ -19,9 +19,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải app trên CH Play dành cho Android.</br>
-                    <img src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các app trên iOS/App store khác đều là giả mạo.
-                    <img src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>
@@ -44,9 +44,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải app trên CH Play dành cho Android.</br>
-                    <img src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các app trên iOS/App store khác đều là giả mạo.
-                    <img src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>

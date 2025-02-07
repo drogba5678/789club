@@ -19,9 +19,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải game bằng file .apk cho Android.</br>
-                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_2" src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các Game 789.club khác trên App Store đều là giả mạo
-                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_2" src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>
@@ -43,9 +43,9 @@
                 <div class="linkchtext linkchtext-ft">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải game bằng file .apk cho Android.</br>
-                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_2" src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                     Các Game 789.club khác trên App Store đều là giả mạo
-                    <img src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
+                    <img class="icon_navigate_ft_2" src="images/icon-ring.png<?php echo '?v=' . strip_tags($verImg); ?>" />
                 </div>
             </div>
         <?php endif; ?>
