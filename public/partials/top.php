@@ -36,7 +36,7 @@ require_once "../config/aff.php";
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
     <link href="/build/style.min.css?v=15.0.63" rel="stylesheet">
-    <script src="/build/apphd.min.js?v=15.0.0"></script>
+    <script src="/build/apphd.min.js?v=15.0.1"></script>
     <script>
         (function (w, d, s, l, i) {
             w[l] = w[l] || [];
