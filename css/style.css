@@ -1412,6 +1412,9 @@ a.unlink-decoration {
     padding-bottom: 1.5rem;
     padding-top: 1.5rem;
   }
+  .linkchtext {
+    margin-top: 2.8rem;
+  }
 }
 
 @media (max-width: 1100px) {
