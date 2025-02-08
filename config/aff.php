@@ -36,6 +36,7 @@ switch ($_SERVER['HTTP_HOST']) {
 		$affId = "d1978c03c2773fe2113750c3bf2585e6";
 		break;
 	case 'qc.choi789.click':
+	case '789club.top':
 		$textfishing1 = '<a class="text-after unlink-decoration">789club.top</a> là tên miền mới nhất của
 						<a class="unlink-decoration">789.club</a>';
 		$textfishing2 = '<a class="text-after unlink-decoration">789club.top</a> là tên miền mới nhất của
