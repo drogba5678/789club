@@ -67,7 +67,7 @@
                 <p class="ftlbl">CHỨNG NHẬN</p>
                 <div class="ftcn"><a target="_blank" href="https://www.dmca.com/r/g958dy2"
                         aria-label="Chứng nhận 789club chính thức" title="Chứng nhận 789club chính thức"><img
-                            src="images/chungnhan-lazy.png" data-src="images/chungnhan.png" alt=""></a></div>
+                            src="images/chungnhan.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></a></div>
             </div>
             <div class="col-12 col-lg-4 d-none d-lg-block text-center">
                 <div class="logoft"><span><img src="images/logo.png<?php echo '?v=' . strip_tags($verImg); ?>" alt=""></span>
