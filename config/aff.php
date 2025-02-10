@@ -51,7 +51,7 @@ switch ($_SERVER['HTTP_HOST']) {
 		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.sx</a>';
 		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.sx</a>';
 		$textfishing3 = 'Truy cập ngay <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing4 = 'Quý khách truy cập link <a class="unlink-decoration">789club.sx</a> để tải game';
+		$textfishing4 = 'Quý khách xem xét kỹ tên miền trước khi tải game <br> để tránh bị giả mạo';
 		$textfishing5 = 'Truy cập ngay <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.sx</a>';
 		break;
 }
