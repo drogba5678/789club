@@ -1897,6 +1897,10 @@ a.unlink-decoration {
     height: 11px;
   }
 
+  .linkchtext-ft .text-after::after {
+    right: -16%;
+  }
+
   .text-after-mb::after {
     right: -15%;
   }
