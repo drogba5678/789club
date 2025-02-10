@@ -47,6 +47,17 @@ switch ($_SERVER['HTTP_HOST']) {
 		$textfishing5 = 'Để tránh bị giả mạo và chơi game an toàn</br>
 						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.top</a>';
 		break;
+	case '789club.sx':
+		$textfishing1 = '<a class="text-after unlink-decoration">789club.sx</a> là tên miền mới nhất của
+						<a class="unlink-decoration">789.club</a>';
+		$textfishing2 = '<a class="text-after unlink-decoration">789club.sx</a> là tên miền mới nhất của
+						<a class="unlink-decoration">789.club</a>';
+		$textfishing3 = 'Để tránh bị giả mạo và chơi game an toàn</br>
+						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.sx</a>';
+		$textfishing4 = 'Quý khách truy cập link <a class="unlink-decoration">789club.sx</a> để tải game';
+		$textfishing5 = 'Để tránh bị giả mạo và chơi game an toàn</br>
+						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.sx</a>';
+		break;
 }
 
 if (isset($_GET['a']))
