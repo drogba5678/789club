@@ -1810,9 +1810,14 @@ a.unlink-decoration {
     margin-bottom: 1.3rem;
   }
 
-  .linkchtextform {
+  /* .linkchtextform {
     padding-top:.5rem;
     margin: .5rem 0 0;
+  } */
+
+  .linkchtextform {
+    padding-top: .8rem;
+    margin: 1.5rem 0 0;
   }
 
   .linkchtext a,
@@ -1846,9 +1851,14 @@ a.unlink-decoration {
     padding-top: .1rem;
   }
 
-  .stylebtn {
+  /* .stylebtn {
     padding-top: .1rem;
     padding-bottom: .5rem;
+  } */
+
+  .stylebtn {
+    padding-top: .1rem;
+    padding-bottom: .8rem;
   }
 
   .stylebtnplayweb {
@@ -1914,8 +1924,12 @@ a.unlink-decoration {
     margin: 0 auto .2rem;
   }
 
-  .stylebtnvpn {
+  /* .stylebtnvpn {
     padding: 1.4rem 0 0
+  } */
+
+  .stylebtnvpn {
+    padding: 1.7rem 0 0
   }
 
   footer {
