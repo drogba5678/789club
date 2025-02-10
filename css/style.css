@@ -1987,17 +1987,26 @@ a.unlink-decoration {
     padding-top: .5rem;
   }
 
-  .linkchtextform {
+  /* .linkchtextform {
     padding-top: 0.5rem;
     margin: .5rem 0 0;
+  } */
+
+  .linkchtextform {
+    padding-top: 0.8rem;
+    margin: 1.5rem 0 0;
   }
 
-  .stylebtn {
+  /* .stylebtn {
     padding-bottom: .4rem;
+  } */
+
+  .stylebtn {
+    padding-bottom: .7rem;
   }
 
   .stylebtnvpn {
-    padding: 1.4rem 0 0;
+    padding: 1.7rem 0 0;
   }
 
   .stylebtnnavigate {

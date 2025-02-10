@@ -3,7 +3,7 @@
     <div class="container text-center">
         <?php if (is_android()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-            <?php echo $textfishing4;?>
+                <?php echo $textfishing4;?>
             </div>
             <div id="android" class="row stylebtn">
                 <a id="taiggplay" href="javascript:;" onclick="onDownloadAndroid()" rel="nofollow"
