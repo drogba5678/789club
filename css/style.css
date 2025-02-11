@@ -1811,7 +1811,7 @@ a.unlink-decoration {
   } */
 
   .linkchtexttop {
-    margin-top: -.3rem;
+    margin-top: 0;
     margin-bottom: 1.7rem;
   } 
 
@@ -2002,7 +2002,7 @@ a.unlink-decoration {
   } */
 
   .linkchtextform {
-    padding-top: 0.8rem;
+    padding-top: 0.7rem;
     margin: .9rem 0 0;
   }
 
@@ -2011,7 +2011,7 @@ a.unlink-decoration {
   } */
 
   .stylebtn {
-    padding-bottom: .7rem;
+    padding-bottom: .6rem;
   }
 
   .stylebtnvpn {
