@@ -26,10 +26,10 @@ $textfishing5 = '<img class="linkchtext-icon" src="images/icon-rings.png?v='.$ve
 $textfishing6 = 'Bản cài đặt đang được nâng cấp và sẽ sớm khả dụng.';
 
 $textfishing7 = '<p>Game trên App Store đang nâng cấp, vui lòng tải file .ipa</p>
-                <img src="images/icon-info.png?v='.$verImg.'" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải ipa</a>';
+                <img src="images/icon-info.png?v='.$verImg.'" alt="" width="22"> <a href="#huongdan">Hướng dẫn tải ipa</a>';
 
 $textfishing8 = '<p>Game trên CH Play đang nâng cấp, vui lòng tải file .apk</p>
-                <img src="images/icon-info.png?v='.$verImg.'" alt="" width="22"> <a href="#huongdan">Huớng dẫn tải apk</a>';
+                <img src="images/icon-info.png?v='.$verImg.'" alt="" width="22"> <a href="#huongdan">Hướng dẫn tải apk</a>';
 
 switch ($_SERVER['HTTP_HOST']) {
 	case '789club.tv':
