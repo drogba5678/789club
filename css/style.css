@@ -1902,14 +1902,14 @@ a.unlink-decoration {
   }
 
   .text-after::after {
-    right: -14%;
-    top: 14%;
-    width: 12px;
-    height: 12px;
+    right: -17%;
+    top: 17%;
+    width: 14px;
+    height: 14px;
   }
 
   .linkchtext-ft .text-after::after {
-    right: -16%;
+    right: -20%;
     top: 12%;
   }
 
@@ -2074,16 +2074,17 @@ a.unlink-decoration {
   }
 
   .text-after::after {
-    right: -14%;
+    right: -17%;
     top: 14%;
-    width: 11px;
-    height: 11px;
+    width: 13px;
+    height: 13px;
   }
 
   .linkchtext-ft .text-after::after {
-    width: 10px;
-    height: 10px;
-    right: -15%;
+    width: 11px;
+    height: 11px;
+    right: -17%;
+    top: 17%;
   }
 
   .text-afterform::after {
