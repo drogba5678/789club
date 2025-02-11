@@ -1992,6 +1992,10 @@ a.unlink-decoration {
     padding-top: .5rem;
   }
 
+  .linkchtexttop {
+    margin-bottom: 1.7rem;
+  } 
+
   /* .linkchtextform {
     padding-top: 0.5rem;
     margin: .5rem 0 0;
@@ -1999,7 +2003,7 @@ a.unlink-decoration {
 
   .linkchtextform {
     padding-top: 0.8rem;
-    margin: 1.5rem 0 0;
+    margin: .9rem 0 0;
   }
 
   /* .stylebtn {
