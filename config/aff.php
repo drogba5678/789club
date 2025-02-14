@@ -6,7 +6,7 @@ $showCanonical = true;
 $fbmeta = null;
 $domaindl = 'https://emgaimua.vip/android.html';
 $webgame = $conf['wg'];
-$verImg = '15.0.9';
+$verImg = '16.0.0';
 $textfishing1 = '<img class="linkchtext-icon-top" src="images/icon-protect.png?v='.$verImg.'" />
 				<a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất';
 
@@ -47,12 +47,12 @@ switch ($_SERVER['HTTP_HOST']) {
 		$textfishing5 = 'Để tránh bị giả mạo và chơi game an toàn</br>
 						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.top</a>';
 		break;
-	case '789club.sx':
-		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing3 = 'Truy cập ngay <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing4 = 'Quý khách xem xét kỹ tên miền trước khi tải game <br> để tránh bị giả mạo';
-		$textfishing5 = 'Truy cập ngay <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.sx</a>';
+	case 'qc.tai789.lat':
+		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		$textfishing3 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789club.top</a> để tải game';
+		$textfishing5 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		break;
 }
 

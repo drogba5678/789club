@@ -1697,6 +1697,16 @@ a.unlink-decoration {
 }
 
 @media (max-width: 640px) {
+  body {
+    background: url(../images/bg-mobile.webp?v=8.0.1) top center no-repeat fixed;
+    background-size: 100% auto;
+    background-color: #240422;
+  }
+
+  #seoInfo {
+    padding-top: 1.5rem;
+  }
+
   article {
     min-height: 100svh;
     padding-bottom: .5rem;
@@ -1778,11 +1788,6 @@ a.unlink-decoration {
     width: 69%;
   }
 
-  .linkchmb {
-    padding-top: 0.8rem;
-    width: 58%;
-  }
-
   .error,
   .errors {
     font-size: 10px;
@@ -1797,28 +1802,25 @@ a.unlink-decoration {
     max-height: 240px;
   }
 
-  .linkchtext {
-    margin-bottom: 0;
+  .bt-iframes {
+    margin-top: -0.4rem;
   }
 
-  /* .linkchtexttop {
-    margin-top: -.3rem;
-    margin-bottom: 1.3rem;
-  } */
+  footer {
+    padding: 1rem 0;
+    font-size: 11px;
+  }
 
-  .linkchtexttop {
-    margin-top: 0;
-    margin-bottom: 1.7rem;
-  } 
+  .ftlbl {
+    font-size: 13px;
+  }
 
-  /* .linkchtextform {
-    padding-top:.5rem;
-    margin: .5rem 0 0;
-  } */
+  .ftcn {
+    width: 80%;
+  }
 
-  .linkchtextform {
-    padding-top: .8rem;
-    margin: 1rem 0 0;
+  #alertModal .modal-dialog .modal-content .modal-body {
+    font-size: 14px;
   }
 
   .linkchtext a,
@@ -1839,6 +1841,24 @@ a.unlink-decoration {
     font-size: 12px;
   }
 
+  .linkchtext a {
+    text-underline-offset: 2px;
+  }
+
+  .linkchtext {
+    margin-bottom: 0;
+  }
+
+  .linkchtexttop {
+    margin-top: -.3rem;
+    margin-bottom: 1.3rem;
+  }
+
+  .linkchtextform {
+    padding-top:.5rem;
+    margin: .5rem 0 0;
+  }
+
   .linkchtext-ftn {
     margin: 0;
     padding-top: 1.2rem;
@@ -1852,14 +1872,18 @@ a.unlink-decoration {
     padding-top: .1rem;
   }
 
-  /* .stylebtn {
-    padding-top: .1rem;
-    padding-bottom: .5rem;
-  } */
+  .navigate-text {
+    margin-top: .5rem;
+    padding-top: 1.5rem
+  }
+  
+  .navigate-text>img {
+    margin: 0 auto .2rem;
+  }
 
   .stylebtn {
-    padding-top: .3rem;
-    padding-bottom: .8rem;
+    padding-top: .1rem;
+    padding-bottom: .5rem;
   }
 
   .stylebtnplayweb {
@@ -1884,12 +1908,12 @@ a.unlink-decoration {
     background:unset;
   }
 
-  .noteapk {
-    padding-top: 0.1rem;
+  .stylebtnvpn {
+    padding: 1.4rem 0 0
   }
 
-  .linkchtext a {
-    text-underline-offset: 2px;
+  .noteapk {
+    padding-top: 0.1rem;
   }
 
   .text-afterform::after {
@@ -1916,59 +1940,6 @@ a.unlink-decoration {
   .text-after-mb::after {
     right: -15%;
   }
-
-  .navigate-text {
-    margin-top: .5rem;
-    padding-top: 1.5rem
-  }
-  
-  .navigate-text>img {
-    margin: 0 auto .2rem;
-  }
-
-  /* .stylebtnvpn {
-    padding: 1.4rem 0 0
-  } */
-
-  .stylebtnvpn {
-    padding: 1.7rem 0 0
-  }
-
-  footer {
-    padding: 1rem 0;
-    font-size: 11px;
-  }
-
-  .ftlbl {
-    font-size: 13px;
-  }
-
-  .ftcn {
-    width: 80%;
-  }
-
-  #alertModal .modal-dialog .modal-content .modal-body {
-    font-size: 14px;
-  }
-}
-
-@media (max-width: 480px) {
-  body {
-    background: url(../images/bg-mobile.webp?v=8.0.1) top center no-repeat fixed;
-    background-size: 100% auto;
-    background-color: #240422;
-  }
-
-  #seoInfo {
-    padding-top: 1.5rem;
-  }
-
-  #form {
-    padding: 0 5px;
-  }
-  .bt-iframes {
-    margin-top: -0.4rem;
-  }
 }
 
 @media (max-width: 400px) {
@@ -1987,56 +1958,6 @@ a.unlink-decoration {
 
   header {
     padding-top: .5rem;
-  }
-
-  .linkchtexttop {
-    margin-bottom: 1.7rem;
-  } 
-
-  /* .linkchtextform {
-    padding-top: 0.5rem;
-    margin: .5rem 0 0;
-  } */
-
-  .linkchtextform {
-    padding-top: 0.7rem;
-    margin: .9rem 0 0;
-  }
-
-  /* .stylebtn {
-    padding-bottom: .4rem;
-  } */
-
-  .stylebtn {
-    padding-bottom: .6rem;
-  }
-
-  .stylebtnvpn {
-    padding: 1.7rem 0 0;
-  }
-
-  .stylebtnnavigate {
-    padding-top: calc(.5rem + 2px);
-    margin-top: .4rem;
-    padding-bottom: 0;
-  }
-
-  .stylebtn-apk {
-    padding-top: 0;
-    padding-bottom: 0;
-  }
-
-  .stylebtnweb-apk {
-    padding-top: 1.4rem;
-    padding-bottom: 0;
-    background:unset;
-  }
-
-  .noteapk {
-    padding-top: .1rem;
-  }
-  .linkchmb {
-    padding-top: 0.5rem;
   }
 
   .iframebox {
@@ -2065,14 +1986,6 @@ a.unlink-decoration {
     font-size: 11px;
   }
 
-  .linkchtext-ft {
-    padding-top: .4rem;
-  }
-
-  .linkchtext-ft-apk {
-    padding-top: .1rem;
-  }
-
   .text-after::after {
     right: -17%;
     top: 14%;
@@ -2093,6 +2006,8 @@ a.unlink-decoration {
     width: 13px;
     height: 13px;
   }
+
+  
 }
 
 @media (max-width: 374px) {
