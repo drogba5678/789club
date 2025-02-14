@@ -1221,7 +1221,7 @@ footer p span {
   content: "";
   position: absolute;
   right: -12%;
-  top: 20%;
+  top: 28%;
   width: 13px;
   height: 13px;
   background: url(../images/icon-checks.png?v=8.0.0) center no-repeat;
@@ -2007,7 +2007,7 @@ a.unlink-decoration {
     height: 13px;
   }
 
-  
+
 }
 
 @media (max-width: 374px) {
