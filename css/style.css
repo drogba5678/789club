@@ -1850,12 +1850,12 @@ a.unlink-decoration {
   }
 
   .linkchtexttop {
-    margin-top: -.3rem;
+    margin-top: .2rem;
     margin-bottom: 1.3rem;
   }
 
   .linkchtextform {
-    padding-top:.5rem;
+    padding-top: 1rem;
     margin: .5rem 0 0;
   }
 
@@ -1865,7 +1865,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft {
-    padding-top: .4rem;
+    padding-top: .7rem;
   }
 
   .linkchtext-ft-apk {
@@ -1882,8 +1882,8 @@ a.unlink-decoration {
   }
 
   .stylebtn {
-    padding-top: .1rem;
-    padding-bottom: .5rem;
+    padding-top: .6rem;
+    padding-bottom: 1rem;
   }
 
   .stylebtnplayweb {
