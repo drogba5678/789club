@@ -1843,7 +1843,7 @@ a.unlink-decoration {
   .linkchtext-ft,
   .linkchtext span,
   .linkchtext-ft a {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .linkchtext a {
@@ -2004,7 +2004,7 @@ a.unlink-decoration {
   .linkchtext-ft,
   .linkchtext span,
   .linkchtext-ft a {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .text-after::after {
