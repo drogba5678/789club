@@ -1959,8 +1959,8 @@ a.unlink-decoration {
   }
 
   .text-after::after {
-    right: -17%;
-    top: 17%;
+    right: -16%;
+    top: 22%;
     width: 14px;
     height: 14px;
   }
@@ -2022,8 +2022,8 @@ a.unlink-decoration {
   }
 
   .text-after::after {
-    right: -17%;
-    top: 14%;
+    right: -16%;
+    top: 22%;
     width: 13px;
     height: 13px;
   }
