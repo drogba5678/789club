@@ -2055,8 +2055,8 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-onlyweb {
-    margin-top: .7rem;
-    margin-bottom: 2.5rem;
+    margin-top: .5rem;
+    margin-bottom: 2rem;
   }
 
   .linkchtextform {
@@ -2068,8 +2068,8 @@ a.unlink-decoration {
   }
 
   .linkchtextform-onlyweb {
-    padding-top: 2.7rem;
-    margin: 1.8rem 0 0;
+    padding-top: 2.2rem;
+    margin: 1.3rem 0 0;
   }
 
   .navigate-text {
@@ -2086,6 +2086,15 @@ a.unlink-decoration {
 
   .stylebtn-noapp {
     margin-top: .6rem;
+  }
+
+  .stylebtn-onlyweb {
+    padding-top: .9rem;
+    padding-bottom: 1rem;
+  }
+
+  .linkchtextft-onlyweb {
+    padding-top: 1.2rem;
   }
 
 }
