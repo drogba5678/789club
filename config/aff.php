@@ -57,6 +57,5 @@ switch ($_SERVER['HTTP_HOST']) {
 }
 
 if (isset($_GET['a']))
-	$affId = preg_replace('/[^A-Za-z0-9\_-]/', '', $_GET['a']);
-
+	$affId = strip_tags(preg_replace('/[^A-Za-z0-9\_-]/', '', $_GET['a']));
 ?>
