@@ -1942,7 +1942,7 @@ a.unlink-decoration {
   }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 405px) {
   .logo {
     width: 24%;
   }
@@ -2007,6 +2007,17 @@ a.unlink-decoration {
     height: 13px;
   }
 
+  .linkchtexttop {
+    margin-bottom: 1.5rem;
+  }
+
+  .linkchtextform {
+    margin: .7rem 0 0
+  }
+
+  .stylebtnvpn {
+    padding: 1.6rem 0 0;
+  }
 
 }
 
