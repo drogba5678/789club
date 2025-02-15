@@ -2015,6 +2015,10 @@ a.unlink-decoration {
     font-size: 12px;
   }
 
+  .navigate-text .linkchtext {
+    font-size: 11px;
+  }
+
   .text-after::after {
     right: -17%;
     top: 14%;
@@ -2094,9 +2098,6 @@ a.unlink-decoration {
     font-size: 10px;
   }
 
-  .navigate-text .linkchtext {
-    font-size: 11px;
-  }
 
   .iframebox {
     height: 180px !important;
