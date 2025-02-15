@@ -54,7 +54,6 @@ require_once "../config/aff.php";
         })(window, document, 'script', 'dataLayer', 'GTM-<?php echo strip_tags($GTM); ?>');
     </script>
 </head>
-
 <body id="page-top">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo strip_tags($GTM); ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
