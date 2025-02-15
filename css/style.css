@@ -1713,7 +1713,12 @@ a.unlink-decoration {
   }
 
   header {
-    padding-top: .5rem;
+    padding-top: 0;
+  }
+
+  .logo {
+    width: 23%;
+    margin-top: .5rem;
   }
 
   .slogan {
@@ -1962,6 +1967,11 @@ a.unlink-decoration {
     width: 24%;
   }
 
+  .logo-apk {
+    width: 22%;
+    margin-top: .3rem;
+  }
+
   .icon-social {
     width: 38px;
     height: 38px;
@@ -1969,10 +1979,6 @@ a.unlink-decoration {
 
   .icon-fb {
     top: 48px;
-  }
-
-  header {
-    padding-top: .5rem;
   }
 
   .iframebox {
@@ -2027,7 +2033,7 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-apk {
-    margin-bottom: 1.2rem;
+    margin-bottom: 1rem;
   }
 
   .linkchtextform {
@@ -2035,7 +2041,7 @@ a.unlink-decoration {
   }
 
   .linkchtextform-apk {
-    margin: .5rem 0 0;
+    margin: .3rem 0 0;
   }
 
   .stylebtnvpn {
@@ -2043,7 +2049,7 @@ a.unlink-decoration {
   }
 
   .stylebtnweb-apk {
-    padding-top: 1.4rem;
+    padding-top: 1.2rem;
   }
 
 }
@@ -2130,12 +2136,9 @@ a.unlink-decoration {
     max-width: 350px;
   }
 
-  header {
-    padding-top: 10px;
-  }
-
   .logo {
     width: 16%;
+    margin-top: 10px;
   }
 
   .slogan {
@@ -2312,8 +2315,9 @@ a.unlink-decoration {
 }
 
 @media only screen and (max-height: 360px) and (orientation: landscape) {
-  header {
-    padding-top: 6px;
+
+  .logo {
+    margin-top: 6px;
   }
 
   .slogan {

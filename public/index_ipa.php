@@ -136,10 +136,11 @@
     var isAndroid = false;
     var isIos = false;
 
-    
+
     <?php if (is_iphone() || is_ipadpro()): ?>
         $(document).ready(function () {
             $('.linkchtexttop').addClass('linkchtexttop-apk');
+            $('.logo').addClass('logo-apk');
         });
     <?php endif; ?>
 </script>
