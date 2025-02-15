@@ -1864,6 +1864,11 @@ a.unlink-decoration {
     margin-bottom: 1.7rem;
   }
 
+  .linkchtexttop {
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+
   .linkchtextform {
     padding-top: 1rem;
     margin: 1.2rem 0 0;
@@ -1887,13 +1892,17 @@ a.unlink-decoration {
     padding-top: .2rem;
   }
 
+  .linkchtextft-noapp {
+    padding-top: .4rem;
+  }
+
   .navigate-text {
-    margin-top: .5rem;
+    margin-top: .8rem;
     padding-top: 1.5rem
   }
   
   .navigate-text>img {
-    margin: 0 auto .2rem;
+    margin: 0 auto .7rem;
   }
 
   .stylebtn {
@@ -1907,7 +1916,7 @@ a.unlink-decoration {
   }
 
   .stylebtn-noapp {
-    padding-top: calc(.5rem + 2px);
+    padding-top: .9rem;
     margin-top: .4rem;
     padding-bottom: 0;
   }
