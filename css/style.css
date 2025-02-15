@@ -2026,12 +2026,24 @@ a.unlink-decoration {
     margin-bottom: 1.5rem;
   }
 
+  .linkchtexttop-apk {
+    margin-bottom: 1.2rem;
+  }
+
   .linkchtextform {
     margin: .7rem 0 0
   }
 
+  .linkchtextform-apk {
+    margin: .5rem 0 0;
+  }
+
   .stylebtnvpn {
     padding: 1.6rem 0 0;
+  }
+
+  .stylebtnweb-apk {
+    padding-top: 1.4rem;
   }
 
 }
