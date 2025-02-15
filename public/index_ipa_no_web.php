@@ -27,7 +27,7 @@
                 </a>
             </div>
 
-            <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-apk showtextsp">
                 <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
@@ -57,7 +57,7 @@
                 </a>
             </div>
 
-            <div class="linkchtext linkchtext-ft linkchtext-ft-apk showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-apk showtextsp">
                 <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
