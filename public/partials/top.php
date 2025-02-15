@@ -67,6 +67,7 @@ require_once "../config/aff.php";
         <a class="icon-social icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"><img
                 src="images/icon-chat.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="Chat với 789Club"></a>
     </div>
+    
     <article>
         <main>
             <header>
