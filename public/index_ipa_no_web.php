@@ -72,7 +72,7 @@
                         width="100%" />
                 </a>
             </div>
-            <div class="linkchtext linkchtext-ft linkchtext-ftn showtextsp">
+            <div class="linkchtext linkchtext-ft showtextsp">
                 <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>

@@ -1,10 +1,10 @@
 <?php include("partials/top.php"); ?>
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
-        <div class="linkchtext linkchtextform showtextsp">
+        <div class="linkchtext linkchtextform linkchtextform-onlyweb showtextsp">
             <?php echo $textfishing6;?>
             </div>
-        <div class="row stylebtnplayweb" id="playonweb">
+        <div class="row stylebtn-onlyweb" id="playonweb">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store btn-store">
@@ -13,7 +13,7 @@
                     width="100%" />
             </a>
         </div>
-        <div class="linkchtext-ftn showtextsp">
+        <div class="linkchtext linkchtext-ft linkchtextft-onlyweb showtextsp">
             <?php echo $textfishing5;?>
         </div>
     </div>
@@ -31,6 +31,12 @@
     var isIpa = false;
     var isAndroid = true;
     var isIos = true;
+
+    <?php if (is_iphone() || is_ipadpro() || is_android()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-onlyweb');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>

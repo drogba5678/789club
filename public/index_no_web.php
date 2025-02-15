@@ -32,7 +32,7 @@
             </a>
         </div>
         <?php endif; ?>
-        <div class="linkchtext linkchtext-ft linkchtext-ftn showtextsp">
+        <div class="linkchtext linkchtext-ft showtextsp">
             <?php echo $textfishing5;?>
         </div>
     </div>

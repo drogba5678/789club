@@ -62,8 +62,7 @@ h3 {
 .linkchtext,
 .linkchtext-ft,
 .linkchtextform,
-.linkchtext span,
-.linkchtext-ftn {
+.linkchtext span {
   color: #fff;
   text-align: center;
   width: 100%;
@@ -73,8 +72,7 @@ h3 {
 
 .linkchtext a,
 .linkchtext-ft a,
-.linkchtextform a,
-.linkchtext-ftn a {
+.linkchtextform a {
   text-transform: uppercase;
   font-size: 18px;
   font-weight: 700;
@@ -1449,14 +1447,12 @@ a.unlink-decoration {
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
-  .linkchtext-ft a,
-  .linkchtext-ftn a {
+  .linkchtext-ft a {
     font-size: 13px;
   }
 
   .linkchtext,
   .linkchtext-ft,
-  .linkchtext-ftn,
   .linkchtextform,
   .linkchtext span {
     font-weight: 500;
@@ -1495,7 +1491,7 @@ a.unlink-decoration {
     background-size: 80% 2px;
   }
 
-  .stylebtnplayweb {
+  .stylebtn-onlyweb {
     padding: .5rem 0 1rem;
     background: url(../images/line.png?v=9.0.0) bottom center no-repeat;
     background-size: 80% 2px;
@@ -1829,9 +1825,7 @@ a.unlink-decoration {
   }
 
   .linkchtext a,
-  .linkchtext,
-  .linkchtext-ftn,
-  .linkchtext-ftn a {
+  .linkchtext {
     font-size: 14px;
   }
 
@@ -1869,6 +1863,11 @@ a.unlink-decoration {
     margin-bottom: 2rem;
   }
 
+  .linkchtexttop-onlyweb {
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+  }
+
   .linkchtextform {
     padding-top: 1rem;
     margin: 1.2rem 0 0;
@@ -1877,11 +1876,6 @@ a.unlink-decoration {
   .linkchtextform-apk {
     padding-top: .6rem;
     margin: .9rem 0 0;
-  }
-
-  .linkchtext-ftn {
-    margin: 0;
-    padding-top: 1.2rem;
   }
 
   .linkchtext-ft {
@@ -1894,6 +1888,11 @@ a.unlink-decoration {
 
   .linkchtextft-noapp {
     padding-top: .4rem;
+  }
+
+  .linkchtextft-onlyweb {
+    margin: 0;
+    padding-top: 1.2rem;
   }
 
   .navigate-text {
@@ -1910,7 +1909,7 @@ a.unlink-decoration {
     padding-bottom: 1rem;
   }
 
-  .stylebtnplayweb {
+  .stylebtn-onlyweb {
     padding-top: .3rem;
     padding-bottom: .4rem;
   }
@@ -1998,9 +1997,7 @@ a.unlink-decoration {
   }
 
   .linkchtext a,
-  .linkchtext,
-  .linkchtext-ftn,
-  .linkchtext-ftn a {
+  .linkchtext {
     font-size: 13px;
   }
 
@@ -2115,9 +2112,7 @@ a.unlink-decoration {
   }
 
   .linkchtext a,
-  .linkchtext,
-  .linkchtext-ftn,
-  .linkchtext-ftn a {
+  .linkchtext {
     font-size: 12px;
   }
 
