@@ -2143,11 +2143,25 @@ a.unlink-decoration {
   .linkchtextform,
   .linkchtextform a,
   .linkchtext span,
-  .linkchtext,
   .linkchtext-ft a,
   .navigate-text .linkchtext {
     font-size: 10px;
   }
+
+  .text-after::after {
+    right: -19%;
+    top: 14%;
+    width: 12px;
+    height: 12px;
+  } 
+
+  .linkchtext-ft .text-after::after {
+    width: 10px;
+    height: 10px;
+    right: -16%;
+    top: 20%;
+  }
+
   
 }
 
