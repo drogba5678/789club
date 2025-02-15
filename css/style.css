@@ -1717,7 +1717,7 @@ a.unlink-decoration {
   }
 
   .logo {
-    width: 23%;
+    width: 25%;
     margin-top: .5rem;
   }
 
@@ -1861,7 +1861,7 @@ a.unlink-decoration {
 
   .linkchtexttop-apk {
     margin-top: -.2rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.7rem;
   }
 
   .linkchtextform {
@@ -1871,7 +1871,7 @@ a.unlink-decoration {
 
   .linkchtextform-apk {
     padding-top: .6rem;
-    margin: .7rem 0 0;
+    margin: .9rem 0 0;
   }
 
   .linkchtext-ftn {
@@ -1918,7 +1918,7 @@ a.unlink-decoration {
   }
 
   .stylebtnweb-apk {
-    padding-top: 1.6rem;
+    padding-top: 1.8rem;
     padding-bottom: 0;
     background:unset;
   }
