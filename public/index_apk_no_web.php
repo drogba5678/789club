@@ -2,7 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
     <?php if (is_android()): ?>
-            <div class="linkchtext linkchtextform showtextsp">
+            <div class="linkchtext linkchtextform linkchtextform-apk showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div id="android" class="row stylebtn stylebtn-apk">
@@ -16,7 +16,7 @@
                 <?php echo $textfishing8;?>
             </div>
 
-            <div class="row stylebtn stylebtnweb-apk" id="playonweb">
+            <div class="row stylebtn stylebtnweb-apk" id="android">
             <a href="javascript:;" onclick="onPlayWeb(this);"
                 name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                 class="store playweb">

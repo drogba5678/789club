@@ -27,7 +27,7 @@
             </div>
         <?php endif; ?>
         <?php if (is_iphone()): ?>
-            <div class="linkchtext linkchtextform showtextsp">
+            <div class="linkchtext linkchtextform linkchtextform-apk showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div id="ios" class="row stylebtn stylebtn-apk">
@@ -57,7 +57,7 @@
             </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
-            <div class="linkchtext linkchtextform showtextsp">
+            <div class="linkchtext linkchtextform linkchtextform-apk showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div class="row stylebtn stylebtn-apk ipadpro">
