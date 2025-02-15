@@ -117,6 +117,19 @@
     var isIpa = false;
     var isAndroid = false;
     var isIos = true;
+
+    <?php if (is_android()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-apk');
+            $('.logo').addClass('logo-apk');
+        });
+    <?php endif; ?>
+
+    <?php if (is_iphone() || is_ipadpro()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-noapp');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>

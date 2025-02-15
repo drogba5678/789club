@@ -140,6 +140,13 @@
     var isAppStore = false;
     var isApk = true;
     var isIpa = true;
+
+    <?php if (is_iphone() || is_ipadpro() || is_android()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-apk');
+            $('.logo').addClass('logo-apk');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>

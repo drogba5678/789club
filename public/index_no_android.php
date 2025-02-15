@@ -92,6 +92,12 @@
     var isIpa = false;
     var isAndroid = true;
     var isIos = true;
+
+    <?php if (is_android()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-noapp');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>

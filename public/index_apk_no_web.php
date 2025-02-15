@@ -87,6 +87,13 @@
     var isIpa = false;
     var isAndroid = false;
     var isIos = true;
+
+    <?php if (is_android()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-apk');
+            $('.logo').addClass('logo-apk');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>
