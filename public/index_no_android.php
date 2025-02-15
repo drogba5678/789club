@@ -3,7 +3,7 @@
     <div class="container text-center">
 
         <?php if (is_android()): ?>
-            <div class="row stylebtn stylebtnnavigate" id="android">
+            <div class="row stylebtn stylebtn-noapp" id="android">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -12,12 +12,12 @@
                         width="100%" />
                 </a>
             </div>
-            <div class="linkchtext linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-noapp showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div class="row navigate-text" id="android">
                 <img src="images/die-android.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
-                <div class="linkchtext linkchtext-ft">
+                <div class="linkchtext linkchtext-navigate">
                     Game trên CH Play đang nâng cấp.</br>
                     Quý khách có thể tải app trên App Store dành cho iOS.</br>
                     <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />

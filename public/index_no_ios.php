@@ -2,7 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <?php if (is_iphone()): ?>
-            <div class="row stylebtn stylebtnnavigate" id="ios">
+            <div class="row stylebtn stylebtn-noapp" id="ios">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -11,12 +11,12 @@
                         width="100%" />
                 </a>
             </div>
-            <div class="linkchtext linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-noapp showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div class="row navigate-text" id="ios">
                 <img src="images/die-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
-                <div class="linkchtext linkchtext-ft">
+                <div class="linkchtext linkchtext-navigate">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải app trên CH Play dành cho Android.</br>
                     <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
@@ -27,7 +27,7 @@
         <?php endif; ?>
 
         <?php if (is_ipadpro()): ?>
-            <div class="row stylebtn stylebtnnavigate">
+            <div class="row stylebtn stylebtn-noapp ipadpro">
                 <a href="javascript:;" onclick="onPlayWeb(this);"
                     name="789 - Tham gia cổng game đánh bài đổi thưởng, ăn tiền thật, thẻ cào online uy tín 2020"
                     class="store playweb">
@@ -36,12 +36,12 @@
                         width="100%" />
                 </a>
             </div>
-            <div class="linkchtext linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-noapp showtextsp">
                 <?php echo $textfishing4;?>
             </div>
-            <div class="row navigate-text" id="ios">
+            <div class="row navigate-text ipadpro">
                 <img src="images/die-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" width="100%" />
-                <div class="linkchtext linkchtext-ft">
+                <div class="linkchtext linkchtext-navigate">
                     Game trên App Store đang nâng cấp. </br>
                     Quý khách có thể tải app trên CH Play dành cho Android.</br>
                     <img class="icon_navigate_ft_1" src="images/icon-rings.png<?php echo '?v=' . strip_tags($verImg); ?>" />
@@ -90,6 +90,12 @@
     var isIpa = false;
     var isAndroid = false;
     var isIos = true;
+
+    <?php if (is_iphone() || is_ipadpro()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-noapp');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>
