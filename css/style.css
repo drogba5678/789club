@@ -1897,12 +1897,12 @@ a.unlink-decoration {
   }
 
   .navigate-text {
-    margin-top: .8rem;
+    margin-top: .7rem;
     padding-top: 2.3rem
   }
   
   .navigate-text>img {
-    margin: 0 auto .7rem;
+    margin: 0 auto .6rem;
   }
 
   .stylebtn {
@@ -1916,7 +1916,7 @@ a.unlink-decoration {
   }
 
   .stylebtn-noapp {
-    padding-top: .9rem;
+    padding-top: 1rem;
     margin-top: 1.2rem;
     padding-bottom: 0;
   }
@@ -2080,6 +2080,10 @@ a.unlink-decoration {
   .linkchtext span,
   .linkchtext-ft a {
     font-size: 10px;
+  }
+
+  .navigate-text .linkchtext {
+    font-size: 11px;
   }
 
   .iframebox {
