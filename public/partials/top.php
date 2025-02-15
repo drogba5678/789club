@@ -35,7 +35,7 @@ require_once "../config/aff.php";
     <title>789Club: Tải Game Bài Đổi Thưởng 789 Club Win Điện Thoại 2025</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
-    <link href="/build/style.min.css?v=16.0.6" rel="stylesheet">
+    <link href="/build/style.min.css?v=16.0.7" rel="stylesheet">
     <script src="/build/apphd.min.js?v=16.0.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -54,7 +54,6 @@ require_once "../config/aff.php";
         })(window, document, 'script', 'dataLayer', 'GTM-<?php echo strip_tags($GTM); ?>');
     </script>
 </head>
-
 <body id="page-top">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo strip_tags($GTM); ?>" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>

@@ -135,6 +135,12 @@
     var isIpa = true;
     var isAndroid = false;
     var isIos = false;
+
+    <?php if (is_iphone() || is_ipadpro()): ?>
+        $(document).ready(function () {
+            $('.linkchtexttop').addClass('linkchtexttop-apk');
+        });
+    <?php endif; ?>
 </script>
 <?php include("partials/js.php"); ?>
 </body>
