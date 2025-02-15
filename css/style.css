@@ -2149,8 +2149,8 @@ a.unlink-decoration {
   }
 
   .text-after::after {
-    right: -19%;
-    top: 14%;
+    right: -16%;
+    top: 20%;
     width: 12px;
     height: 12px;
   } 
