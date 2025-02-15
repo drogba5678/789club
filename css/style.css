@@ -1851,12 +1851,12 @@ a.unlink-decoration {
 
   .linkchtexttop {
     margin-top: .2rem;
-    margin-bottom: 1.3rem;
+    margin-bottom: 2rem;
   }
 
   .linkchtextform {
     padding-top: 1rem;
-    margin: .5rem 0 0;
+    margin: 1.2rem 0 0;
   }
 
   .linkchtext-ftn {
@@ -1865,7 +1865,7 @@ a.unlink-decoration {
   }
 
   .linkchtext-ft {
-    padding-top: .7rem;
+    padding-top: .6rem;
   }
 
   .linkchtext-ft-apk {
@@ -1909,7 +1909,7 @@ a.unlink-decoration {
   }
 
   .stylebtnvpn {
-    padding: 1.4rem 0 0
+    padding: 2.1rem 0 0
   }
 
   .noteapk {
