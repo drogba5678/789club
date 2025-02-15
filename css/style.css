@@ -1968,8 +1968,8 @@ a.unlink-decoration {
   }
 
   .logo-apk {
-    width: 22%;
-    margin-top: .2rem;
+    width: 24%;
+    margin-top: .3rem;
   }
 
   .icon-social {
@@ -2033,7 +2033,7 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-apk {
-    margin-bottom: .8rem;
+    margin-bottom: 1rem;
   }
 
   .linkchtextform {
@@ -2041,7 +2041,7 @@ a.unlink-decoration {
   }
 
   .linkchtextform-apk {
-    margin: .3rem 0 0;
+    margin: .5rem 0 0;
   }
 
   .stylebtnvpn {
@@ -2049,7 +2049,7 @@ a.unlink-decoration {
   }
 
   .stylebtnweb-apk {
-    padding-top: 1.2rem;
+    padding-top: 1.4rem;
   }
 
 }
