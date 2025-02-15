@@ -2054,12 +2054,22 @@ a.unlink-decoration {
     margin-bottom: 1.4rem;
   }
 
+  .linkchtexttop-onlyweb {
+    margin-top: .7rem;
+    margin-bottom: 2.5rem;
+  }
+
   .linkchtextform {
     margin: .5rem 0 0
   }
 
   .linkchtextform-apk {
     margin: .5rem 0 0;
+  }
+
+  .linkchtextform-onlyweb {
+    padding-top: 2.7rem;
+    margin: 1.8rem 0 0;
   }
 
   .navigate-text {
