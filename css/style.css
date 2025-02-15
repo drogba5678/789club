@@ -1864,7 +1864,7 @@ a.unlink-decoration {
     margin-bottom: 1.7rem;
   }
 
-  .linkchtexttop {
+  .linkchtexttop-noapp {
     margin-top: 0;
     margin-bottom: 2rem;
   }
@@ -2044,6 +2044,10 @@ a.unlink-decoration {
     margin-bottom: 1rem;
   }
 
+  .linkchtexttop-noapp {
+    margin-bottom: 1.4rem;
+  }
+
   .linkchtextform {
     margin: .5rem 0 0
   }
@@ -2052,12 +2056,20 @@ a.unlink-decoration {
     margin: .5rem 0 0;
   }
 
+  .navigate-text {
+    padding-top: 1.7rem;
+  }
+
   .stylebtnvpn {
     padding: 1.4rem 0 0;
   }
 
   .stylebtnweb-apk {
     padding-top: 1.4rem;
+  }
+
+  .stylebtn-noapp {
+    margin-top: .6rem;
   }
 
 }
