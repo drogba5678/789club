@@ -47,7 +47,7 @@ switch ($_SERVER['HTTP_HOST']) {
 		$textfishing5 = 'Để tránh bị giả mạo và chơi game an toàn</br>
 						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.top</a>';
 		break;
-	case 'qc.tai789.lat':
+	case 'lp.tai789.lat':
 		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		$textfishing3 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
@@ -57,6 +57,6 @@ switch ($_SERVER['HTTP_HOST']) {
 }
 
 if (isset($_GET['a']))
-	$affId = preg_replace('/[^A-Za-z0-9\-]/', '', $_GET['a']);
+	$affId = preg_replace('/[^A-Za-z0-9\_-]/', '', $_GET['a']);
 
 ?>

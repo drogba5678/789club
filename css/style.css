@@ -1220,10 +1220,10 @@ footer p span {
 .text-after::after {
   content: "";
   position: absolute;
-  right: -12%;
+  right: -14%;
   top: 28%;
-  width: 13px;
-  height: 13px;
+  width: 15px;
+  height: 15px;
   background: url(../images/icon-checks.png?v=8.0.0) center no-repeat;
   background-size: contain;
 }
