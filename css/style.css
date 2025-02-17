@@ -1856,7 +1856,7 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-apk {
-    margin-top: -.2rem;
+    margin-top: 0;
     margin-bottom: 1.7rem;
   }
 
@@ -1876,7 +1876,7 @@ a.unlink-decoration {
   }
 
   .linkchtextform-apk {
-    padding-top: .6rem;
+    padding-top: .8rem;
     margin: .9rem 0 0;
   }
 
@@ -1890,7 +1890,7 @@ a.unlink-decoration {
   }
 
   .linkchtextft-apk {
-    padding-top: .2rem;
+    padding-top: .4rem;
   }
 
   .linkchtextft-noapp {
@@ -1928,7 +1928,7 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: .2rem;
+    padding-top: .4rem;
     padding-bottom: 0;
   }
 
@@ -1943,12 +1943,12 @@ a.unlink-decoration {
   }
 
   .noteapk {
-    padding-top: 0.2rem;
-    padding-bottom: .7rem;
+    padding-top: 0.4rem;
+    padding-bottom: .9rem;
   }
 
   .noteapk p {
-    padding-bottom: .5rem;
+    padding-bottom: .7rem;
   }
 
   .text-afterform::after {
@@ -2049,7 +2049,7 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-apk {
-    margin-top: -.2rem;
+    margin-top: 0;
     margin-bottom: 1.3rem;
   }
 
@@ -2067,13 +2067,21 @@ a.unlink-decoration {
   }
 
   .linkchtextform-apk {
-    padding-top: .5rem;
+    padding-top: .7rem;
     margin: .5rem 0 0;
   }
 
   .linkchtextform-onlyweb {
     padding-top: 2.3rem;
     margin: 1.4rem 0 0;
+  }
+  
+  .linkchtextft-onlyweb {
+    padding-top: 1rem;
+  }
+
+  .linkchtextft-apk {
+    padding-top: .4rem;
   }
 
   .navigate-text {
@@ -2086,7 +2094,7 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: .1rem;
+    padding-top: .3rem;
     padding-bottom: 0;
   }
 
@@ -2108,17 +2116,13 @@ a.unlink-decoration {
     padding-bottom: 0;
   }
 
-  .linkchtextft-onlyweb {
-    padding-top: 1rem;
-  }
-
   .noteapk {
-    padding-top: .2rem;
-    padding-bottom: .6rem;
+    padding-top: .4rem;
+    padding-bottom: .8rem;
   }
 
   .noteapk p {
-    padding-bottom: .35rem;
+    padding-bottom: .55rem;
   }
 
 }
