@@ -2045,7 +2045,7 @@ a.unlink-decoration {
   }
 
   .linkchtexttop {
-    margin-bottom: 1.3rem;
+    margin-bottom: 1.4rem;
   }
 
   .linkchtexttop-apk {
@@ -2061,7 +2061,8 @@ a.unlink-decoration {
   }
 
   .linkchtextform {
-    margin: .5rem 0 0
+    padding-top: 1rem;
+    margin: .6rem 0 0
   }
 
   .linkchtextform-apk {
@@ -2078,7 +2079,7 @@ a.unlink-decoration {
   }
 
   .stylebtnvpn {
-    padding: 1.4rem 0 0;
+    padding: 1.5rem 0 0;
   }
 
   .stylebtnweb-apk {
