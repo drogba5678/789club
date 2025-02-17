@@ -2109,6 +2109,8 @@ a.unlink-decoration {
 
   .stylebtn-noapp {
     margin-top: .6rem;
+    padding-top: 1rem;
+    padding-bottom: 0;
   }
 
   .stylebtn-onlyweb {
