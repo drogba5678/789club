@@ -2049,7 +2049,8 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-apk {
-    margin-bottom: 1rem;
+    margin-top: -.2rem;
+    margin-bottom: 1.3rem;
   }
 
   .linkchtexttop-noapp {
@@ -2066,6 +2067,7 @@ a.unlink-decoration {
   }
 
   .linkchtextform-apk {
+    padding-top: .5rem;
     margin: .5rem 0 0;
   }
 
