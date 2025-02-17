@@ -35,7 +35,14 @@ switch ($_SERVER['HTTP_HOST']) {
 	case '789club.tv':
 		$affId = "d1978c03c2773fe2113750c3bf2585e6";
 		break;
-	case 'qc.choi789.click':
+	case 'lp.tai789.lat':
+		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		$textfishing3 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789club.top</a> để tải game';
+		$textfishing5 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
+		break;
+	case 'lp.tai789.asia':
 	case '789club.top':
 		$textfishing1 = '<a class="text-after unlink-decoration">789club.top</a> là tên miền mới nhất của
 						<a class="unlink-decoration">789.club</a>';
@@ -46,13 +53,6 @@ switch ($_SERVER['HTTP_HOST']) {
 		$textfishing4 = 'Quý khách truy cập link <a class="unlink-decoration">789club.top</a> để tải game';
 		$textfishing5 = 'Để tránh bị giả mạo và chơi game an toàn</br>
 						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.top</a>';
-		break;
-	case 'lp.tai789.lat':
-		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
-		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
-		$textfishing3 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
-		$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789club.top</a> để tải game';
-		$textfishing5 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		break;
 }
 
