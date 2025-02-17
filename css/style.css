@@ -2083,12 +2083,9 @@ a.unlink-decoration {
     padding-bottom: .8rem;
   }
 
-  .stylebtnvpn {
-    padding: 1.7rem 0 0;
-  }
-
-  .stylebtnweb-apk {
-    padding-top: 1.4rem;
+  .stylebtn-apk {
+    padding-top: .1rem;
+    padding-bottom: 0;
   }
 
   .stylebtn-noapp {
@@ -2100,8 +2097,25 @@ a.unlink-decoration {
     padding-bottom: 1rem;
   }
 
+  .stylebtnvpn {
+    padding: 1.7rem 0 0;
+  }
+
+  .stylebtnweb-apk {
+    padding-top: 1.4rem;
+  }
+
   .linkchtextft-onlyweb {
     padding-top: 1rem;
+  }
+
+  .noteapk {
+    padding-top: .2rem;
+    padding-bottom: .6rem;
+  }
+
+  .noteapk p {
+    padding-bottom: .35rem;
   }
 
 }
