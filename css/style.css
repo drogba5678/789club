@@ -1903,12 +1903,12 @@ a.unlink-decoration {
   }
 
   .navigate-text {
-    margin-top: .7rem;
+    margin-top: .8rem;
     padding-top: 2.3rem
   }
   
   .navigate-text>img {
-    margin: 0 auto .6rem;
+    margin: 0 auto .7rem;
   }
 
   .stylebtn {
@@ -2054,6 +2054,7 @@ a.unlink-decoration {
   }
 
   .linkchtexttop-noapp {
+    margin-top: 0;
     margin-bottom: 1.4rem;
   }
 
@@ -2208,10 +2209,10 @@ a.unlink-decoration {
   }
 }
 
-@media only screen and (min-device-width: 768px) and (max-device-width: 1024px) and (orientation: landscape) {
+@media screen and (min-aspect-ratio: 13/9) and (min-device-width: 768px) and (max-device-width: 1024px) and (orientation: landscape) {
 }
 
-@media only screen and (max-height: 480px) and (orientation: landscape) {
+@media screen and (min-aspect-ratio: 13/9) and (max-height: 480px) and (orientation: landscape) {
   body {
     background: url("../images/bg.webp?v=8.0.1") top center no-repeat fixed;
     background-size: 100% auto;
@@ -2404,7 +2405,7 @@ a.unlink-decoration {
   }
 }
 
-@media only screen and (max-height: 360px) and (orientation: landscape) {
+@media screen and (min-aspect-ratio: 13/9) and (max-height: 360px) and (orientation: landscape) {
 
   .logo {
     margin-top: 6px;
