@@ -2050,7 +2050,7 @@ a.unlink-decoration {
 
   .linkchtexttop-apk {
     margin-top: 0;
-    margin-bottom: 1.3rem;
+    margin-bottom: 1.2rem;
   }
 
   .linkchtexttop-noapp {
@@ -2068,14 +2068,18 @@ a.unlink-decoration {
 
   .linkchtextform-apk {
     padding-top: .7rem;
-    margin: .5rem 0 0;
+    margin: .4rem 0 0;
   }
 
   .linkchtextform-onlyweb {
     padding-top: 2.3rem;
     margin: 1.4rem 0 0;
   }
-  
+
+  .linkchtext-ft {
+    padding-top: .6rem;
+  }
+
   .linkchtextft-onlyweb {
     padding-top: 1rem;
   }
@@ -2112,7 +2116,7 @@ a.unlink-decoration {
   }
 
   .stylebtnweb-apk {
-    padding-top: 1.4rem;
+    padding-top: 1.3rem;
     padding-bottom: 0;
   }
 
