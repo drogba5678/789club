@@ -1894,7 +1894,7 @@ a.unlink-decoration {
   }
 
   .linkchtextft-noapp {
-    padding-top: .4rem;
+    padding-top: .5rem;
   }
 
   .linkchtextft-onlyweb {
@@ -2083,6 +2083,10 @@ a.unlink-decoration {
 
   .linkchtextft-onlyweb {
     padding-top: 1rem;
+  }
+
+  .linkchtextft-noapp {
+    padding-top: .5rem;
   }
 
   .linkchtextft-apk {
