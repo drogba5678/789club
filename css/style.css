@@ -1719,6 +1719,11 @@ a.unlink-decoration {
     margin-top: .5rem;
   }
 
+  .logo-apk {
+    width: 22%;
+    margin-top: .3rem;
+  }
+
   .slogan {
     margin-bottom: 2rem;
   }
@@ -1852,12 +1857,12 @@ a.unlink-decoration {
 
   .linkchtexttop {
     margin-top: .2rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.7rem;
   }
 
   .linkchtexttop-apk {
     margin-top: 0;
-    margin-bottom: 1.7rem;
+    margin-bottom: 1.4rem;
   }
 
   .linkchtexttop-noapp {
@@ -1872,12 +1877,12 @@ a.unlink-decoration {
 
   .linkchtextform {
     padding-top: 1rem;
-    margin: 1.2rem 0 0;
+    margin: .9rem 0 0;
   }
 
   .linkchtextform-apk {
     padding-top: .8rem;
-    margin: .9rem 0 0;
+    margin: .6rem 0 0;
   }
 
   .linkchtextform-onlyweb {
@@ -1933,13 +1938,13 @@ a.unlink-decoration {
   }
 
   .stylebtnweb-apk {
-    padding-top: 1.8rem;
+    padding-top: 1.4rem;
     padding-bottom: 0;
     background:unset;
   }
 
   .stylebtnvpn {
-    padding: 2.1rem 0 0
+    padding: 1.8rem 0 0
   }
 
   .noteapk {
@@ -2091,7 +2096,7 @@ a.unlink-decoration {
   }
 
   .linkchtextft-apk {
-    padding-top: .4rem;
+    padding-top: .3rem;
   }
 
   .navigate-text {
@@ -2129,7 +2134,7 @@ a.unlink-decoration {
   }
 
   .noteapk {
-    padding-top: .4rem;
+    padding-top: .3rem;
     padding-bottom: .8rem;
   }
 
