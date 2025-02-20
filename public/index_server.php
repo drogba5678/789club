@@ -2,7 +2,7 @@
 <section id="main" <?php if (is_iphone() || is_android()) {echo 'class="d-block"';} ?>>
     <div class="container text-center">
         <?php if (is_android()): ?>
-            <div class="linkchtext linkchtextform showtextsp">
+            <div class="linkchtext linkchtextform linkchtextform-apk showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div id="android" class="row stylebtn stylebtn-apk">
@@ -27,13 +27,13 @@
             </a>
         </div>
 
-        <div class="linkchtext linkchtext-ft showtextsp">
+        <div class="linkchtext linkchtext-ft linkchtextft-apk showtextsp">
             <?php echo $textfishing5;?>
         </div>
         <?php endif; ?>
 
         <?php if (is_iphone()): ?>
-            <div class="linkchtext linkchtextform showtextsp">
+            <div class="linkchtext linkchtextform linkchtextform-apk showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div id="ios" class="row stylebtn stylebtn-apk">
@@ -59,12 +59,12 @@
                 </a>
             </div>
 
-            <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-apk showtextsp">
                 <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
-            <div class="linkchtext linkchtextform showtextsp">
+            <div class="linkchtext linkchtextform linkchtextform-apk showtextsp">
                 <?php echo $textfishing4;?>
             </div>
             <div id="ios" class="row stylebtn stylebtn-apk">
@@ -90,7 +90,7 @@
                 </a>
             </div>
 
-            <div class="linkchtext linkchtext-ft linkchtext-ft showtextsp">
+            <div class="linkchtext linkchtext-ft linkchtextft-apk showtextsp">
                 <?php echo $textfishing5;?>
             </div>
         <?php endif; ?>
