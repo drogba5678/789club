@@ -1933,7 +1933,7 @@ a.unlink-decoration {
   }
 
   .stylebtn-apk {
-    padding-top: .4rem;
+    padding-top: .3rem;
     padding-bottom: 0;
   }
 
@@ -1948,12 +1948,12 @@ a.unlink-decoration {
   }
 
   .noteapk {
-    padding-top: 0.4rem;
-    padding-bottom: .9rem;
+    padding-top: 0.3rem;
+    padding-bottom: .8rem;
   }
 
   .noteapk p {
-    padding-bottom: .7rem;
+    padding-bottom: .6rem;
   }
 
   .text-afterform::after {
