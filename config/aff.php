@@ -39,7 +39,7 @@ switch ($_SERVER['HTTP_HOST']) {
 		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		$textfishing3 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
-		$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789club.top</a> để tải game';
+		$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game';
 		$textfishing5 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.top</a>';
 		break;
 	case 'lp.tai789.asia':
