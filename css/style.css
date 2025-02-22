@@ -1867,7 +1867,7 @@ a.unlink-decoration {
 
   .linkchtexttop-noapp {
     margin-top: 0;
-    margin-bottom: 1.8rem;
+    margin-bottom: 1.6rem;
   }
 
   .linkchtexttop-onlyweb {
@@ -1909,7 +1909,7 @@ a.unlink-decoration {
 
   .navigate-text {
     margin-top: .8rem;
-    padding-top: 2.1rem
+    padding-top: 1.9rem
   }
   
   .navigate-text>img {
@@ -1928,7 +1928,7 @@ a.unlink-decoration {
 
   .stylebtn-noapp {
     padding-top: 1rem;
-    margin-top: 1rem;
+    margin-top: .8rem;
     padding-bottom: 0;
   }
 
