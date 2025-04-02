@@ -573,7 +573,8 @@ img {
   border-radius: 100%;
 }
 
-.carousel-indicators li.active {
+.carousel-indicators li.active,
+#bannerads .carousel-indicators li.active {
   background: #c591ff;
   border-radius: 25px;
   width: 30px;
