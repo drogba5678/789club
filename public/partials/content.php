@@ -92,7 +92,16 @@
     <img src="images/loading.gif" alt="Đang tải game" style="width: 22px; height: 22px;">
 </div>
 <div class="banner-left">
-    <img src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
+    <div id="bannerads" class="carousel slide" data-ride="carousel" data-interval="5000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/banner-left3.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
+            </div>
+        </div>
+    </div>
 </div>
 <div class="banners">
     <div id="bannergame" class="carousel slide" data-ride="carousel">
