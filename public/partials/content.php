@@ -94,10 +94,10 @@
 <div class="banner-left">
     <div id="bannerads" class="carousel slide" data-ride="carousel" data-interval="5000">
         <div class="carousel-inner">
-            <div class="carousel-item active">
+            <div class="carousel-item text-center active">
                 <img src="images/banner-left3.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
             </div>
-            <div class="carousel-item">
+            <div class="carousel-item text-center">
                 <img src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
             </div>
         </div>
