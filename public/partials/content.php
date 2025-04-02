@@ -102,8 +102,8 @@
             </div>
         </div>
         <ol class="carousel-indicators">
-            <li data-target="#bannergame" data-slide-to="0" class="active"></li>
-            <li data-target="#bannergame" data-slide-to="1"></li>
+            <li data-target="#bannerads" data-slide-to="0" class="active"></li>
+            <li data-target="#bannerads" data-slide-to="1"></li>
         </ol>
     </div>
 </div>
