@@ -557,13 +557,15 @@ img {
   height: calc(68% + 2rem);
 }
 
-.banners .carousel-indicators {
+.banners .carousel-indicators,
+#bannerads .carousel-indicators {
   margin: 0px auto;
   position: unset;
   padding-top: 1rem;
 }
 
-.banners .carousel-indicators li {
+.banners .carousel-indicators li,
+#bannerads .carousel-indicators li {
   width: 8px;
   height: 8px;
   background: #ed59ff;

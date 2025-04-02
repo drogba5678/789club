@@ -101,6 +101,10 @@
                 <img src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
             </div>
         </div>
+        <ol class="carousel-indicators">
+            <li data-target="#bannergame" data-slide-to="0" class="active"></li>
+            <li data-target="#bannergame" data-slide-to="1"></li>
+        </ol>
     </div>
 </div>
 <div class="banners">
