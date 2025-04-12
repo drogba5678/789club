@@ -32,29 +32,31 @@
             <div class="linkchtext linkchtextform showtextsp">
                 <?php echo $textfishing4;?>
             </div>
-            <div class="hddlapp">
-                <div class="hddlapp_box" id="copystep" onclick="onCoppyText('<?php echo $nameapp;?>');">
-                    <div class="hddlapp_item">
-                        <p class="hddlapp_ttl">B1: Sao chép</p>
-                        <p class="hddlapp_lbl hddlapp_name">“<?php echo $nameapp;?>”</p>
-                        <p class="hddlapp_icon"><img src="images/icon-copy.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+            <div id="ios" class="row stylebtn">
+                <div class="hddlapp">
+                    <div class="hddlapp_box" id="copystep" onclick="onCoppyText('<?php echo $nameapp;?>');">
+                        <div class="hddlapp_item">
+                            <p class="hddlapp_ttl">B1: Sao chép</p>
+                            <p class="hddlapp_lbl hddlapp_name">“<?php echo $nameapp;?>”</p>
+                            <p class="hddlapp_icon"><img src="images/icon-copy.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        </div>
                     </div>
-                </div>
-                <div class="hddlapp_box">
-                    <div class="hddlapp_item"><a href="https://apps.apple.com/vn/search" target="_blank">
-                        <p class="hddlapp_ttl">B2: Dán và Tìm kiếm</p>
-                        <p class="hddlapp_lbl">trên App Store</p>
-                        <p class="hddlapp_icon"><img src="images/icon-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
-                    </a></div>
-                </div>
-                <div class="hddlapp_box">
-                    <div class="hddlapp_item">
-                        <p class="hddlapp_ttl">B3: Tải game</p>
-                        <p class="hddlapp_lbl">và Chơi ngay</p>
-                        <p class="hddlapp_icon hddlapp_avatar"><img src="images/avata-app.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                    <div class="hddlapp_box">
+                        <div class="hddlapp_item"><a href="https://apps.apple.com/vn/search" target="_blank">
+                            <p class="hddlapp_ttl">B2: Dán và Tìm kiếm</p>
+                            <p class="hddlapp_lbl">trên App Store</p>
+                            <p class="hddlapp_icon"><img src="images/icon-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        </a></div>
                     </div>
+                    <div class="hddlapp_box">
+                        <div class="hddlapp_item">
+                            <p class="hddlapp_ttl">B3: Tải game</p>
+                            <p class="hddlapp_lbl">và Chơi ngay</p>
+                            <p class="hddlapp_icon hddlapp_avatar"><img src="images/avata-app.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        </div>
+                    </div>
+                    <div class="notecp" id="copynote">Sao chép tên app thành công</div>
                 </div>
-                <div class="notecp" id="copynote">Sao chép tên app thành công</div>
             </div>
         </div>
         <div class="row stylebtn stylebtnvpn" id="ios">
@@ -76,29 +78,31 @@
             <div class="linkchtext linkchtextform showtextsp">
                 <?php echo $textfishing4;?>
             </div>
-            <div class="hddlapp">
-                <div class="hddlapp_box" id="copystep" onclick="onCoppyText('<?php echo $nameapp;?>');">
-                    <div class="hddlapp_item">
-                        <p class="hddlapp_ttl">B1: Sao chép</p>
-                        <p class="hddlapp_lbl hddlapp_name">“<?php echo $nameapp;?>”</p>
-                        <p class="hddlapp_icon"><img src="images/icon-copy.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+            <div class="row stylebtn ipadpro">
+                <div class="hddlapp">
+                    <div class="hddlapp_box" id="copystep" onclick="onCoppyText('<?php echo $nameapp;?>');">
+                        <div class="hddlapp_item">
+                            <p class="hddlapp_ttl">B1: Sao chép</p>
+                            <p class="hddlapp_lbl hddlapp_name">“<?php echo $nameapp;?>”</p>
+                            <p class="hddlapp_icon"><img src="images/icon-copy.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        </div>
                     </div>
-                </div>
-                <div class="hddlapp_box">
-                    <div class="hddlapp_item"><a href="https://apps.apple.com/vn/search" target="_blank">
-                        <p class="hddlapp_ttl">B2: Dán và Tìm kiếm</p>
-                        <p class="hddlapp_lbl">trên App Store</p>
-                        <p class="hddlapp_icon"><img src="images/icon-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
-                    </a></div>
-                </div>
-                <div class="hddlapp_box">
-                    <div class="hddlapp_item">
-                        <p class="hddlapp_ttl">B3: Tải game</p>
-                        <p class="hddlapp_lbl">và Chơi ngay</p>
-                        <p class="hddlapp_icon hddlapp_avatar"><img src="images/avata-app.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                    <div class="hddlapp_box">
+                        <div class="hddlapp_item"><a href="https://apps.apple.com/vn/search" target="_blank">
+                            <p class="hddlapp_ttl">B2: Dán và Tìm kiếm</p>
+                            <p class="hddlapp_lbl">trên App Store</p>
+                            <p class="hddlapp_icon"><img src="images/icon-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        </a></div>
                     </div>
+                    <div class="hddlapp_box">
+                        <div class="hddlapp_item">
+                            <p class="hddlapp_ttl">B3: Tải game</p>
+                            <p class="hddlapp_lbl">và Chơi ngay</p>
+                            <p class="hddlapp_icon hddlapp_avatar"><img src="images/avata-app.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        </div>
+                    </div>
+                    <div class="notecp" id="copynote">Sao chép tên app thành công</div>
                 </div>
-                <div class="notecp" id="copynote">Sao chép tên app thành công</div>
             </div>
         </div>
         <div class="row stylebtn stylebtnvpn ipadpro">

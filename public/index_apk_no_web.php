@@ -27,6 +27,7 @@
         </div>
         <?php endif; ?>
         <?php if (is_iphone()): ?>
+        <div id="ios" class="row stylebtn stylebtnvpn">
             <div class="hddlapp">
                 <div class="hddlapp_box" id="copystep" onclick="onCoppyText('<?php echo $nameapp;?>');">
                     <div class="hddlapp_item">
@@ -51,8 +52,10 @@
                 </div>
                 <div class="notecp" id="copynote">Sao chép tên app thành công</div>
             </div>
+        </div>
         <?php endif; ?>
         <?php if (is_ipadpro()): ?>
+        <div class="row stylebtn stylebtnvpn ipadpro">
             <div class="hddlapp">
                 <div class="hddlapp_box" id="copystep" onclick="onCoppyText('<?php echo $nameapp;?>');">
                     <div class="hddlapp_item">
@@ -77,6 +80,7 @@
                 </div>
                 <div class="notecp" id="copynote">Sao chép tên app thành công</div>
             </div>
+        </div>
         <?php endif; ?>
         <div class="linkchtext linkchtext-ft showtextsp">
             <?php echo $textfishing5;?>
