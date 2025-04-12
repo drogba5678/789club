@@ -95,16 +95,9 @@
     <div id="bannerads" class="carousel slide" data-ride="carousel" data-interval="5000">
         <div class="carousel-inner">
             <div class="carousel-item text-center active">
-                <img src="images/banner-left3.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
-            </div>
-            <div class="carousel-item text-center">
-                <img src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
+                <img class="w-100" src="images/banner-left.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="242">
             </div>
         </div>
-        <ol class="carousel-indicators">
-            <li data-target="#bannerads" data-slide-to="0" class="active"></li>
-            <li data-target="#bannerads" data-slide-to="1"></li>
-        </ol>
     </div>
 </div>
 <div class="banners">
