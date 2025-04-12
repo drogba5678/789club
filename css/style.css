@@ -1249,7 +1249,7 @@ a.unlink-decoration {
   gap: 5px;
   justify-content: space-around;
   margin: 0 auto;
-  max-width: 98%;
+  max-width: 94%;
   position: relative;
   width: 100%;
 }
@@ -1283,6 +1283,7 @@ a.unlink-decoration {
   color: #f99871;
   padding-bottom: 2px;
   font-size: clamp(10px, 3vw, 13px);
+  margin-bottom: 0;
 }
 
 .hddlapp_lbl {
@@ -1291,15 +1292,18 @@ a.unlink-decoration {
   text-overflow: ellipsis;
   overflow: hidden;
   white-space: nowrap;
+  margin-bottom: 0;
 }
 
 .hddlapp_name {
   font-weight: 700;
+  max-width: 85px;
 }
 
 .hddlapp_icon {
   display: inline-block;
   max-width: 35px;
+  margin-bottom: 0;
 }
 
 .hddlapp_avatar img {
