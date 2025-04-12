@@ -1244,6 +1244,90 @@ a.unlink-decoration {
   display: none;
 }
 
+.hddlapp {
+  display: flex;
+  gap: 5px;
+  justify-content: space-around;
+  margin: 0 auto;
+  max-width: 98%;
+  position: relative;
+  width: 100%;
+}
+
+.hddlapp_box {
+  background: linear-gradient(0deg, #190013 0%, #952544 50%, #f92987 100%);
+  border-radius: 10px;
+  position: relative;
+  padding: 1px;
+  display: flex;
+  align-items: stretch;
+}
+
+.hddlapp_item {
+  background: linear-gradient(180deg, #642133 0%, #190013 50%);
+  border-radius: 10px;
+  padding: 10px 8px 5px;
+}
+
+.hddlapp_item,
+.hddlapp_item a {
+  text-align: center;
+  color: #fff;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: normal;
+}
+
+.hddlapp_ttl {
+  font-weight: 600;
+  color: #f99871;
+  padding-bottom: 2px;
+  font-size: clamp(10px, 3vw, 13px);
+}
+
+.hddlapp_lbl {
+  padding-bottom: 5px;
+  font-size: clamp(9px, 3vw, 11px);
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.hddlapp_name {
+  font-weight: 700;
+}
+
+.hddlapp_icon {
+  display: inline-block;
+  max-width: 35px;
+}
+
+.hddlapp_avatar img {
+  border-radius: 8px;
+  width: 35px;
+}
+
+.notecp {
+  background: #3c2d22;
+  border-radius: 10px;
+  color: #fff;
+  display: none;
+  font-size: 14px;
+  left: 0;
+  margin: 0px auto;
+  max-width: 70%;
+  padding: 10px 5px;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  top: 72%;
+  z-index: 2;
+}
+
+.notecp.copydone {
+  display: block;
+}
+
 @media (min-height: 890px) {
 
   header {
