@@ -10,16 +10,16 @@ $_SESSION['captcha'] = generateRandomString(6);
 
 $image = new \Imagick();
 $draw = new \ImagickDraw();
-$pixel = new \ImagickPixel( 'gray' );
+$pixel = new \ImagickPixel( '#ffd3f8' );
 
 /* New image */
 $image->newImage(150, 50, $pixel);
 
 /* Black text */
-$draw->setFillColor('black');
+$draw->setFillColor('#22045d');
 
 /* Font properties */
-$draw->setFont('Bookman-DemiItalic');
+$draw->setFont('./Inter-ExtraBold.ttf');
 $draw->setFontSize( 30 );
 
 /* Create text */

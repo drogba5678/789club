@@ -1354,12 +1354,15 @@ a.unlink-decoration {
     padding-bottom: 5%;
     padding-top: 10%;
   }
+  #seoInfo .container {
+    max-width: 600px;
+  }
 }
 
 @media (max-width: 1500px) {
   .banner-left {
     left: 3rem;
-    width: 270px;
+    width: 250px;
     height: calc(68% + 2rem);
   }
 
@@ -1374,6 +1377,12 @@ a.unlink-decoration {
   .playonweb-pc {
     padding-bottom: 6%;
     padding-top: 11%;
+  }
+}
+
+@media (max-width: 1300px) {
+  #form .container, #main .container, .thankform .container, header .container {
+    max-width: 600px;
   }
 }
 
@@ -1810,7 +1819,7 @@ a.unlink-decoration {
   }
 
   .logo {
-    width: 25%;
+    width: 30%;
     margin-top: .5rem;
   }
 
@@ -2079,7 +2088,7 @@ a.unlink-decoration {
 
 @media (max-width: 405px) {
   .logo {
-    width: 23%;
+    width: 25%;
   }
 
   .logo-apk {

@@ -3,7 +3,7 @@
     <div class="container text-center">
         <?php if (is_iphone()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-                <?php echo $textfishing4;?>
+                <?php echo $textfishing9;?>
             </div>
             <div id="ios" class="row stylebtn">
                 <div class="hddlapp">
@@ -48,7 +48,7 @@
         
         <?php if (is_ipadpro()): ?>
             <div class="linkchtext linkchtextform showtextsp">
-                <?php echo $textfishing4;?>
+                <?php echo $textfishing9;?>
             </div>
             <div class="row stylebtn ipadpro">
                 <div class="hddlapp">
