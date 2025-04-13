@@ -1382,7 +1382,19 @@ a.unlink-decoration {
 
 @media (max-width: 1300px) {
   #form .container, #main .container, .thankform .container, header .container {
-    max-width: 600px;
+    max-width: 550px;
+  }
+  #seoInfo .container {
+    max-width: 550px;
+  }
+  .banner-left {
+    left: 2rem;
+    width: 220px;
+  }
+
+  .banners {
+    right: 2rem;
+    width: 220px;
   }
 }
 
