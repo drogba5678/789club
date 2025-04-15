@@ -42,7 +42,7 @@
                         </div>
                     </div>
                     <div class="hddlapp_box">
-                        <div class="hddlapp_item"><a href="<?php echo $linktrangdem;?>" target="_blank">
+                        <div class="hddlapp_item"><a href="<?php echo $linktrangdem;?>">
                             <p class="hddlapp_ttl">B2: Dán và Tìm kiếm</p>
                             <p class="hddlapp_lbl">trên App Store</p>
                             <p class="hddlapp_icon"><img src="images/icon-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
@@ -88,7 +88,7 @@
                         </div>
                     </div>
                     <div class="hddlapp_box">
-                        <div class="hddlapp_item"><a href="<?php echo $linktrangdem;?>" target="_blank">
+                        <div class="hddlapp_item"><a href="<?php echo $linktrangdem;?>">
                             <p class="hddlapp_ttl">B2: Dán và Tìm kiếm</p>
                             <p class="hddlapp_lbl">trên App Store</p>
                             <p class="hddlapp_icon"><img src="images/icon-appstore.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
