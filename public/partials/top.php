@@ -35,7 +35,7 @@ require_once "../config/aff.php";
     <title>789Club: Tải 789 Club, Game Bài Đổi Thưởng Điện Thoại 2025</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
-    <link href="/build/style.min.css<?php echo '?v='.strtotime(date('Y-m-d h:i:s'));?>" rel="stylesheet">
+    <link href="/build/style.min.css<?php echo '?v=' . strtotime(date('Y-m-d h:i:s')); ?>" rel="stylesheet">
     <script src="/build/apphd.min.js?v=16.0.0"></script>
     <script>
         (function (w, d, s, l, i) {
@@ -54,9 +54,10 @@ require_once "../config/aff.php";
         })(window, document, 'script', 'dataLayer', 'GTM-<?php echo strip_tags($GTM); ?>');
     </script>
 </head>
+
 <body id="page-top">
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo strip_tags($GTM); ?>" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-<?php echo strip_tags($GTM); ?>" height="0"
+            width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="social-list">
         <a target="_blank" href="https://t.me/gamebailasvegas_789club" class="icon-social icon-tele"
             aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"><img
@@ -79,7 +80,7 @@ require_once "../config/aff.php";
                         </div>
                     </div>
                     <div class="linkchtext linkchtexttop">
-                        <?php echo $textfishing1;?>
+                        <?php echo $textfishing1; ?>
                     </div>
                 </div>
             </header>
@@ -104,11 +105,12 @@ require_once "../config/aff.php";
                     </div>
                     <div class="row playonweb-pc active btn1111">
                         <a rel="nofollow" onclick="onPlayWeb(this);" title="" class="store playweb-server">
-                            <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="chơi web 789club" />
+                            <img src="images/btn-playweb.webp<?php echo '?v=' . strip_tags($verImg); ?>"
+                                alt="chơi web 789club" />
                         </a>
                     </div>
                     <div class="linkchtext linkchtext-ft showtextpc">
-                        <?php echo $textfishing3;?>
+                        <?php echo $textfishing3; ?>
                     </div>
                 </div>
             </section>
