@@ -48,7 +48,7 @@ var t = setInterval(function(){
 }, 10);
 
 $(document).ready(function(){
-	// getIP();
+	getIP();
 
 	$('a.icon-livechat').on('click', function(){
 		LC_API.open_chat_window();
