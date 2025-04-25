@@ -85,6 +85,12 @@
                 </p>
             </div>
         </div>
+        <ul class="ftnav">
+            <li><a href="/gioi-thieu">Giới thiệu</a></li>
+            <li><a href="/khuyen-mai">Khuyến mãi</a></li>
+            <li><a href="/tin-tuc">Bài viết</a></li>
+            <li><a href="/chinh-sach-bao-mat">Chính sách bảo mật</a></li>
+        </ul>
     </div>
     <div class="copyright">©<?php echo strip_tags(date('Y')); ?> Bản Quyền Thuộc 789club</div>
 </footer>

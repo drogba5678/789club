@@ -1331,6 +1331,24 @@ a.unlink-decoration {
   display: block;
 }
 
+.ftnav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 10px;
+  padding-bottom: 1rem;
+}
+
+.ftnav li a {
+  color: #eac2ff;
+  text-decoration: none;
+}
+
+.ftnav li a:hover {
+  text-decoration: none;
+  opacity: .8;
+}
+
 @media (min-height: 890px) {
   header {
     padding-top: 2%;
@@ -2096,6 +2114,11 @@ a.unlink-decoration {
 
   .text-after-mb::after {
     right: -15%;
+  }
+
+  .ftnav li {
+    margin-bottom: .5rem;
+    width: 48%;
   }
 }
 
