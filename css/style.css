@@ -1336,12 +1336,16 @@ a.unlink-decoration {
   flex-wrap: wrap;
   justify-content: space-around;
   gap: 10px;
-  padding-bottom: 1rem;
+  padding: 1rem 0 0 0;
+  margin: 0;
+  width: 100%;
+  list-style: none;
 }
 
 .ftnav li a {
   color: #eac2ff;
   text-decoration: none;
+  font-weight: 500;
 }
 
 .ftnav li a:hover {
@@ -2117,7 +2121,6 @@ a.unlink-decoration {
   }
 
   .ftnav li {
-    margin-bottom: .5rem;
     width: 48%;
   }
 }
