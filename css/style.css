@@ -1346,6 +1346,7 @@ a.unlink-decoration {
   color: #eac2ff;
   text-decoration: none;
   font-weight: 500;
+  font-size: 15px;
 }
 
 .ftnav li a:hover {
