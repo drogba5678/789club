@@ -31,7 +31,6 @@ require_once "../config/aff.php";
 
     <meta name="affId" content="<?php echo strip_tags($affId); ?>">
     <meta name="csrf-token" content="<?php echo strip_tags($obj->csrf); ?>">
-    <meta name='dmca-site-verification' content='SzJQWVFPVEZHaG5UeXpIbUk1Z1JWQT090' />
     <title>789Club: Tải 789 Club, Game Bài Đổi Thưởng Điện Thoại 2025</title>
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
