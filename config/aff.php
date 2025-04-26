@@ -14,7 +14,7 @@ $textfishing2 = '<img class="linkchtext-icon-top" src="images/icon-protect.png?v
 				<a class="unlink-decoration">789.club</a> - Tên miền Chính Hãng duy nhất';
 
 $textfishing3 = '<img class="linkchtext-icon" src="images/icon-rings.png?v=' . $verImg . '" />
-				Cần trọng với trang giả mạo</br>
+				Cẩn trọng với trang giả mạo</br>
 				Chỉ truy cập tên miền Chính Hãng <a class="unlink-decoration">789.club</a>';
 
 $textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789.club</a> để tải game';
