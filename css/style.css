@@ -2122,6 +2122,7 @@ a.unlink-decoration {
   }
 
   .ftnav li {
+    text-align: center;
     width: 48%;
   }
 }
