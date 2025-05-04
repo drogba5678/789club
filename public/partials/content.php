@@ -79,8 +79,8 @@
                 <p class="ftbtn">
                     <a class="fticon fttele" target="_blank" href="https://t.me/gamebailasvegas_789club"
                         aria-label="Cổng telegram 789club chính thức" title="Cổng telegram 789club chính thức"></a>
-                    <!-- <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/gamebailasvegas.789club"
-                        aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"></a> -->
+                    <a class="fticon ftfb" target="_blank" href="https://www.facebook.com/789club.chinhchu/"
+                        aria-label="Theo dõi fanpage 789club" title="Theo dõi fanpage 789club"></a>
                     <a class="fticon ftchat icon-livechat" aria-label="Chat với 789club" title="Chat với 789club"></a>
                 </p>
             </div>
