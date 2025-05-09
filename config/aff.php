@@ -31,7 +31,7 @@ $textfishing7 = '<p>Game trên App Store đang nâng cấp, vui lòng tải file
 $textfishing8 = '<p>Game trên CH Play đang nâng cấp, vui lòng tải file .apk</p>
                 <img src="images/icon-info.png?v=' . $verImg . '" alt="" width="22"> <a href="#huongdan">Hướng dẫn tải apk</a>';
 $textfishing9 = 'Tải app để có trải nghiệm tốt nhất.<br/>Tên app đã được thay đổi để tránh kiểm duyệt';
-$nameapp = 'MagneticBrain';
+$nameapp = 'ORC Rising';
 $linktrangdem = 'https://conginuadau.vip';
 switch ($_SERVER['HTTP_HOST']) {
 	case '789club.tv':
