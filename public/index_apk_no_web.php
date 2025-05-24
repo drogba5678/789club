@@ -47,7 +47,7 @@
                     <div class="hddlapp_item">
                         <p class="hddlapp_ttl">B3: Tải game</p>
                         <p class="hddlapp_lbl">và Chơi ngay</p>
-                        <p class="hddlapp_icon hddlapp_avatar"><img src="images/avata-app.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        <p class="hddlapp_icon hddlapp_avatar"><img src="images/avatar-app.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
                     </div>
                 </div>
                 <div class="notecp" id="copynote">Sao chép tên app thành công</div>
@@ -75,7 +75,7 @@
                     <div class="hddlapp_item">
                         <p class="hddlapp_ttl">B3: Tải game</p>
                         <p class="hddlapp_lbl">và Chơi ngay</p>
-                        <p class="hddlapp_icon hddlapp_avatar"><img src="images/avata-app.png<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
+                        <p class="hddlapp_icon hddlapp_avatar"><img src="images/avatar-app.webp<?php echo '?v=' . strip_tags($verImg); ?>" alt="" width="35"></p>
                     </div>
                 </div>
                 <div class="notecp" id="copynote">Sao chép tên app thành công</div>
