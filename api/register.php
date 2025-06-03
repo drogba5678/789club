@@ -54,7 +54,7 @@ if (!$_POST['username'] || str_replace(' ', '', $_POST['username']) == '' || !$_
 }
 
 // validate captcha
-if (!$_POST['captcha'] || $_POST['captcha'] == '' || strtolower($_POST['captcha']) !== strtolower($_SESSION['captcha'])) {
+if (!$_POST['captcha'] || $_POST['captcha'] == '' || $_POST['captcha'] !== $_SESSION['captcha']) {
 	$res->code = 400;
 	$res->message = "Captcha không hợp lệ.";
 
