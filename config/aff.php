@@ -32,7 +32,7 @@ $textfishing8 = '<p>Game trên CH Play đang nâng cấp, vui lòng tải file .
                 <img src="images/icon-info.png?v=' . $verImg . '" alt="" width="22"> <a href="#huongdan">Hướng dẫn tải apk</a>';
 $textfishing9 = 'Tải app để có trải nghiệm tốt nhất.<br/>Tên app đã được thay đổi để tránh kiểm duyệt';
 $nameapp = 'CandyyRun';
-$linktrangdem = 'https://conginuadau.vip';
+$linktrangdem = 'https://candyyrun.vip';
 switch ($_SERVER['HTTP_HOST']) {
 	case '789club.tv':
 		$affId = "d1978c03c2773fe2113750c3bf2585e6";
