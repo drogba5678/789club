@@ -4,7 +4,7 @@ return [
   "apiUrl" => "https://api.". ($conf['api'] ?? "xeui.live") ."/id/res",
   "commandReg" => "registerLPHash",
   "commandLogin" => "loginLPHash",
-  "SecretKey" => 'domaytimduocday',
+  "SecretKey" => 'LEJ0bqH01KSB3RrKHvhHhPcSVBPxMQ4D',
   "brand" => '789.club',
   "cryptSecrectKey" => 'VQsiX22le789BE2n1ghDEGj',
   "FB_APP_ID" => "568897003695546",
