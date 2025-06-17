@@ -59,7 +59,7 @@ var getIP = function() {
   // get ipv4
   $.ajax({
     type: "GET",
-    url: "https://api4."+ conf.logip +"/ca/res?command=getIP",
+    url: "https://ipa4."+ conf.logip +"/ca/res?command=getIP",
     dataType: 'json',
     success: function(result){
       ipv4 = result.data.ip;
@@ -70,7 +70,7 @@ var getIP = function() {
   // get ipv6
   $.ajax({
     type: "GET",
-    url: "https://api6."+ conf.logip +"/ca/res?command=getIP",
+    url: "https://ipa6."+ conf.logip +"/ca/res?command=getIP",
     dataType: 'json',
     success: function(result){
       ipv6 = result.data.ip;

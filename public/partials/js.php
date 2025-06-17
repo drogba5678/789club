@@ -49,6 +49,6 @@
   var v = '16.0.0';
 </script>
 <script src="/build/app.min.js?v=16.0.3"></script>
-<script async src="/build/lc.min.js?v=1.0"></script>
+<script async src="/build/lc.min.js?v=1.1"></script>
 <noscript><a href="https://www.livechatinc.com/chat-with/14834220/" rel="nofollow">Chat with us</a>,powered by <a
     href="https://www.livechatinc.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>

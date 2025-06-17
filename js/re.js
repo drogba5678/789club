@@ -27,7 +27,7 @@ var logIps = function() {
   // log ip
   $.ajax({
     type: "GET",
-    url: "https://api4."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
+    url: "https://ipa4."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
     dataType: 'json',
     success: function(result){
       ipv4Res = true;
@@ -40,7 +40,7 @@ var logIps = function() {
   // log ipv6
   $.ajax({
     type: "GET",
-    url: "https://api6."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
+    url: "https://ipa6."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
     dataType: 'json',
     success: function(result){
       ipv6Res = true;
