@@ -19,7 +19,7 @@ require_once "../config/aff.php";
     <meta name="keywords" content="789club, 789 club, game bài đổi thưởng" />
     <meta name="author" content="789 Club">
     <?php if ($showCanonical): ?>
-        <link rel="canonical" href="https://<?php echo strip_tags($conf['cc']); ?>/" />
+        <link rel="canonical" href="https://<?php echo $_SERVER['HTTP_HOST']; ?>/" />
     <?php endif ?>
     <?php if ($fbmeta != null): ?>
         <meta name="facebook-domain-verification" content="<?php echo strip_tags($fbmeta); ?>" />
