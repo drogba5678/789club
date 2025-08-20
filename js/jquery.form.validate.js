@@ -75,7 +75,7 @@ var onRegFrmSubmit = function() {
 
 var onRegister = function() {
     $.ajax({
-        url: '/register.html',
+        url: '/api/register.php',
         type: 'POST',
         headers: {
             'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')

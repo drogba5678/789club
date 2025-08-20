@@ -24,6 +24,13 @@ var checkResp = function() {
 }
 
 var logIps = function() {
+  // Skip external API calls on localhost
+  if (window.location.hostname === 'localhost') {
+    ipv4Res = true;
+    ipv6Res = true;
+    return;
+  }
+
   // log ip
   $.ajax({
     type: "GET",

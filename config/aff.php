@@ -1,10 +1,10 @@
 <?php
 $affId = "789";
 $GTM = "5GNDBCH";
-$fbPixels = [];
+$fbPixels = []; // Facebook Pixel ID - empty array instead of null
 $showCanonical = true;
 $fbmeta = null;
-$domaindl = 'https://emgaimua.vip/android.html';
+$domaindl = '';
 $webgame = $conf['wg'];
 $verImg = '16.0.6';
 $textfishing1 = '<img class="linkchtext-icon-top" src="images/icon-protect.png?v=' . $verImg . '" />
@@ -32,31 +32,9 @@ $textfishing8 = '<p>Game trên CH Play đang nâng cấp, vui lòng tải file .
                 <img src="images/icon-info.png?v=' . $verImg . '" alt="" width="22"> <a href="#huongdan">Hướng dẫn tải apk</a>';
 $textfishing9 = 'Tải app để có trải nghiệm tốt nhất.<br/>Tên app đã được thay đổi để tránh kiểm duyệt';
 $nameapp = 'CandyyRun';
-$linktrangdem = 'https://conginuadau.vip';
+$linktrangdem = '';
 switch ($_SERVER['HTTP_HOST']) {
-	case '789club.tv':
-		$affId = "d1978c03c2773fe2113750c3bf2585e6";
-		break;
-	case 'lp.tai789.lat':
-	case '789club.sx':
-		$textfishing1 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing2 = '<a class="unlink-decoration">789.club</a> đã chuyển qua tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing3 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		$textfishing4 = 'Truy cập đúng tên miền <a class="unlink-decoration">789club.sx</a> để tải game';
-		$textfishing5 = 'Truy cập <a class="unlink-decoration">789.club</a> để kiểm tra tên miền <a class="text-after unlink-decoration">789club.sx</a>';
-		break;
-	case 'lp.tai789.asia':
-	case '789club.top':
-		$textfishing1 = '<a class="text-after unlink-decoration">789club.top</a> là tên miền mới nhất của
-						<a class="unlink-decoration">789.club</a>';
-		$textfishing2 = '<a class="text-after unlink-decoration">789club.top</a> là tên miền mới nhất của
-						<a class="unlink-decoration">789.club</a>';
-		$textfishing3 = 'Để tránh bị giả mạo và chơi game an toàn</br>
-						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.top</a>';
-		$textfishing4 = 'Quý khách truy cập link <a class="unlink-decoration">789club.top</a> để tải game';
-		$textfishing5 = 'Để tránh bị giả mạo và chơi game an toàn</br>
-						Xin lưu ý quý khách chỉ truy cập tên miền <a class="unlink-decoration">789club.top</a>';
-		break;
+	
 }
 
 if (isset($_GET['a']))

@@ -9,7 +9,8 @@ $redis = connectRedis();
 $csrf = md5("CSRF::" . $ip . '::789');
 
 // check cache
-$obj = json_decode($redis->get($csrf));
+$cachedData = $redis->get($csrf);
+$obj = $cachedData ? json_decode($cachedData) : null;
 
 if ($obj == null) {
 	$obj = new \stdClass;

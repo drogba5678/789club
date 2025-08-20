@@ -40,11 +40,15 @@ $(document).ready(function() {
         return false;
     });
 
-    var parser = new UAParser();
-    parser.setUA(userAgent);
-    var result = parser.getResult();
-
-    $("input[name='os']").val(result.os.name + " " + result.os.version);
+    try {
+        var parser = new UAParser();
+        parser.setUA(userAgent);
+        var result = parser.getResult();
+        $("input[name='os']").val(result.os.name + " " + result.os.version);
+    } catch (error) {
+        console.warn('UAParser not available:', error);
+        $("input[name='os']").val("Unknown OS");
+    }
     $("input[name='affId']").val(affId);
     $("input[name='utmSource']").val(urlParams.get("utm_source"));
     $("input[name='utmCampaign']").val(urlParams.get("utm_campaign"));
@@ -183,7 +187,7 @@ var lazyLoading = function() {
 };
 
 var onPlayWeb = function(obj) {
-    if (typeof fbq !== "undefined") fbq("track", "ClickPlayWeb");
+    if (typeof fbq !== "undefined") fbq("trackCustom", "ClickPlayWeb");
 
     if (session != null) {
         window.open(

@@ -30,20 +30,23 @@ var t = setInterval(function(){
   if (ipv4 !== true && ipv6 !== true) {
     clearInterval(t);
 
-    window.__lc.visitor = {
-      name: 'Khách'
-    };
-    window.__lc.params = [
-      { name: 'Login', value: 'Khách' },
-      { name: 'Domain', value: window.location.hostname },
-      { name: 'IPV4', value: ipv4 },
-      { name: 'IPV6', value: ipv6 }
-    ];
-    (function() {
-      var lc = document.createElement('script'); lc.type = 'text/javascript'; lc.async = true;
-      lc.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'cdn.livechatinc.com/tracking.js';
-      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(lc, s);
-    })();
+    // Only load LiveChat on production domains
+    if (window.location.hostname !== 'localhost') {
+      window.__lc.visitor = {
+        name: 'Khách'
+      };
+      window.__lc.params = [
+        { name: 'Login', value: 'Khách' },
+        { name: 'Domain', value: window.location.hostname },
+        { name: 'IPV4', value: ipv4 },
+        { name: 'IPV6', value: ipv6 }
+      ];
+      (function() {
+        var lc = document.createElement('script'); lc.type = 'text/javascript'; lc.async = true;
+        lc.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'cdn.livechatinc.com/tracking.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(lc, s);
+      })();
+    }
   }
 }, 10);
 
@@ -56,6 +59,13 @@ $(document).ready(function(){
 });
 
 var getIP = function() {
+  // Skip external API calls on localhost
+  if (window.location.hostname === 'localhost') {
+    ipv4 = '127.0.0.1';
+    ipv6 = false;
+    return;
+  }
+
   // get ipv4
   $.ajax({
     type: "GET",

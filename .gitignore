@@ -1,2 +1,9 @@
-node_modules
-package-lock.json
+# Bỏ qua file config cá nhân
+config.json
+
+# Bỏ qua tất cả file .log
+*.log
+
+# Bỏ qua folder node_modules
+node_modules/
+

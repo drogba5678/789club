@@ -20,6 +20,7 @@ const jsPath = [
   './js/jquery.validate.min.js',
   './js/jquery.form.validate.js',
   './js/nanoplayer.4.min.js',
+  './js/ua-parser.min.js',
   './js/staging.js',
   './js/app.sdfsdfdsfsf.js'
 ];
