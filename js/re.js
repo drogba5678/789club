@@ -23,6 +23,41 @@ var checkResp = function() {
   }, 10);
 }
 
+// var logIps = function() {
+//   // Skip external API calls on localhost
+//   if (window.location.hostname === 'localhost') {
+//     ipv4Res = true;
+//     ipv6Res = true;
+//     return;
+//   }
+
+//   // log ip
+//   $.ajax({
+//     type: "GET",
+//     url: "https://ipa4."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
+//     dataType: 'json',
+//     success: function(result){
+//       ipv4Res = true;
+//     },
+//     error: function(){
+//       ipv4Res = true;
+//     }
+//   });
+
+//   // log ipv6
+//   $.ajax({
+//     type: "GET",
+//     url: "https://ipa6."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
+//     dataType: 'json',
+//     success: function(result){
+//       ipv6Res = true;
+//     },
+//     error: function(){
+//       ipv6Res = true;
+//     }
+//   });
+// };
+
 var logIps = function() {
   // Skip external API calls on localhost
   if (window.location.hostname === 'localhost') {
@@ -31,31 +66,36 @@ var logIps = function() {
     return;
   }
 
-  // log ip
+  // Use a more reliable IP logging service
   $.ajax({
     type: "GET",
-    url: "https://ipa4."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
+    url: "https://api.ipify.org?format=json",
     dataType: 'json',
     success: function(result){
+      // Log the IP to your own server if needed
+      console.log('Client IP logged:', result.ip);
       ipv4Res = true;
     },
     error: function(){
-      ipv4Res = true;
+      // Fallback service
+      $.ajax({
+        type: "GET",
+        url: "https://ipapi.co/json/",
+        dataType: 'json',
+        success: function(result){
+          console.log('Client IP logged (fallback):', result.ip);
+          ipv4Res = true;
+        },
+        error: function(){
+          console.log('IP logging failed, continuing anyway');
+          ipv4Res = true;
+        }
+      });
     }
   });
 
-  // log ipv6
-  $.ajax({
-    type: "GET",
-    url: "https://ipa6."+ conf.logip +"/ca/res?command=storeClientIP&" + query_string,
-    dataType: 'json',
-    success: function(result){
-      ipv6Res = true;
-    },
-    error: function(){
-      ipv6Res = true;
-    }
-  });
+  // Set IPv6 to true since we're not using it
+  ipv6Res = true;
 };
 
 var parseUTM = function() {

@@ -58,6 +58,37 @@ $(document).ready(function(){
 	});
 });
 
+// var getIP = function() {
+//   // Skip external API calls on localhost
+//   if (window.location.hostname === 'localhost') {
+//     ipv4 = '127.0.0.1';
+//     ipv6 = false;
+//     return;
+//   }
+
+//   // get ipv4
+//   $.ajax({
+//     type: "GET",
+//     url: "https://ipa4."+ conf.logip +"/ca/res?command=getIP",
+//     dataType: 'json',
+//     success: function(result){
+//       ipv4 = result.data.ip;
+//     },
+//     error: function(){ipv4 = false;}
+//   });
+
+//   // get ipv6
+//   $.ajax({
+//     type: "GET",
+//     url: "https://ipa6."+ conf.logip +"/ca/res?command=getIP",
+//     dataType: 'json',
+//     success: function(result){
+//       ipv6 = result.data.ip;
+//     },
+//     error: function(){ipv6 = false;}
+//   });
+// };
+
 var getIP = function() {
   // Skip external API calls on localhost
   if (window.location.hostname === 'localhost') {
@@ -66,25 +97,30 @@ var getIP = function() {
     return;
   }
 
-  // get ipv4
+  // Use a more reliable IP service
   $.ajax({
     type: "GET",
-    url: "https://ipa4."+ conf.logip +"/ca/res?command=getIP",
+    url: "https://api.ipify.org?format=json",
     dataType: 'json',
     success: function(result){
-      ipv4 = result.data.ip;
+      ipv4 = result.ip;
     },
-    error: function(){ipv4 = false;}
+    error: function(){
+      // Fallback to another service
+      $.ajax({
+        type: "GET",
+        url: "https://ipapi.co/json/",
+        dataType: 'json',
+        success: function(result){
+          ipv4 = result.ip;
+        },
+        error: function(){
+          ipv4 = false;
+        }
+      });
+    }
   });
 
-  // get ipv6
-  $.ajax({
-    type: "GET",
-    url: "https://ipa6."+ conf.logip +"/ca/res?command=getIP",
-    dataType: 'json',
-    success: function(result){
-      ipv6 = result.data.ip;
-    },
-    error: function(){ipv6 = false;}
-  });
+  // For IPv6, we'll set it to false for now since most users don't have IPv6
+  ipv6 = false;
 };

@@ -50,7 +50,7 @@ require_once "../config/aff.php";
     <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,700,900&display=swap"
         rel="stylesheet">
     <link href="/build/style.min.css<?php echo '?v=' . filemtime(__DIR__ . '/build/style.min.css'); ?>" rel="stylesheet">
-    <script src="/build/apphd.min.js?v=16.0.16"></script>
+    <script src="/build/apphd.min.js<?php echo '?v=' . filemtime(__DIR__ . '/build/apphd.min.js'); ?>"></script>
     <script>
         (function (w, d, s, l, i) {
             w[l] = w[l] || [];
@@ -435,8 +435,8 @@ require_once "../config/aff.php";
 <script>
   var v = '16.0.0';
 </script>
-<script src="/build/app.min.js?v=16.0.16"></script>
-    <script async src="/build/lc.min.js?v=1.1"></script>
+<script src="/build/app.min.js<?php echo '?v=' . filemtime(__DIR__ . '/build/app.min.js'); ?>"></script>
+    <script async src="/build/lc.min.js<?php echo '?v=' . filemtime(__DIR__ . '/build/lc.min.js'); ?>"></script>
     <script>
         // Ensure all video elements are muted before autoplay
         function ensureVideoMuted(video) {
